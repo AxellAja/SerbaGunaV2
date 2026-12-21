@@ -71,7 +71,7 @@ Satu provider boleh punya beberapa file (mis. `gencipta-a.json`, `gencipta-b.jso
 | `base` | URL dasar API sebenarnya (https, tanpa `/` di akhir). Contoh gateway: `https://gateway.gencipta.com`. |
 | `auth` | `{"type":"none"}` · `{"type":"query","name":"apikey"}` (key di query string) · `{"type":"header","name":"Authorization","prefix":"Bearer "}` (atau `x-api-key` tanpa prefix) · `{"type":"query+body","name":"apikey"}` (GET: query, POST: field body). |
 | `keyRequired` | `true` jika docs menyatakan API key wajib; `false` jika bisa dipakai tanpa key. |
-| `docs` | URL dokumentasi yang kamu baca. |
+| `docs` | URL dokumentasi penyedia. |
 | `notes` | Info tambahan untuk pengguna (kuota, tier, format key, dsb.). |
 
 ### `endpoints[]`
