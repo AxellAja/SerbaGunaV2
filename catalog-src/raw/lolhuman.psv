@@ -1,0 +1,26 @@
+# LoL Human — disalin dari https://api.lolhuman.xyz/feature/all (halaman 1) — apikey tidak dicatat di sini
+Gratis|GET|/api/alay|text|4l4y|Entertainment
+Gratis|GET,POST|/api/creator1/affect|img|Affect|Image Processing
+Premium|GET,POST|/api/agedetect|img|Age Detection|Information
+Gratis|GET|/api/akinator/answer|server,frontaddr,session,signature,step,answer|Akinator Answer|Entertainment
+Gratis|GET|/api/akinator/back|server,session,signature,step|Akinator Back|Entertainment
+Gratis|GET|/api/akinator/end|server,session,signature,step|Akinator End|Entertainment
+Gratis|GET|/api/akinator/start||Akinator Start|Entertainment
+Gratis|GET|/api/amongus|text|Among Us|Image Creator
+Gratis|GET|/api/random/art||Anime Fanart|Random Image
+Gratis|GET|/api/anime|query|Anime Search|Anime Manga
+Gratis|GET|/api/ephoto1/anonymhacker|text|Anonym Hacker|Ephoto360
+Gratis|GET|/api/ephoto1/aovwall|text|AOV Wallpaper|Ephoto360
+Gratis|GET|/api/apkdownloader|package|APK Downloader|Downloader
+Gratis|GET|/api/photooxy2/arcade8bit|text1,text2|Arcade 8bit|Photo Oxy
+Gratis|GET|/api/primbon/artimimpi|query|Arti Mimpi|Primbon
+Gratis|GET|/api/artinama|nama|Arti Nama|Primbon
+Gratis|GET|/api/tebak/asahotak||Asah Otak|Entertainment
+Gratis|GET|/api/asmaulhusna||Asmaul Husna|Islami
+Gratis|GET|/api/attp|text|ATTP|Image Creator
+Gratis|GET|/api/attp2|text|ATTP 2|Image Creator
+Gratis|GET|/api/quran/audio/{surah}/{ayat}||Audio Ayat|Islami
+Gratis|GET|/api/quran/audio/{surah}||Audio Surah|Islami
+Gratis|GET|/api/ephoto1/avatardota|text|Avatar Dota|Ephoto360
+Gratis|GET|/api/ephoto1/avatarlolnew|text|Avatar LOL New|Ephoto360
+Gratis|GET|/api/textprome2/avenger|text1,text2|Avenger|TextPro.me

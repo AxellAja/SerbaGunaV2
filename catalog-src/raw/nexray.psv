@@ -1,0 +1,43 @@
+# Nexray — disalin dari https://api.nexray.eu.cc/category/downloader (halaman tidak menyebut apiKey)
+@downloader
+GET|/downloader/aio|url*|All-in-One
+GET|/downloader/applemusic|url*|Apple Music
+GET|/downloader/bilibili|url*|Bilibili
+GET|/downloader/capcut|url*|CapCut
+GET|/downloader/cocofun|url*|Cocofun
+GET|/downloader/douyin|url*|Douyin
+GET|/downloader/v1/douyin|url*|Douyin v1
+GET|/downloader/facebook|url*|Facebook
+GET|/downloader/github|url*|GitHub
+GET|/downloader/googledrive|url*|Google Drive
+GET|/downloader/instagram|url*|Instagram
+GET|/downloader/v1/instagram|url*|Instagram v1
+GET|/downloader/v2/instagram|url*|Instagram v2
+GET|/downloader/krakenfiles|url*|Kraken Files
+GET|/downloader/likee|url*|Likee
+GET|/downloader/mediafire|url*|MediaFire
+GET|/downloader/mega|url*|Mega
+GET|/downloader/npm|q*|NPM Package
+GET|/downloader/pinterest|url*|Pinterest
+GET|/downloader/rednote|url*|Rednote
+GET|/downloader/savetube|url*,quality|SaveTube
+GET|/downloader/scribd|url*|Scribd
+GET|/downloader/sfile|url*|SFile
+GET|/downloader/smule|url*|Smule
+GET|/downloader/snackvideo|url*|SnackVideo
+GET|/downloader/soundcloud|url*|SoundCloud
+GET|/downloader/spotify|url*|Spotify
+GET|/downloader/spotifyplay|q*|Spotify Play
+GET|/downloader/v1/spotify|url*|Spotify v1
+GET|/downloader/terabox|url*|Terabox
+GET|/downloader/threads|url*|Threads
+GET|/downloader/tiktok|url*|TikTok
+GET|/downloader/twitter|url*|Twitter
+GET|/downloader/videy|url*|Videy
+GET|/downloader/webmusic|url*|WebMusic
+GET|/downloader/ytmp3|url*|YouTube-MP3
+GET|/downloader/v1/ytmp3|url*|YouTube-MP3 v1
+GET|/downloader/ytmp4|url*,resolusi|YouTube-MP4
+GET|/downloader/v1/ytmp4|url*,resolusi|YouTube-MP4 v1
+GET|/downloader/ytplay|q*|YT-Play
+GET|/downloader/ytplayvid|q*|YT-Playvid

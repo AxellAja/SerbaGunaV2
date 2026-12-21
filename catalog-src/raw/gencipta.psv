@@ -1,0 +1,3 @@
+# Gencipta — dari https://api.gencipta.com/id/docs: satu-satunya endpoint yang tampil lengkap (GET https://gateway.gencipta.com/api/downloader/tiktok?url=)
+@downloader
+GET|/api/downloader/tiktok|url*|TikTok

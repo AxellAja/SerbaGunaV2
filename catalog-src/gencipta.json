@@ -1,0 +1,41 @@
+{
+ "provider": {
+  "id": "gencipta",
+  "name": "Gencipta",
+  "base": "https://gateway.gencipta.com",
+  "auth": {
+   "type": "header",
+   "name": "Authorization",
+   "prefix": "Bearer "
+  },
+  "keyRequired": true,
+  "docs": "https://api.gencipta.com/id/docs",
+  "notes": "Key wajib (header Authorization: Bearer). Baru satu endpoint yang terbaca dari dokumentasi."
+ },
+ "endpoints": [
+  {
+   "category": "downloader",
+   "slug": "tiktok",
+   "title": "TikTok",
+   "desc": "Unduh media dari TikTok lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/tiktok",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "url": "https://vt.tiktok.com/ZS5Qg6VKa/"
+   }
+  }
+ ]
+}

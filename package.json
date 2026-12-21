@@ -1,0 +1,18 @@
+{
+  "name": "serbaguna-v2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SerbaGuna 98: aplikasi serba guna bertema retro Windows 98 yang memakai banyak API publik lewat proxy serverless.",
+  "scripts": {
+    "gen": "node scripts/gen-catalog.js",
+    "validate": "node scripts/validate-catalog.js catalog-src/*.json",
+    "build": "node scripts/build-catalog.js",
+    "test": "node --test test/*.test.js",
+    "dev": "node scripts/dev-server.js",
+    "dev:mock": "MOCK=1 node scripts/dev-server.js"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "license": "MIT"
+}

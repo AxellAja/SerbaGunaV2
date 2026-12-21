@@ -1,0 +1,783 @@
+{
+ "provider": {
+  "id": "nexray",
+  "name": "Nexray",
+  "base": "https://api.nexray.eu.cc",
+  "auth": {
+   "type": "none"
+  },
+  "keyRequired": false,
+  "docs": "https://api.nexray.eu.cc/category",
+  "notes": "Dokumentasi tidak menyebut apiKey; kebutuhan key belum dipastikan. Base URL diambil dari domain dokumentasi."
+ },
+ "endpoints": [
+  {
+   "category": "downloader",
+   "slug": "all-in-one",
+   "title": "All-in-One",
+   "desc": "Unduh media dari All-in-One lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/aio",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "apple-music",
+   "title": "Apple Music",
+   "desc": "Unduh media dari Apple Music lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/applemusic",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "bilibili",
+   "title": "Bilibili",
+   "desc": "Unduh media dari Bilibili lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/bilibili",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "capcut",
+   "title": "CapCut",
+   "desc": "Unduh media dari CapCut lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/capcut",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "cocofun",
+   "title": "Cocofun",
+   "desc": "Unduh media dari Cocofun lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/cocofun",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "douyin",
+   "title": "Douyin",
+   "desc": "Unduh media dari Douyin lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/douyin",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "facebook",
+   "title": "Facebook",
+   "desc": "Unduh media dari Facebook lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/facebook",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "github",
+   "title": "GitHub",
+   "desc": "Unduh media dari GitHub lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/github",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "gdrive",
+   "title": "Google Drive",
+   "desc": "Unduh media dari Google Drive lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/googledrive",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "instagram",
+   "title": "Instagram",
+   "desc": "Unduh media dari Instagram lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/instagram",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "kraken-files",
+   "title": "Kraken Files",
+   "desc": "Unduh media dari Kraken Files lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/krakenfiles",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "likee",
+   "title": "Likee",
+   "desc": "Unduh media dari Likee lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/likee",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "mediafire",
+   "title": "MediaFire",
+   "desc": "Unduh media dari MediaFire lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/mediafire",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "mega",
+   "title": "Mega",
+   "desc": "Unduh media dari Mega lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/mega",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "npm-package",
+   "title": "NPM Package",
+   "desc": "Unduh media dari NPM Package lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/npm",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "downloader",
+   "slug": "pinterest",
+   "title": "Pinterest",
+   "desc": "Unduh media dari Pinterest lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/pinterest",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "rednote",
+   "title": "Rednote",
+   "desc": "Unduh media dari Rednote lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/rednote",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "savetube",
+   "title": "SaveTube",
+   "desc": "Unduh media dari SaveTube lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/savetube",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    },
+    {
+     "name": "quality",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Kualitas"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "scribd",
+   "title": "Scribd",
+   "desc": "Unduh media dari Scribd lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/scribd",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "sfile",
+   "title": "SFile",
+   "desc": "Unduh media dari SFile lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/sfile",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "smule",
+   "title": "Smule",
+   "desc": "Unduh media dari Smule lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/smule",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "snackvideo",
+   "title": "SnackVideo",
+   "desc": "Unduh media dari SnackVideo lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/snackvideo",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "soundcloud",
+   "title": "SoundCloud",
+   "desc": "Unduh media dari SoundCloud lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/soundcloud",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "spotify",
+   "title": "Spotify",
+   "desc": "Unduh media dari Spotify lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/spotify",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "spotify-play",
+   "title": "Spotify Play",
+   "desc": "Unduh media dari Spotify Play lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/spotifyplay",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "downloader",
+   "slug": "terabox",
+   "title": "Terabox",
+   "desc": "Unduh media dari Terabox lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/terabox",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "threads",
+   "title": "Threads",
+   "desc": "Unduh media dari Threads lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/threads",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "tiktok",
+   "title": "TikTok",
+   "desc": "Unduh media dari TikTok lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/tiktok",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "url": "https://vt.tiktok.com/ZS5Qg6VKa/"
+   }
+  },
+  {
+   "category": "downloader",
+   "slug": "twitter",
+   "title": "Twitter",
+   "desc": "Unduh media dari Twitter lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/twitter",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "videy",
+   "title": "Videy",
+   "desc": "Unduh media dari Videy lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/videy",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "webmusic",
+   "title": "WebMusic",
+   "desc": "Unduh media dari WebMusic lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/webmusic",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "youtube-mp3",
+   "title": "YouTube-MP3",
+   "desc": "Unduh media dari YouTube-MP3 lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/ytmp3",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+   }
+  },
+  {
+   "category": "downloader",
+   "slug": "youtube-mp4",
+   "title": "YouTube-MP4",
+   "desc": "Unduh media dari YouTube-MP4 lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/ytmp4",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    },
+    {
+     "name": "resolusi",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Resolusi"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+   }
+  },
+  {
+   "category": "downloader",
+   "slug": "youtube-play",
+   "title": "YT-Play",
+   "desc": "Unduh media dari YT-Play lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/ytplay",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "downloader",
+   "slug": "youtube-playvid",
+   "title": "YT-Playvid",
+   "desc": "Unduh media dari YT-Playvid lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/ytplayvid",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  }
+ ]
+}

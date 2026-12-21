@@ -1,0 +1,477 @@
+{
+ "provider": {
+  "id": "lolhuman",
+  "name": "LoL Human",
+  "base": "https://api.lolhuman.xyz",
+  "auth": {
+   "type": "query",
+   "name": "apikey"
+  },
+  "keyRequired": true,
+  "docs": "https://api.lolhuman.xyz/feature/all",
+  "notes": "Key wajib (parameter apikey). Sebagian endpoint Premium; kuota key terbatas."
+ },
+ "endpoints": [
+  {
+   "category": "fun",
+   "slug": "4l4y",
+   "title": "4l4y",
+   "desc": "Hiburan: 4l4y.",
+   "method": "GET",
+   "path": "/api/alay",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "affect",
+   "title": "Affect",
+   "desc": "Olah gambar: Affect.",
+   "method": "GET",
+   "path": "/api/creator1/affect",
+   "params": [
+    {
+     "name": "img",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "URL gambar",
+     "placeholder": "https://…/gambar.jpg"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "among-us",
+   "title": "Among Us",
+   "desc": "Buat gambar/teks dengan efek Among Us.",
+   "method": "GET",
+   "path": "/api/amongus",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "random",
+   "slug": "anime-fanart",
+   "title": "Anime Fanart",
+   "desc": "Hasil acak: Anime Fanart.",
+   "method": "GET",
+   "path": "/api/random/art",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "anime",
+   "slug": "anime-search",
+   "title": "Anime Search",
+   "desc": "Anime dan manga: Anime Search.",
+   "method": "GET",
+   "path": "/api/anime",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "ephoto-anonym-hacker",
+   "title": "Anonym Hacker",
+   "desc": "Buat gambar/teks dengan efek Anonym Hacker.",
+   "method": "GET",
+   "path": "/api/ephoto1/anonymhacker",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "family": "ephoto",
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "ephoto-aov-wallpaper",
+   "title": "AOV Wallpaper",
+   "desc": "Buat gambar/teks dengan efek AOV Wallpaper.",
+   "method": "GET",
+   "path": "/api/ephoto1/aovwall",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "family": "ephoto",
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "downloader",
+   "slug": "apk",
+   "title": "APK Downloader",
+   "desc": "Unduh media dari APK lewat tautan.",
+   "method": "GET",
+   "path": "/api/apkdownloader",
+   "params": [
+    {
+     "name": "package",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Nama paket"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "package": "com.whatsapp"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "photooxy-arcade-8bit",
+   "title": "Arcade 8bit",
+   "desc": "Buat gambar/teks dengan efek Arcade 8bit.",
+   "method": "GET",
+   "path": "/api/photooxy2/arcade8bit",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "family": "photooxy",
+   "example": {
+    "text1": "SerbaGuna",
+    "text2": "SerbaGuna"
+   }
+  },
+  {
+   "category": "primbon",
+   "slug": "arti-mimpi",
+   "title": "Arti Mimpi",
+   "desc": "Primbon: Arti Mimpi.",
+   "method": "GET",
+   "path": "/api/primbon/artimimpi",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "primbon",
+   "slug": "arti-nama",
+   "title": "Arti Nama",
+   "desc": "Primbon: Arti Nama.",
+   "method": "GET",
+   "path": "/api/artinama",
+   "params": [
+    {
+     "name": "nama",
+     "in": "query",
+     "type": "text",
+     "role": "name",
+     "required": true,
+     "label": "Nama"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "nama": "Budi"
+   }
+  },
+  {
+   "category": "fun",
+   "slug": "asah-otak",
+   "title": "Asah Otak",
+   "desc": "Hiburan: Asah Otak.",
+   "method": "GET",
+   "path": "/api/tebak/asahotak",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "islami",
+   "slug": "asmaul-husna",
+   "title": "Asmaul Husna",
+   "desc": "Islami: Asmaul Husna.",
+   "method": "GET",
+   "path": "/api/asmaulhusna",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "maker",
+   "slug": "attp",
+   "title": "ATTP",
+   "desc": "Buat gambar/teks dengan efek ATTP.",
+   "method": "GET",
+   "path": "/api/attp",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "attp-2",
+   "title": "ATTP 2",
+   "desc": "Buat gambar/teks dengan efek ATTP 2.",
+   "method": "GET",
+   "path": "/api/attp2",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "islami",
+   "slug": "quran-audio-ayat",
+   "title": "Audio Ayat",
+   "desc": "Islami: Audio Ayat.",
+   "method": "GET",
+   "path": "/api/quran/audio/{surah}/{ayat}",
+   "params": [
+    {
+     "name": "surah",
+     "in": "path",
+     "type": "number",
+     "role": "id",
+     "required": true,
+     "label": "Nomor surah"
+    },
+    {
+     "name": "ayat",
+     "in": "path",
+     "type": "number",
+     "role": "id",
+     "required": true,
+     "label": "Nomor ayat"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "surah": 1,
+    "ayat": 1
+   }
+  },
+  {
+   "category": "islami",
+   "slug": "quran-audio-surah",
+   "title": "Audio Surah",
+   "desc": "Islami: Audio Surah.",
+   "method": "GET",
+   "path": "/api/quran/audio/{surah}",
+   "params": [
+    {
+     "name": "surah",
+     "in": "path",
+     "type": "number",
+     "role": "id",
+     "required": true,
+     "label": "Nomor surah"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "surah": 1
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "ephoto-avatar-dota",
+   "title": "Avatar Dota",
+   "desc": "Buat gambar/teks dengan efek Avatar Dota.",
+   "method": "GET",
+   "path": "/api/ephoto1/avatardota",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "family": "ephoto",
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "ephoto-avatar-lol-new",
+   "title": "Avatar LOL New",
+   "desc": "Buat gambar/teks dengan efek Avatar LOL New.",
+   "method": "GET",
+   "path": "/api/ephoto1/avatarlolnew",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "family": "ephoto",
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-avenger",
+   "title": "Avenger",
+   "desc": "Buat gambar/teks dengan efek Avenger.",
+   "method": "GET",
+   "path": "/api/textprome2/avenger",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text1": "SerbaGuna",
+    "text2": "SerbaGuna"
+   }
+  }
+ ]
+}
