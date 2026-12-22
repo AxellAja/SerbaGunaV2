@@ -24,3 +24,107 @@ Gratis|GET|/api/quran/audio/{surah}||Audio Surah|Islami
 Gratis|GET|/api/ephoto1/avatardota|text|Avatar Dota|Ephoto360
 Gratis|GET|/api/ephoto1/avatarlolnew|text|Avatar LOL New|Ephoto360
 Gratis|GET|/api/textprome2/avenger|text1,text2|Avenger|TextPro.me
+# --- otomatis dari halaman dokumentasi ---
+# sumber: https://api.lolhuman.xyz/feature/information
+@information
+Gratis|GET|/api/callingcode/62||Calling Code
+Gratis|GET|/api/chord||Chord
+Gratis|GET|/api/corona/global||Corona Global
+Gratis|GET|/api/corona/indonesia||Corona Indonesia
+Gratis|GET|/api/countdown/12/12/2025||Countdown Date
+Gratis|GET|/api/cuaca/yogyakarta||Cuaca 1
+Gratis|GET|/api/cuaca|latitude,longitude|Cuaca 2
+Gratis|GET|/api/gsmarena|query|GSMArena
+Gratis|GET|/api/gsmarenadetail|url|GSMArena Detail
+Gratis|GET|/api/indbeasiswa||IND Beasiswa
+Gratis|GET|/api/infogempa||Info Gempa
+Gratis|GET|/api/jadwalbola||Jadwal Bola
+Gratis|GET|/api/jadwaltv/antv||Jadwal TV
+Gratis|GET|/api/jadwaltv/now||Jadwal TV Now
+Gratis|GET|/api/jaraktempuh|kota1,kota2|Jarak Tempuh
+Gratis|GET|/api/kodepos|query|Kodepos
+Gratis|GET|/api/superhero|query|Super Hero
+Gratis|GET|/api/translate/auto/id|text|Translate
+Gratis|GET|/api/travelroute|from,to|Travel Route
+Gratis|GET|/api/turnbackhoax||Turn Back Hoax
+Gratis|GET|/api/urdict|query|Urban Dictionary
+Premium|GET/POST|/api/agedetect|img|Age Detection
+Premium|GET/POST|/api/facedetect|img|Face Detection
+Premium|GET/POST|/api/genderdetect|img|Gender Detection
+Premium|GET/POST|/api/ocr|img|OCR
+# sumber: https://api.lolhuman.xyz/feature/searcher
+@searcher
+Gratis|GET|/api/domainsearch|query|Domain Search
+Gratis|GET|/api/gimage|query|Google Image Search
+Gratis|GET|/api/gimage2|query|Google Image Search 2
+Gratis|GET|/api/playstore|query|Google Play Store
+Gratis|GETPOST|/api/googlereverse|img|Google Reverse
+Gratis|GET|/api/gsearch|query|Google Search
+Gratis|GET|/api/groupwhatsapp|query|Group WhatsApp
+Gratis|GET|/api/konachan|query|Konachan Search
+Gratis|GET|/api/lirik|query|Lirik
+Gratis|GET|/api/moddroid|query|Moddroid
+Premium|GETPOST|/api/musicsearch|file|Music Search
+Gratis|GET|/api/pinterest|query|Pinterest Search
+Gratis|GET|/api/pinterest2|query|Pinterest Search 2
+Gratis|GET|/api/pixiv|query|Pixiv Search
+Gratis|GET|/api/searchbijak|query|Search Kata Bijak
+Gratis|GET|/api/searchplace|query|Search Place
+Gratis|GET|/api/shopee|query|Shopee Product
+Gratis|GET|/api/stickerwa|query|Sticker WhatsApp
+Gratis|GET|/api/unsplash|query|Unsplash Search
+Gratis|GET|/api/wallpaper|query|Wallpaper Search
+Gratis|GET|/api/wallpaper2|query|Wallpaper Search 2
+Gratis|GET|/api/wallpaper3|query|Wallpaper Search 3
+Gratis|GET|/api/reverseyandex|img|Yandex Reverse
+# sumber: https://api.lolhuman.xyz/feature/downloader
+@downloader
+Gratis|GET|/api/apkdownloader|package|APK Downloader
+Gratis|GET|/api/cocofun|url|Cocofun
+Gratis|GET|/api/facebook|url|Facebook
+Gratis|GET|/api/instagram|url|Instagram
+Gratis|GET|/api/instagram2|url|Instagram 2
+Gratis|GET|/api/ighashtag|query|Instagram Hashtag
+Gratis|GET|/api/ig-highlights||Instagram Highlights
+Gratis|GET|/api/igstory/jeromepolin||Instagram Story
+Gratis|GET|/api/joox/842NlZjc2r8yMBy9xZqXgA==||JOOX
+Gratis|GET|/api/jooxplay|query|JOOX Play
+Gratis|GET|/api/linestick|url|Line Stickers
+Gratis|GET|/api/mediafire|url|Mediafire
+Gratis|GET|/api/pinterestdl|url|Pinterest
+Gratis|GET|/api/pixivdl/63456028||Pixiv
+Gratis|GET|/api/sharechat|url|Share Chat
+Gratis|GET|/api/smule|url|Smule
+Gratis|GET|/api/snackvideo|url|Snack Video
+Gratis|GET|/api/soundcloud|url|Soundcloud
+Gratis|GET|/api/spotify|url|Spotify
+Gratis|GET|/api/spotifysearch|query|Spotify Search
+Gratis|GET|/api/telestick|url|Telegram Stickers
+Gratis|GET|/api/tiktokmusic|url|TikTok Music
+Premium|GET|/api/tiktok|url|TikTok No WM
+Premium|GET|/api/tiktok2|url|TikTok No WM 2
+Gratis|GET|/api/tiktokslide|url|Tiktok Slide Show
+Gratis|GET|/api/tiktokwm|url|TikTok With WM
+Gratis|GET|/api/twitter|url|Twitter
+Gratis|GET|/api/ytaudio|url|Youtube Audio
+Gratis|GET|/api/ytaudio2|url|Youtube Audio 2
+Gratis|GET|/api/ytplay|query|Youtube Play
+Gratis|GET|/api/ytplay2|query|Youtube Play 2
+Gratis|GET|/api/ytsearch|query|Youtube Search
+Gratis|GET|/api/ytvideo|url|Youtube Video
+Gratis|GET|/api/ytvideo2|url|Youtube Video 2
+# sumber: https://api.lolhuman.xyz/feature/islami
+@islami
+Gratis|GET|/api/asmaulhusna||Asmaul Husna
+Gratis|GET|/api/quran/audio/18/1||Audio Ayat
+Gratis|GET|/api/quran/audio/18||Audio Surah
+Gratis|GET|/api/quran/18/1||Ayat
+Gratis|GET|/api/quran/18/1-10||Ayat 2
+Gratis|GET|/api/hadits/detail/Sunan_Tirmidzi/1769||Detail Hadits
+Gratis|GET|/api/sholat/yogyakarta||Jadwal Sholat
+Gratis|GET|/api/kisahnabi/muhammad||Kisah Nabi
+Gratis|GET|/api/sholat/kota||List Kota
+Gratis|GET|/api/quran||List Surah
+Gratis|GET|/api/niatsholat/subuh||Niat Sholat
+Gratis|GET|/api/hadits/search||Search Hadits
+Gratis|GET|/api/quran/18||Surah

@@ -1,13 +1,13 @@
 #!/usr/bin/env node
 'use strict';
 /*
- * Mengubah daftar mentah hasil membaca dokumentasi (catalog-src/raw/<provider>.psv)
- * menjadi catalog-src/<provider>.json sesuai docs/CATALOG_SCHEMA.md, lalu memvalidasinya.
+ * Mengubah daftar mentah dari dokumentasi (catalog-src/raw/<provider>.psv)
+ * menjadi catalog-src/<provider>.json sesuai docs/CATALOG_SCHEMA.md.
  *
  * Format baris raw (header "@Kategori" menentukan kategori sumber untuk baris di bawahnya):
- *   lol : TIER|METHOD|PATH|PARAM,PARAM|JUDUL|KATEGORI        (kolom KATEGORI boleh dihilangkan bila ada header @)
- *   nex : METHOD|PATH|PARAM*,PARAM|JUDUL                     (* = wajib)
- * Hanya endpoint GET yang dipakai. Endpoint stateful / data pribadi dilewati (SKIP); validator menolak kata terlarang.
+ *   lol : TIER|METHOD|PATH|PARAM,PARAM|JUDUL[|KATEGORI]
+ *   nex : METHOD|PATH|PARAM*,PARAM|JUDUL            (* = wajib)
+ * Hanya endpoint GET tanpa unggah file yang dipakai. Yang termasuk SKIP atau daftar larangan validator dilewati.
  */
 const fs = require('fs');
 const path = require('path');
@@ -21,13 +21,8 @@ const PROVIDERS = {
   lolhuman: {
     format: 'lol',
     provider: {
-      id: 'lolhuman',
-      name: 'LoL Human',
-      base: 'https://api.lolhuman.xyz',
-      auth: { type: 'query', name: 'apikey' },
-      keyRequired: true,
-      docs: 'https://api.lolhuman.xyz/feature/all',
-      notes: 'Key wajib (parameter apikey). Sebagian endpoint Premium; kuota key terbatas.'
+      id: 'lolhuman', name: 'LoL Human', base: 'https://api.lolhuman.xyz', auth: { type: 'query', name: 'apikey' }, keyRequired: true,
+      docs: 'https://api.lolhuman.xyz/feature/all', notes: 'Key wajib (parameter apikey). Sebagian endpoint Premium; kuota key terbatas.'
     },
     catmap: {
       downloader: 'downloader', 'image processing': 'image-ai', 'image creator': 'maker', 'textpro.me': 'maker', 'photo oxy': 'maker',
@@ -40,13 +35,8 @@ const PROVIDERS = {
   nexray: {
     format: 'nex',
     provider: {
-      id: 'nexray',
-      name: 'Nexray',
-      base: 'https://api.nexray.eu.cc',
-      auth: { type: 'none' },
-      keyRequired: false,
-      docs: 'https://api.nexray.eu.cc/category',
-      notes: 'Dokumentasi tidak menyebut apiKey; kebutuhan key belum dipastikan. Base URL diambil dari domain dokumentasi.'
+      id: 'nexray', name: 'Nexray', base: 'https://api.nexray.eu.cc', auth: { type: 'none' }, keyRequired: false,
+      docs: 'https://api.nexray.eu.cc/category', notes: 'Tidak memerlukan API key.'
     },
     catmap: {
       ai: 'ai', anime: 'anime', berita: 'news', canvas: 'maker', downloader: 'downloader', editor: 'image-ai', ephoto: 'maker', fun: 'fun',
@@ -57,33 +47,94 @@ const PROVIDERS = {
   gencipta: {
     format: 'nex',
     provider: {
-      id: 'gencipta',
-      name: 'Gencipta',
-      base: 'https://gateway.gencipta.com',
-      auth: { type: 'header', name: 'Authorization', prefix: 'Bearer ' },
-      keyRequired: true,
-      docs: 'https://api.gencipta.com/id/docs',
-      notes: 'Key wajib (header Authorization: Bearer). Baru satu endpoint yang terbaca dari dokumentasi.'
+      id: 'gencipta', name: 'Gencipta', base: 'https://gateway.gencipta.com', auth: { type: 'header', name: 'Authorization', prefix: 'Bearer ' }, keyRequired: true,
+      docs: 'https://api.gencipta.com/id/docs', notes: 'Key wajib (header Authorization: Bearer). Baru satu endpoint yang terbaca dari dokumentasi.'
     },
     catmap: { downloader: 'downloader' }
   }
 };
 
-// Endpoint yang sengaja dilewati: butuh state antar-panggilan, analisis wajah orang, atau varian versi lama.
-const SKIP = [/akinator/i, /agedetect|age detection/i, /\/v\d+\//];
+// Dilewati: butuh state, data pribadi/pelacakan orang, rekening/tagihan, penipuan/OTP, spam, bypass, konten tidak aman, wajah/deepfake.
+const SKIP = [
+  /akinator/i, /(age|face|gender)[ -]?detect/i, /faceswap/i, /reverse/i, /konachan|pixiv/i, /happymod|happymood|moddroid/i,
+  /groupwhatsapp|groupsor|group whatsapp/i, /tiktokuser|igstory|ig-highlights|facebook\?|\/search\/facebook/i, /\/search\/terabox/i,
+  /cektagihan|check-rekening|nikparse|trackip|subdomain|tiktokearnings/i, /temp-nexray|virtual-number|\/vcc\b|webphishing|webtozip|spamngl/i,
+  /nsfw|bypass|\/skip\//i, /\/ai\/(dgaf|dolphin|venice|hammer)\b/i, /urdict|html2img/i,
+  // membobol paywall, membuang watermark, foto orang jadi video bebas, situs yang lekat dengan video dewasa
+  /\/downloader\/(scribd|videy)$/i, /dewatermark/i, /\/ai\/veo3$/i
+];
+// Varian versi lama dilewati, kecuali yang tidak punya versi tanpa nomor.
+const VERSIONED_OK = ['/tools/v1/youtube-summarize', '/ai/v1/flux', '/ai/v1/text2image'];
+const isOldVersion = (p) => /\/v\d+\//.test(p) && !VERSIONED_OK.includes(p);
 
-const CANON = [
-  [/^youtube[- ]?mp3$|^ytmp3$/i, 'youtube-mp3'], [/^youtube[- ]?mp4$|^ytmp4$/i, 'youtube-mp4'], [/^yt[- ]?play$/i, 'youtube-play'],
-  [/^yt[- ]?playvid$/i, 'youtube-playvid'], [/^tiktok$/i, 'tiktok'], [/^instagram$/i, 'instagram'], [/^facebook$/i, 'facebook'],
-  [/^twitter$/i, 'twitter'], [/^spotify$/i, 'spotify'], [/^soundcloud$/i, 'soundcloud'], [/^pinterest$/i, 'pinterest'],
-  [/^media ?fire$/i, 'mediafire'], [/^mega$/i, 'mega'], [/^cap ?cut$/i, 'capcut'], [/^threads$/i, 'threads'], [/^google ?drive$/i, 'gdrive'],
-  [/^github$/i, 'github'], [/^apk downloader$/i, 'apk'], [/^douyin$/i, 'douyin'], [/^bilibili$/i, 'bilibili'], [/^likee$/i, 'likee'],
-  [/^terabox$/i, 'terabox'], [/^s ?file$/i, 'sfile'], [/^arti mimpi$/i, 'arti-mimpi'], [/^arti nama$/i, 'arti-nama'],
-  [/^asmaul husna$/i, 'asmaul-husna'], [/^anime search$/i, 'anime-search'], [/^audio (surah|ayat)$/i, (m) => `quran-audio-${m[1].toLowerCase()}`]
+// Path contoh di dokumentasi → pola dengan parameter. null = dilewati (parameternya tidak jelas / menyasar akun orang).
+const REWRITE = {
+  '/api/translate/auto/id': { path: '/api/translate/{dari}/{ke}', example: { dari: 'auto', ke: 'id', text: 'Good morning' }, defaults: { dari: 'auto', ke: 'id' } },
+  '/api/kodepos': { example: { query: 'Menteng' } },
+  '/api/searchplace': { example: { query: 'Monas' } },
+  '/api/superhero': { example: { query: 'batman' } },
+  '/api/callingcode/62': { path: '/api/callingcode/{kode}', example: { kode: '62' } },
+  '/api/countdown/12/12/2025': { path: '/api/countdown/{tanggal}/{bulan}/{tahun}', example: { tanggal: '12', bulan: '12', tahun: '2027' } },
+  '/api/cuaca/yogyakarta': { path: '/api/cuaca/{kota}', title: 'Cuaca', example: { kota: 'yogyakarta' } },
+  '/api/cuaca': { title: 'Cuaca (koordinat)', example: { latitude: '-7.80', longitude: '110.37' } },
+  '/api/jadwaltv/antv': { path: '/api/jadwaltv/{channel}', title: 'Jadwal TV', example: { channel: 'antv' } },
+  '/api/jadwaltv/now': { title: 'Jadwal TV sekarang' },
+  '/api/quran/18': { path: '/api/quran/{surah}', title: 'Surah', example: { surah: '18' } },
+  '/api/quran/18/1': { path: '/api/quran/{surah}/{ayat}', title: 'Ayat', example: { surah: '18', ayat: '1' } },
+  '/api/quran/18/1-10': null,
+  '/api/quran/audio/18/1': { path: '/api/quran/audio/{surah}/{ayat}', example: { surah: '1', ayat: '1' } },
+  '/api/quran/audio/18': { path: '/api/quran/audio/{surah}', example: { surah: '1' } },
+  '/api/hadits/detail/Sunan_Tirmidzi/1769': { path: '/api/hadits/detail/{kitab}/{nomor}', example: { kitab: 'Sunan_Tirmidzi', nomor: '1769' } },
+  '/api/hadits/search': null,
+  '/api/sholat/yogyakarta': { path: '/api/sholat/{kota}', example: { kota: 'yogyakarta' } },
+  '/api/kisahnabi/muhammad': { path: '/api/kisahnabi/{nabi}', example: { nabi: 'muhammad' } },
+  '/api/niatsholat/subuh': { path: '/api/niatsholat/{waktu}', example: { waktu: 'subuh' } },
+  '/api/joox/842NlZjc2r8yMBy9xZqXgA==': null,
+  '/api/pixivdl/63456028': null,
+  '/api/igstory/jeromepolin': null,
+  '/api/ig-highlights': null,
+  '/api/chord': null
+};
+
+// Kategori khusus per path (menimpa kategori halaman dokumentasi).
+const CAT_BY_PATH = [
+  [/^\/ai\/(deepimg|magicstudio|ideogram|sologo|v1\/flux|v1\/text2image|writecreamimg|image2prompt|veo2|veo3|vider)$/, 'image-ai'],
+  [/^\/ai\/suno$/, 'music'],
+  [/^\/ai\/(gemini-tts|dracin-tts|screnapp|grammarcheck)$/, 'tools'],
+  [/^\/tools\/(blurface|colorize|dewatermark|enhancer|hdvideo|remini|removebg|unblur|upscale|wink)$/, 'image-ai'],
+  [/^\/tools\/(removevokal|whatsmusic)$/, 'music'],
+  [/^\/tools\/winrate-mlbb$/, 'fun'],
+  [/^\/tools\/(alightmotion|telegram-sticker)$/, 'downloader'],
+  [/^\/information\/jadwalsholat$|^\/api\/sholat\//, 'islami'],
+  [/^\/api\/translate\//, 'tools'],
+  [/^\/api\/(ytsearch|spotifysearch|ighashtag)$/, 'search']
 ];
 
+const CANON = [
+  [/^youtube[- ]?(mp3|audio)$|^ytmp3$/i, 'youtube-mp3'], [/^youtube[- ]?(mp4|video)$|^ytmp4$/i, 'youtube-mp4'], [/^(yt|youtube)[- ]?play$/i, 'youtube-play'],
+  [/^yt[- ]?playvid$/i, 'youtube-playvid'], [/^tiktok( no wm)?$/i, 'tiktok'], [/^instagram$/i, 'instagram'], [/^facebook$/i, 'facebook'],
+  [/^twitter$/i, 'twitter'], [/^spotify( search)?$/i, 'spotify'], [/^soundcloud$/i, 'soundcloud'], [/^pinterest( search)?$/i, 'pinterest'],
+  [/^media ?fire$/i, 'mediafire'], [/^mega$/i, 'mega'], [/^cap ?cut$/i, 'capcut'], [/^threads$/i, 'threads'], [/^google ?drive$/i, 'gdrive'],
+  [/^github$/i, 'github'], [/^apk downloader$/i, 'apk'], [/^douyin$/i, 'douyin'], [/^bilibili$/i, 'bilibili'], [/^likee$/i, 'likee'],
+  [/^terabox$/i, 'terabox'], [/^s ?file$/i, 'sfile'], [/^snack ?video$/i, 'snackvideo'], [/^telegram stickers?$/i, 'telegram-sticker'],
+  [/^youtube( search)?$/i, 'youtube'], [/^(google ?)?play ?store$/i, 'playstore'], [/^(lirik|lyrics)$/i, 'lirik'], [/^google( image( search)?)?$/i, 'google-image'],
+  [/^arti mimpi$/i, 'arti-mimpi'], [/^arti nama$/i, 'arti-nama'], [/^asmaul husna$/i, 'asmaul-husna'], [/^anime search$/i, 'anime-search'],
+  [/^jadwal[- ]?sholat$/i, 'jadwal-sholat'], [/^jadwal[- ]?(bola|sepak ?bola)$/i, 'jadwal-bola'], [/^jadwal[- ]?tv$/i, 'jadwal-tv'], [/gempa$/i, 'gempa'],
+  [/^chat ?gpt$/i, 'chat-gpt'], [/^gemini$/i, 'chat-gemini'], [/^claude$/i, 'chat-claude'], [/^deepseek$/i, 'chat-deepseek'], [/^copilot$/i, 'chat-copilot'],
+  [/^audio (surah|ayat)$/i, (m) => `quran-audio-${m[1].toLowerCase()}`]
+];
+
+const TITLES = {
+  '/search/googleimage': 'Google Image', '/information/curs': 'Kurs mata uang', '/information/gempa': 'Info Gempa',
+  '/search/resep': 'Resep masakan', '/tools/tts-google': 'Teks ke suara (Google)', '/ai/gemini-tts': 'Teks ke suara (Gemini)',
+  '/ai/image2prompt': 'Gambar ke prompt', '/ai/screnapp': 'Tanya tentang gambar', '/ai/dracin-tts': 'Teks ke suara (Dracin)',
+  '/tools/emojigif': 'Emoji GIF', '/tools/emojimix': 'Emoji Mix', '/tools/blurface': 'Blur wajah', '/tools/ocr': 'Baca teks di gambar',
+  '/tools/whatsmusic': 'Kenali lagu', '/search/npmjs': 'NPM Package', '/tools/v1/youtube-summarize': 'Ringkas video YouTube',
+  '/downloader/ytplayvid': 'Youtube Play (video)'
+};
+
 const slugify = (s) =>
-  String(s).normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40).replace(/-+$/g, '') || 'fitur';
+  String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40).replace(/-+$/g, '') || 'fitur';
 
 function canonSlug(title, family) {
   for (const [re, out] of CANON) {
@@ -94,32 +145,37 @@ function canonSlug(title, family) {
 }
 
 const LABELS = {
-  url: 'Link', link: 'Link', img: 'URL gambar', image: 'URL gambar', text: 'Teks', teks: 'Teks', query: 'Kata kunci', q: 'Kata kunci',
-  nama: 'Nama', name: 'Nama', surah: 'Nomor surah', ayat: 'Nomor ayat', package: 'Nama paket', quality: 'Kualitas', resolusi: 'Resolusi'
+  package: 'Nama paket', quality: 'Kualitas', resolusi: 'Resolusi', type: 'Tipe', format: 'Format', emoji: 'Emoji', emoji1: 'Emoji 1', emoji2: 'Emoji 2',
+  noresi: 'Nomor resi', ekspedisi: 'Ekspedisi (mis. jne)', amount: 'Jumlah', source: 'Mata uang asal (mis. USD)', target: 'Mata uang tujuan (mis. IDR)',
+  kota: 'Kota', kota1: 'Kota asal', kota2: 'Kota tujuan', from: 'Asal', to: 'Tujuan', channel: 'Channel TV', latitude: 'Latitude', longitude: 'Longitude',
+  total_match: 'Total pertandingan', wr_now: 'Win rate sekarang (%)', wr_target: 'Win rate target (%)', logic: 'Instruksi / peran AI',
+  session_id: 'ID sesi', model: 'Model', mode: 'Mode', template: 'Template', speed: 'Kecepatan', volume: 'Volume', music: 'Musik latar',
+  ratio: 'Rasio', length: 'Panjang', creative: 'Kreativitas', page: 'Halaman', theme: 'Tema', kode: 'Kode negara', tanggal: 'Tanggal', bulan: 'Bulan',
+  tahun: 'Tahun', dari: 'Bahasa asal (auto/en/id)', ke: 'Bahasa tujuan (id/en)', kitab: 'Nama kitab', nomor: 'Nomor', nabi: 'Nama nabi', waktu: 'Waktu sholat'
 };
-function paramMeta(name) {
+function paramMeta(name, category) {
   const n = name.toLowerCase();
   if (['url', 'link', 'urls'].includes(n)) return { type: 'url', role: 'url', label: 'Link', placeholder: 'https://…' };
-  if (['img', 'image', 'imageurl', 'image_url', 'gambar'].includes(n)) return { type: 'url', role: 'imageurl', label: 'URL gambar', placeholder: 'https://…/gambar.jpg' };
-  if (n === 'text' || n === 'teks') return { type: 'textarea', role: 'text', label: 'Teks' };
+  if (['img', 'image', 'imageurl', 'image_url', 'url_image', 'gambar'].includes(n)) return { type: 'url', role: 'imageurl', label: 'URL gambar', placeholder: 'https://…/gambar.jpg' };
+  if (n === 'text' || n === 'teks') return category === 'ai' ? { type: 'textarea', role: 'prompt', label: 'Pesan' } : { type: 'textarea', role: 'text', label: 'Teks' };
   if (/^text\d$/.test(n)) return { type: 'text', role: 'text', label: `Teks ${n.slice(4)}` };
   if (['query', 'q', 'search', 'keyword'].includes(n)) return { type: 'text', role: 'query', label: 'Kata kunci' };
   if (['prompt', 'message', 'msg', 'content', 'pesan', 'question'].includes(n)) return { type: 'textarea', role: 'prompt', label: 'Pesan / prompt' };
-  if (['nama', 'name', 'username'].includes(n)) return { type: 'text', role: 'name', label: 'Nama' };
+  if (['nama', 'name'].includes(n)) return { type: 'text', role: 'name', label: 'Nama' };
   if (['lang', 'language', 'bahasa'].includes(n)) return { type: 'text', role: 'lang', label: 'Kode bahasa', placeholder: 'id' };
-  if (['surah', 'ayat', 'id', 'nomor', 'number'].includes(n)) return { type: 'number', role: 'id', label: LABELS[n] || 'Nomor' };
+  if (['surah', 'ayat', 'id'].includes(n)) return { type: 'number', role: 'id', label: n === 'surah' ? 'Nomor surah' : n === 'ayat' ? 'Nomor ayat' : 'Nomor' };
   return { type: 'text', role: 'other', label: LABELS[n] || n.charAt(0).toUpperCase() + n.slice(1) };
 }
 
 const DESC = {
-  downloader: (t) => `Unduh media dari ${t.replace(/ downloader$/i, '')} lewat tautan.`,
+  downloader: (t) => `Unduh dari ${t.replace(/ downloader$/i, '')} lewat tautan.`,
   ai: (t) => `Ngobrol dengan ${t}.`,
-  'image-ai': (t) => `Olah gambar: ${t}.`,
-  maker: (t) => `Buat gambar/teks dengan efek ${t}.`,
+  'image-ai': (t) => `Gambar dan video AI: ${t}.`,
+  maker: (t) => `Buat gambar atau teks dengan efek ${t}.`,
   tools: (t) => `Alat bantu: ${t}.`,
   info: (t) => `Info: ${t}.`,
-  news: (t) => `Berita: ${t}.`,
-  search: (t) => `Cari lewat ${t}.`,
+  news: (t) => `Berita terbaru dari ${t}.`,
+  search: (t) => `Cari di ${t}.`,
   islami: (t) => `Islami: ${t}.`,
   primbon: (t) => `Primbon: ${t}.`,
   anime: (t) => `Anime dan manga: ${t}.`,
@@ -129,19 +185,21 @@ const DESC = {
 };
 
 const SAMPLE_IMG = 'https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png';
-function exampleFor(ep) {
-  const ex = {};
+function exampleFor(ep, preset) {
+  const ex = { ...(preset || {}) };
   for (const p of ep.params) {
-    if (!p.required) continue;
+    if (!p.required || ex[p.name] !== undefined) continue;
     let v;
     if (p.role === 'url') v = ep.slug.startsWith('youtube') ? 'https://www.youtube.com/watch?v=dQw4w9WgXcQ' : ep.slug === 'tiktok' ? 'https://vt.tiktok.com/ZS5Qg6VKa/' : undefined;
     else if (p.role === 'imageurl') v = SAMPLE_IMG;
     else if (p.role === 'text') v = 'SerbaGuna';
-    else if (p.role === 'query') v = 'naruto';
+    else if (p.role === 'prompt') v = 'Halo, apa kabar?';
+    else if (p.role === 'query') v = ep.category === 'downloader' ? 'lofi' : 'naruto';
     else if (p.role === 'name') v = 'Budi';
     else if (p.role === 'id') v = 1;
     else if (p.role === 'lang') v = 'id';
     else if (p.name === 'package') v = 'com.whatsapp';
+    else if (p.name === 'kota') v = 'Jakarta';
     if (v === undefined) return undefined;
     ex[p.name] = v;
   }
@@ -153,7 +211,9 @@ function splitParams(s) {
     .split(',')
     .map((x) => x.trim())
     .filter(Boolean)
-    .map((x) => ({ name: x.replace(/\(file\)|\*/g, '').trim(), file: /\(file\)/.test(x), req: x.includes('*') }));
+    .map((x) => ({ name: x.replace(/\(file\)|\*/g, '').trim(), file: /\(file\)/.test(x), req: x.includes('*') }))
+    .filter((x) => x.name && x.name.toLowerCase() !== 'apikey')
+    .map((x) => ({ ...x, file: x.file || x.name.toLowerCase() === 'file' }));
 }
 
 function parseRaw(text, fmt) {
@@ -184,52 +244,58 @@ for (const [pid, cfg] of Object.entries(PROVIDERS)) {
   if (!fs.existsSync(file)) continue;
   const rows = parseRaw(fs.readFileSync(file, 'utf8'), cfg.format);
   const used = new Set();
+  const seen = new Set();
   const endpoints = [];
+  const dropped = [];
   let skipped = 0;
   for (const r of rows) {
+    const rw = REWRITE[r.path];
+    if (rw === null) { skipped++; continue; }
+    const epPath = (rw && rw.path) || r.path;
     const catKey = String(r.cat || '').toLowerCase();
-    const category = cfg.catmap[catKey];
-    if (!category || !/GET/i.test(r.method) || SKIP.some((re) => re.test(r.path) || re.test(r.title)) || r.params.some((p) => p.file)) {
+    let category = cfg.catmap[catKey];
+    for (const [re, c] of CAT_BY_PATH) if (re.test(r.path)) category = c;
+    const id = `${r.method}:${epPath}`;
+    if (!category || !/^GET/i.test(r.method) || SKIP.some((re) => re.test(r.path) || re.test(r.title || '')) || isOldVersion(r.path) || r.params.some((p) => p.file) || seen.has(id)) {
       skipped++;
       continue;
     }
+    seen.add(id);
+    const title = ((rw && rw.title) || TITLES[r.path] || r.title).replace(/-/g, (m, i, s) => (/^[A-Za-z]+-[A-Za-z]+(-[A-Za-z]+)+$/.test(s) ? ' ' : m)).slice(0, 60);
     const family = (cfg.family || {})[catKey] || null;
-    let slug = canonSlug(r.title, family);
-    if (used.has(slug)) {
+    let slug = canonSlug(title, family);
+    const key = `${category}/${slug}`;
+    if (used.has(key)) {
       let n = 2;
-      while (used.has(`${slug}-${n}`)) n++;
+      while (used.has(`${key}-${n}`)) n++;
       slug = `${slug}-${n}`;
     }
-    used.add(slug);
+    used.add(`${category}/${slug}`);
 
     const params = [];
     const inPath = new Set();
-    for (const m of r.path.matchAll(/\{([^}]+)\}/g)) {
-      const meta = paramMeta(m[1]);
+    for (const m of epPath.matchAll(/\{([^}]+)\}/g)) {
+      const meta = paramMeta(m[1], category);
       inPath.add(m[1]);
       params.push({ name: m[1], in: 'path', type: meta.type === 'textarea' ? 'text' : meta.type, role: meta.role, required: true, label: meta.label });
     }
     for (const p of r.params) {
       if (inPath.has(p.name)) continue;
-      const meta = paramMeta(p.name);
+      const meta = paramMeta(p.name, category);
       const prm = { name: p.name, in: 'query', type: meta.type, role: meta.role, required: cfg.format === 'lol' ? true : p.req, label: meta.label };
       if (meta.placeholder) prm.placeholder = meta.placeholder;
+      // id di sini kode wilayah, bukan nomor
+      if (r.path === '/search/tiktoktrend') Object.assign(prm, { type: 'text', role: 'other', label: 'Kode wilayah (mis. ID)' });
       params.push(prm);
     }
-    const ep = {
-      category,
-      slug,
-      title: r.title.slice(0, 60),
-      desc: DESC[category](r.title).slice(0, 120),
-      method: 'GET',
-      path: r.path,
-      params,
-      tier: r.tier,
-      verified: true
-    };
+    for (const prm of params) if (rw && rw.defaults && rw.defaults[prm.name] !== undefined) prm.default = rw.defaults[prm.name];
+    const ep = { category, slug, title, desc: DESC[category](title).slice(0, 120), method: 'GET', path: epPath, params, tier: r.tier, verified: true };
     if (family) ep.family = family;
-    const ex = exampleFor(ep);
+    const ex = exampleFor(ep, rw && rw.example);
     if (ex) ep.example = ex;
+    // Saring per endpoint dengan aturan validator (termasuk daftar larangan).
+    const check = validateFile({ provider: cfg.provider, endpoints: [ep] });
+    if (check.errors.length) { dropped.push(`${epPath}: ${check.errors[0]}`); continue; }
     endpoints.push(ep);
   }
   const data = { provider: cfg.provider, endpoints };
@@ -241,6 +307,7 @@ for (const [pid, cfg] of Object.entries(PROVIDERS)) {
     continue;
   }
   fs.writeFileSync(path.join(OUT, `${pid}.json`), JSON.stringify(data, null, 1) + '\n');
-  console.log(`✓ ${pid}.json: ${endpoints.length} endpoint (${skipped} dilewati, ${warnings.length} peringatan)`);
+  console.log(`✓ ${pid}.json: ${endpoints.length} endpoint (${skipped} dilewati, ${dropped.length} ditolak validator, ${warnings.length} peringatan)`);
+  dropped.slice(0, 8).forEach((m) => console.log('   - ' + m));
 }
 process.exit(bad ? 1 : 0);

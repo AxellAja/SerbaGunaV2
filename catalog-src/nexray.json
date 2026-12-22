@@ -8,14 +8,14 @@
   },
   "keyRequired": false,
   "docs": "https://api.nexray.eu.cc/category",
-  "notes": "Dokumentasi tidak menyebut apiKey; kebutuhan key belum dipastikan. Base URL diambil dari domain dokumentasi."
+  "notes": "Tidak memerlukan API key."
  },
  "endpoints": [
   {
    "category": "downloader",
    "slug": "all-in-one",
-   "title": "All-in-One",
-   "desc": "Unduh media dari All-in-One lewat tautan.",
+   "title": "All in One",
+   "desc": "Unduh dari All in One lewat tautan.",
    "method": "GET",
    "path": "/downloader/aio",
    "params": [
@@ -36,7 +36,7 @@
    "category": "downloader",
    "slug": "apple-music",
    "title": "Apple Music",
-   "desc": "Unduh media dari Apple Music lewat tautan.",
+   "desc": "Unduh dari Apple Music lewat tautan.",
    "method": "GET",
    "path": "/downloader/applemusic",
    "params": [
@@ -57,7 +57,7 @@
    "category": "downloader",
    "slug": "bilibili",
    "title": "Bilibili",
-   "desc": "Unduh media dari Bilibili lewat tautan.",
+   "desc": "Unduh dari Bilibili lewat tautan.",
    "method": "GET",
    "path": "/downloader/bilibili",
    "params": [
@@ -78,7 +78,7 @@
    "category": "downloader",
    "slug": "capcut",
    "title": "CapCut",
-   "desc": "Unduh media dari CapCut lewat tautan.",
+   "desc": "Unduh dari CapCut lewat tautan.",
    "method": "GET",
    "path": "/downloader/capcut",
    "params": [
@@ -99,7 +99,7 @@
    "category": "downloader",
    "slug": "cocofun",
    "title": "Cocofun",
-   "desc": "Unduh media dari Cocofun lewat tautan.",
+   "desc": "Unduh dari Cocofun lewat tautan.",
    "method": "GET",
    "path": "/downloader/cocofun",
    "params": [
@@ -120,7 +120,7 @@
    "category": "downloader",
    "slug": "douyin",
    "title": "Douyin",
-   "desc": "Unduh media dari Douyin lewat tautan.",
+   "desc": "Unduh dari Douyin lewat tautan.",
    "method": "GET",
    "path": "/downloader/douyin",
    "params": [
@@ -141,7 +141,7 @@
    "category": "downloader",
    "slug": "facebook",
    "title": "Facebook",
-   "desc": "Unduh media dari Facebook lewat tautan.",
+   "desc": "Unduh dari Facebook lewat tautan.",
    "method": "GET",
    "path": "/downloader/facebook",
    "params": [
@@ -162,7 +162,7 @@
    "category": "downloader",
    "slug": "github",
    "title": "GitHub",
-   "desc": "Unduh media dari GitHub lewat tautan.",
+   "desc": "Unduh dari GitHub lewat tautan.",
    "method": "GET",
    "path": "/downloader/github",
    "params": [
@@ -183,7 +183,7 @@
    "category": "downloader",
    "slug": "gdrive",
    "title": "Google Drive",
-   "desc": "Unduh media dari Google Drive lewat tautan.",
+   "desc": "Unduh dari Google Drive lewat tautan.",
    "method": "GET",
    "path": "/downloader/googledrive",
    "params": [
@@ -204,7 +204,7 @@
    "category": "downloader",
    "slug": "instagram",
    "title": "Instagram",
-   "desc": "Unduh media dari Instagram lewat tautan.",
+   "desc": "Unduh dari Instagram lewat tautan.",
    "method": "GET",
    "path": "/downloader/instagram",
    "params": [
@@ -225,7 +225,7 @@
    "category": "downloader",
    "slug": "kraken-files",
    "title": "Kraken Files",
-   "desc": "Unduh media dari Kraken Files lewat tautan.",
+   "desc": "Unduh dari Kraken Files lewat tautan.",
    "method": "GET",
    "path": "/downloader/krakenfiles",
    "params": [
@@ -246,7 +246,7 @@
    "category": "downloader",
    "slug": "likee",
    "title": "Likee",
-   "desc": "Unduh media dari Likee lewat tautan.",
+   "desc": "Unduh dari Likee lewat tautan.",
    "method": "GET",
    "path": "/downloader/likee",
    "params": [
@@ -267,7 +267,7 @@
    "category": "downloader",
    "slug": "mediafire",
    "title": "MediaFire",
-   "desc": "Unduh media dari MediaFire lewat tautan.",
+   "desc": "Unduh dari MediaFire lewat tautan.",
    "method": "GET",
    "path": "/downloader/mediafire",
    "params": [
@@ -288,7 +288,7 @@
    "category": "downloader",
    "slug": "mega",
    "title": "Mega",
-   "desc": "Unduh media dari Mega lewat tautan.",
+   "desc": "Unduh dari Mega lewat tautan.",
    "method": "GET",
    "path": "/downloader/mega",
    "params": [
@@ -309,7 +309,7 @@
    "category": "downloader",
    "slug": "npm-package",
    "title": "NPM Package",
-   "desc": "Unduh media dari NPM Package lewat tautan.",
+   "desc": "Unduh dari NPM Package lewat tautan.",
    "method": "GET",
    "path": "/downloader/npm",
    "params": [
@@ -325,14 +325,14 @@
    "tier": "unknown",
    "verified": true,
    "example": {
-    "q": "naruto"
+    "q": "lofi"
    }
   },
   {
    "category": "downloader",
    "slug": "pinterest",
    "title": "Pinterest",
-   "desc": "Unduh media dari Pinterest lewat tautan.",
+   "desc": "Unduh dari Pinterest lewat tautan.",
    "method": "GET",
    "path": "/downloader/pinterest",
    "params": [
@@ -353,7 +353,7 @@
    "category": "downloader",
    "slug": "rednote",
    "title": "Rednote",
-   "desc": "Unduh media dari Rednote lewat tautan.",
+   "desc": "Unduh dari Rednote lewat tautan.",
    "method": "GET",
    "path": "/downloader/rednote",
    "params": [
@@ -374,7 +374,7 @@
    "category": "downloader",
    "slug": "savetube",
    "title": "SaveTube",
-   "desc": "Unduh media dari SaveTube lewat tautan.",
+   "desc": "Unduh dari SaveTube lewat tautan.",
    "method": "GET",
    "path": "/downloader/savetube",
    "params": [
@@ -401,30 +401,9 @@
   },
   {
    "category": "downloader",
-   "slug": "scribd",
-   "title": "Scribd",
-   "desc": "Unduh media dari Scribd lewat tautan.",
-   "method": "GET",
-   "path": "/downloader/scribd",
-   "params": [
-    {
-     "name": "url",
-     "in": "query",
-     "type": "url",
-     "role": "url",
-     "required": true,
-     "label": "Link",
-     "placeholder": "https://…"
-    }
-   ],
-   "tier": "unknown",
-   "verified": true
-  },
-  {
-   "category": "downloader",
    "slug": "sfile",
    "title": "SFile",
-   "desc": "Unduh media dari SFile lewat tautan.",
+   "desc": "Unduh dari SFile lewat tautan.",
    "method": "GET",
    "path": "/downloader/sfile",
    "params": [
@@ -445,7 +424,7 @@
    "category": "downloader",
    "slug": "smule",
    "title": "Smule",
-   "desc": "Unduh media dari Smule lewat tautan.",
+   "desc": "Unduh dari Smule lewat tautan.",
    "method": "GET",
    "path": "/downloader/smule",
    "params": [
@@ -466,7 +445,7 @@
    "category": "downloader",
    "slug": "snackvideo",
    "title": "SnackVideo",
-   "desc": "Unduh media dari SnackVideo lewat tautan.",
+   "desc": "Unduh dari SnackVideo lewat tautan.",
    "method": "GET",
    "path": "/downloader/snackvideo",
    "params": [
@@ -487,7 +466,7 @@
    "category": "downloader",
    "slug": "soundcloud",
    "title": "SoundCloud",
-   "desc": "Unduh media dari SoundCloud lewat tautan.",
+   "desc": "Unduh dari SoundCloud lewat tautan.",
    "method": "GET",
    "path": "/downloader/soundcloud",
    "params": [
@@ -508,7 +487,7 @@
    "category": "downloader",
    "slug": "spotify",
    "title": "Spotify",
-   "desc": "Unduh media dari Spotify lewat tautan.",
+   "desc": "Unduh dari Spotify lewat tautan.",
    "method": "GET",
    "path": "/downloader/spotify",
    "params": [
@@ -529,7 +508,7 @@
    "category": "downloader",
    "slug": "spotify-play",
    "title": "Spotify Play",
-   "desc": "Unduh media dari Spotify Play lewat tautan.",
+   "desc": "Unduh dari Spotify Play lewat tautan.",
    "method": "GET",
    "path": "/downloader/spotifyplay",
    "params": [
@@ -545,14 +524,14 @@
    "tier": "unknown",
    "verified": true,
    "example": {
-    "q": "naruto"
+    "q": "lofi"
    }
   },
   {
    "category": "downloader",
    "slug": "terabox",
    "title": "Terabox",
-   "desc": "Unduh media dari Terabox lewat tautan.",
+   "desc": "Unduh dari Terabox lewat tautan.",
    "method": "GET",
    "path": "/downloader/terabox",
    "params": [
@@ -573,7 +552,7 @@
    "category": "downloader",
    "slug": "threads",
    "title": "Threads",
-   "desc": "Unduh media dari Threads lewat tautan.",
+   "desc": "Unduh dari Threads lewat tautan.",
    "method": "GET",
    "path": "/downloader/threads",
    "params": [
@@ -594,7 +573,7 @@
    "category": "downloader",
    "slug": "tiktok",
    "title": "TikTok",
-   "desc": "Unduh media dari TikTok lewat tautan.",
+   "desc": "Unduh dari TikTok lewat tautan.",
    "method": "GET",
    "path": "/downloader/tiktok",
    "params": [
@@ -618,7 +597,7 @@
    "category": "downloader",
    "slug": "twitter",
    "title": "Twitter",
-   "desc": "Unduh media dari Twitter lewat tautan.",
+   "desc": "Unduh dari Twitter lewat tautan.",
    "method": "GET",
    "path": "/downloader/twitter",
    "params": [
@@ -637,30 +616,9 @@
   },
   {
    "category": "downloader",
-   "slug": "videy",
-   "title": "Videy",
-   "desc": "Unduh media dari Videy lewat tautan.",
-   "method": "GET",
-   "path": "/downloader/videy",
-   "params": [
-    {
-     "name": "url",
-     "in": "query",
-     "type": "url",
-     "role": "url",
-     "required": true,
-     "label": "Link",
-     "placeholder": "https://…"
-    }
-   ],
-   "tier": "unknown",
-   "verified": true
-  },
-  {
-   "category": "downloader",
    "slug": "webmusic",
    "title": "WebMusic",
-   "desc": "Unduh media dari WebMusic lewat tautan.",
+   "desc": "Unduh dari WebMusic lewat tautan.",
    "method": "GET",
    "path": "/downloader/webmusic",
    "params": [
@@ -681,7 +639,7 @@
    "category": "downloader",
    "slug": "youtube-mp3",
    "title": "YouTube-MP3",
-   "desc": "Unduh media dari YouTube-MP3 lewat tautan.",
+   "desc": "Unduh dari YouTube-MP3 lewat tautan.",
    "method": "GET",
    "path": "/downloader/ytmp3",
    "params": [
@@ -705,7 +663,7 @@
    "category": "downloader",
    "slug": "youtube-mp4",
    "title": "YouTube-MP4",
-   "desc": "Unduh media dari YouTube-MP4 lewat tautan.",
+   "desc": "Unduh dari YouTube-MP4 lewat tautan.",
    "method": "GET",
    "path": "/downloader/ytmp4",
    "params": [
@@ -737,9 +695,2305 @@
    "category": "downloader",
    "slug": "youtube-play",
    "title": "YT-Play",
-   "desc": "Unduh media dari YT-Play lewat tautan.",
+   "desc": "Unduh dari YT-Play lewat tautan.",
    "method": "GET",
    "path": "/downloader/ytplay",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "lofi"
+   }
+  },
+  {
+   "category": "downloader",
+   "slug": "youtube-play-video",
+   "title": "Youtube Play (video)",
+   "desc": "Unduh dari Youtube Play (video) lewat tautan.",
+   "method": "GET",
+   "path": "/downloader/ytplayvid",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "lofi"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "alisia",
+   "title": "Alisia",
+   "desc": "Ngobrol dengan Alisia.",
+   "method": "GET",
+   "path": "/ai/alisia",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "andisearch",
+   "title": "Andisearch",
+   "desc": "Ngobrol dengan Andisearch.",
+   "method": "GET",
+   "path": "/ai/andisearch",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "chat-gpt",
+   "title": "ChatGPT",
+   "desc": "Ngobrol dengan ChatGPT.",
+   "method": "GET",
+   "path": "/ai/chatgpt",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "chat-claude",
+   "title": "Claude",
+   "desc": "Ngobrol dengan Claude.",
+   "method": "GET",
+   "path": "/ai/claude",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "chat-copilot",
+   "title": "Copilot",
+   "desc": "Ngobrol dengan Copilot.",
+   "method": "GET",
+   "path": "/ai/copilot",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "deepimg",
+   "title": "DeepImg",
+   "desc": "Gambar dan video AI: DeepImg.",
+   "method": "GET",
+   "path": "/ai/deepimg",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "deepsearch",
+   "title": "DeepSearch",
+   "desc": "Ngobrol dengan DeepSearch.",
+   "method": "GET",
+   "path": "/ai/deepsearch",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "chat-deepseek",
+   "title": "DeepSeek",
+   "desc": "Ngobrol dengan DeepSeek.",
+   "method": "GET",
+   "path": "/ai/deepseek",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "tools",
+   "slug": "teks-ke-suara-dracin",
+   "title": "Teks ke suara (Dracin)",
+   "desc": "Alat bantu: Teks ke suara (Dracin).",
+   "method": "GET",
+   "path": "/ai/dracin-tts",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    },
+    {
+     "name": "speed",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Kecepatan"
+    },
+    {
+     "name": "volume",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Volume"
+    },
+    {
+     "name": "music",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Musik latar"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "dream-analyze",
+   "title": "Dream Analyze",
+   "desc": "Ngobrol dengan Dream Analyze.",
+   "method": "GET",
+   "path": "/ai/dreamanalyze",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "duck",
+   "title": "Duck",
+   "desc": "Ngobrol dengan Duck.",
+   "method": "GET",
+   "path": "/ai/duck",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    },
+    {
+     "name": "model",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Model"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "epsilon",
+   "title": "Epsilon",
+   "desc": "Ngobrol dengan Epsilon.",
+   "method": "GET",
+   "path": "/ai/epsilon",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "felo",
+   "title": "Felo",
+   "desc": "Ngobrol dengan Felo.",
+   "method": "GET",
+   "path": "/ai/felo",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "flux-v1",
+   "title": "Flux v1",
+   "desc": "Gambar dan video AI: Flux v1.",
+   "method": "GET",
+   "path": "/ai/v1/flux",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "tools",
+   "slug": "teks-ke-suara-gemini",
+   "title": "Teks ke suara (Gemini)",
+   "desc": "Alat bantu: Teks ke suara (Gemini).",
+   "method": "GET",
+   "path": "/ai/gemini-tts",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "chat-gemini",
+   "title": "Gemini",
+   "desc": "Ngobrol dengan Gemini.",
+   "method": "GET",
+   "path": "/ai/gemini",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    },
+    {
+     "name": "session_id",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "ID sesi"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "gitagpt",
+   "title": "GitaGPT",
+   "desc": "Ngobrol dengan GitaGPT.",
+   "method": "GET",
+   "path": "/ai/gitagpt",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "glm",
+   "title": "GLM",
+   "desc": "Ngobrol dengan GLM.",
+   "method": "GET",
+   "path": "/ai/glm",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    },
+    {
+     "name": "model",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Model"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "gpt-3-5-turbo",
+   "title": "GPT-3.5 Turbo",
+   "desc": "Ngobrol dengan GPT-3.5 Turbo.",
+   "method": "GET",
+   "path": "/ai/gpt-3.5-turbo",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "tools",
+   "slug": "grammar-check",
+   "title": "Grammar Check",
+   "desc": "Alat bantu: Grammar Check.",
+   "method": "GET",
+   "path": "/ai/grammarcheck",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "heck",
+   "title": "Heck",
+   "desc": "Ngobrol dengan Heck.",
+   "method": "GET",
+   "path": "/ai/heck",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    },
+    {
+     "name": "model",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Model"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "ideogram",
+   "title": "Ideogram",
+   "desc": "Gambar dan video AI: Ideogram.",
+   "method": "GET",
+   "path": "/ai/ideogram",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "gambar-ke-prompt",
+   "title": "Gambar ke prompt",
+   "desc": "Gambar dan video AI: Gambar ke prompt.",
+   "method": "GET",
+   "path": "/ai/image2prompt",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "ai",
+   "slug": "islamcity",
+   "title": "IslamCity",
+   "desc": "Ngobrol dengan IslamCity.",
+   "method": "GET",
+   "path": "/ai/islamcity",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "islamic",
+   "title": "Islamic",
+   "desc": "Ngobrol dengan Islamic.",
+   "method": "GET",
+   "path": "/ai/islamic",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "jadve",
+   "title": "Jadve",
+   "desc": "Ngobrol dengan Jadve.",
+   "method": "GET",
+   "path": "/ai/jadve",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "jeeves",
+   "title": "Jeeves",
+   "desc": "Ngobrol dengan Jeeves.",
+   "method": "GET",
+   "path": "/ai/jeeves",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "kimi",
+   "title": "Kimi",
+   "desc": "Ngobrol dengan Kimi.",
+   "method": "GET",
+   "path": "/ai/kimi",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "llamacoder",
+   "title": "LlamaCoder",
+   "desc": "Ngobrol dengan LlamaCoder.",
+   "method": "GET",
+   "path": "/ai/llamacoder",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    },
+    {
+     "name": "model",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Model"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "lumin",
+   "title": "Lumin",
+   "desc": "Ngobrol dengan Lumin.",
+   "method": "GET",
+   "path": "/ai/lumin",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "magicstudio",
+   "title": "MagicStudio",
+   "desc": "Gambar dan video AI: MagicStudio.",
+   "method": "GET",
+   "path": "/ai/magicstudio",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "mathgpt",
+   "title": "MathGPT",
+   "desc": "Ngobrol dengan MathGPT.",
+   "method": "GET",
+   "path": "/ai/mathgpt",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "monica",
+   "title": "Monica",
+   "desc": "Ngobrol dengan Monica.",
+   "method": "GET",
+   "path": "/ai/monica",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "morphic",
+   "title": "Morphic",
+   "desc": "Ngobrol dengan Morphic.",
+   "method": "GET",
+   "path": "/ai/morphic",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "muslim",
+   "title": "Muslim",
+   "desc": "Ngobrol dengan Muslim.",
+   "method": "GET",
+   "path": "/ai/muslim",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "natalie",
+   "title": "Natalie",
+   "desc": "Ngobrol dengan Natalie.",
+   "method": "GET",
+   "path": "/ai/Natalie",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "nexray",
+   "title": "NexRay",
+   "desc": "Ngobrol dengan NexRay.",
+   "method": "GET",
+   "path": "/ai/nexray",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "nowtech",
+   "title": "Nowtech",
+   "desc": "Ngobrol dengan Nowtech.",
+   "method": "GET",
+   "path": "/ai/nowtech",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "openai",
+   "title": "OpenAI",
+   "desc": "Ngobrol dengan OpenAI.",
+   "method": "GET",
+   "path": "/ai/openai",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "overchat",
+   "title": "Overchat",
+   "desc": "Ngobrol dengan Overchat.",
+   "method": "GET",
+   "path": "/ai/overchat",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "perplexity",
+   "title": "Perplexity",
+   "desc": "Ngobrol dengan Perplexity.",
+   "method": "GET",
+   "path": "/ai/perplexity",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "powerbrain",
+   "title": "PowerBrain",
+   "desc": "Ngobrol dengan PowerBrain.",
+   "method": "GET",
+   "path": "/ai/powerbrain",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "public",
+   "title": "Public",
+   "desc": "Ngobrol dengan Public.",
+   "method": "GET",
+   "path": "/ai/public",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "quillbot",
+   "title": "QuillBot",
+   "desc": "Ngobrol dengan QuillBot.",
+   "method": "GET",
+   "path": "/ai/quillbot",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "riple",
+   "title": "Riple",
+   "desc": "Ngobrol dengan Riple.",
+   "method": "GET",
+   "path": "/ai/riple",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "schoolhub",
+   "title": "SchoolHub",
+   "desc": "Ngobrol dengan SchoolHub.",
+   "method": "GET",
+   "path": "/ai/schoolhub",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "tools",
+   "slug": "tanya-tentang-gambar",
+   "title": "Tanya tentang gambar",
+   "desc": "Alat bantu: Tanya tentang gambar.",
+   "method": "GET",
+   "path": "/ai/screnapp",
+   "params": [
+    {
+     "name": "url_image",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "URL gambar",
+     "placeholder": "https://…/gambar.jpg"
+    },
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "url_image": "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png",
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "simi-simi",
+   "title": "Simi Simi",
+   "desc": "Ngobrol dengan Simi Simi.",
+   "method": "GET",
+   "path": "/ai/simisimi",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "skole",
+   "title": "Skole",
+   "desc": "Ngobrol dengan Skole.",
+   "method": "GET",
+   "path": "/ai/skole",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "sologo",
+   "title": "Sologo",
+   "desc": "Gambar dan video AI: Sologo.",
+   "method": "GET",
+   "path": "/ai/sologo",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "story",
+   "title": "Story",
+   "desc": "Ngobrol dengan Story.",
+   "method": "GET",
+   "path": "/ai/story",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    },
+    {
+     "name": "mode",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Mode"
+    },
+    {
+     "name": "length",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Panjang"
+    },
+    {
+     "name": "creative",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Kreativitas"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "music",
+   "slug": "suno",
+   "title": "Suno",
+   "desc": "Musik: Suno.",
+   "method": "GET",
+   "path": "/ai/suno",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "text-to-image-v1",
+   "title": "Text to Image v1",
+   "desc": "Gambar dan video AI: Text to Image v1.",
+   "method": "GET",
+   "path": "/ai/v1/text2image",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "turbochat",
+   "title": "TurboChat",
+   "desc": "Ngobrol dengan TurboChat.",
+   "method": "GET",
+   "path": "/ai/turbochat",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "turboseek",
+   "title": "Turboseek",
+   "desc": "Ngobrol dengan Turboseek.",
+   "method": "GET",
+   "path": "/ai/turboseek",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "veo2",
+   "title": "Veo2",
+   "desc": "Gambar dan video AI: Veo2.",
+   "method": "GET",
+   "path": "/ai/veo2",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "vider",
+   "title": "Vider",
+   "desc": "Gambar dan video AI: Vider.",
+   "method": "GET",
+   "path": "/ai/vider",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "webpilot",
+   "title": "Webpilot",
+   "desc": "Ngobrol dengan Webpilot.",
+   "method": "GET",
+   "path": "/ai/webpilot",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "write-cream",
+   "title": "Write Cream",
+   "desc": "Ngobrol dengan Write Cream.",
+   "method": "GET",
+   "path": "/ai/writecream",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    },
+    {
+     "name": "logic",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Instruksi / peran AI"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "image-ai",
+   "slug": "write-cream-image",
+   "title": "Write Cream Image",
+   "desc": "Gambar dan video AI: Write Cream Image.",
+   "method": "GET",
+   "path": "/ai/writecreamimg",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    },
+    {
+     "name": "ratio",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Rasio"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "zahanat",
+   "title": "Zahanat",
+   "desc": "Ngobrol dengan Zahanat.",
+   "method": "GET",
+   "path": "/ai/zahanat",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "blur-wajah",
+   "title": "Blur wajah",
+   "desc": "Gambar dan video AI: Blur wajah.",
+   "method": "GET",
+   "path": "/tools/blurface",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "cek-resi",
+   "title": "Cek Resi",
+   "desc": "Alat bantu: Cek Resi.",
+   "method": "GET",
+   "path": "/tools/cekresi",
+   "params": [
+    {
+     "name": "noresi",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Nomor resi"
+    },
+    {
+     "name": "ekspedisi",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Ekspedisi (mis. jne)"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "image-ai",
+   "slug": "colorize",
+   "title": "Colorize",
+   "desc": "Gambar dan video AI: Colorize.",
+   "method": "GET",
+   "path": "/tools/colorize",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "converter",
+   "title": "Converter",
+   "desc": "Alat bantu: Converter.",
+   "method": "GET",
+   "path": "/tools/converter",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    },
+    {
+     "name": "format",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Format"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "emoji-gif",
+   "title": "Emoji GIF",
+   "desc": "Alat bantu: Emoji GIF.",
+   "method": "GET",
+   "path": "/tools/emojigif",
+   "params": [
+    {
+     "name": "emoji",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Emoji"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "emoji-mix",
+   "title": "Emoji Mix",
+   "desc": "Alat bantu: Emoji Mix.",
+   "method": "GET",
+   "path": "/tools/emojimix",
+   "params": [
+    {
+     "name": "emoji1",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Emoji 1"
+    },
+    {
+     "name": "emoji2",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Emoji 2"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "emojipedia",
+   "title": "Emojipedia",
+   "desc": "Alat bantu: Emojipedia.",
+   "method": "GET",
+   "path": "/tools/emojipedia",
+   "params": [
+    {
+     "name": "emoji",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Emoji"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "image-ai",
+   "slug": "enhancer",
+   "title": "Enhancer",
+   "desc": "Gambar dan video AI: Enhancer.",
+   "method": "GET",
+   "path": "/tools/enhancer",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    },
+    {
+     "name": "resolusi",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Resolusi"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "image-ai",
+   "slug": "hd-video",
+   "title": "HD Video",
+   "desc": "Gambar dan video AI: HD Video.",
+   "method": "GET",
+   "path": "/tools/hdvideo",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "image-to-qr",
+   "title": "Image To QR",
+   "desc": "Alat bantu: Image To QR.",
+   "method": "GET",
+   "path": "/tools/image2qr",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "baca-teks-di-gambar",
+   "title": "Baca teks di gambar",
+   "desc": "Alat bantu: Baca teks di gambar.",
+   "method": "GET",
+   "path": "/tools/ocr",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "qr-code",
+   "title": "QR Code",
+   "desc": "Alat bantu: QR Code.",
+   "method": "GET",
+   "path": "/tools/qrcode",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "remini",
+   "title": "Remini",
+   "desc": "Gambar dan video AI: Remini.",
+   "method": "GET",
+   "path": "/tools/remini",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "image-ai",
+   "slug": "removebg",
+   "title": "Removebg",
+   "desc": "Gambar dan video AI: Removebg.",
+   "method": "GET",
+   "path": "/tools/removebg",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "music",
+   "slug": "remove-vocal",
+   "title": "Remove Vocal",
+   "desc": "Musik: Remove Vocal.",
+   "method": "GET",
+   "path": "/tools/removevokal",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "website-screenshot",
+   "title": "Website Screenshot",
+   "desc": "Alat bantu: Website Screenshot.",
+   "method": "GET",
+   "path": "/tools/ssweb",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    },
+    {
+     "name": "width",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Width"
+    },
+    {
+     "name": "height",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Height"
+    },
+    {
+     "name": "device_scale",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Device_scale"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "downloader",
+   "slug": "telegram-sticker",
+   "title": "Telegram Sticker",
+   "desc": "Unduh dari Telegram Sticker lewat tautan.",
+   "method": "GET",
+   "path": "/tools/telegram-sticker",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "tiktok-hashtags",
+   "title": "TikTok Hashtags",
+   "desc": "Alat bantu: TikTok Hashtags.",
+   "method": "GET",
+   "path": "/tools/tiktokhashtags",
+   "params": [
+    {
+     "name": "hashtags",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Hashtags"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "translate",
+   "title": "Translate",
+   "desc": "Alat bantu: Translate.",
+   "method": "GET",
+   "path": "/tools/translate",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    },
+    {
+     "name": "lang",
+     "in": "query",
+     "type": "text",
+     "role": "lang",
+     "required": true,
+     "label": "Kode bahasa",
+     "placeholder": "id"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "SerbaGuna",
+    "lang": "id"
+   }
+  },
+  {
+   "category": "tools",
+   "slug": "teks-ke-suara-google",
+   "title": "Teks ke suara (Google)",
+   "desc": "Alat bantu: Teks ke suara (Google).",
+   "method": "GET",
+   "path": "/tools/tts-google",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "SerbaGuna"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "unblur-image",
+   "title": "Unblur Image",
+   "desc": "Gambar dan video AI: Unblur Image.",
+   "method": "GET",
+   "path": "/tools/unblur",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "image-ai",
+   "slug": "upscale",
+   "title": "Upscale",
+   "desc": "Gambar dan video AI: Upscale.",
+   "method": "GET",
+   "path": "/tools/upscale",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    },
+    {
+     "name": "resolusi",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Resolusi"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "username-generator",
+   "title": "Username Generator",
+   "desc": "Alat bantu: Username Generator.",
+   "method": "GET",
+   "path": "/tools/usernamegen",
+   "params": [
+    {
+     "name": "name",
+     "in": "query",
+     "type": "text",
+     "role": "name",
+     "required": true,
+     "label": "Nama"
+    },
+    {
+     "name": "mode",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Mode"
+    },
+    {
+     "name": "theme",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Tema"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "name": "Budi"
+   }
+  },
+  {
+   "category": "music",
+   "slug": "kenali-lagu",
+   "title": "Kenali lagu",
+   "desc": "Musik: Kenali lagu.",
+   "method": "GET",
+   "path": "/tools/whatsmusic",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "image-ai",
+   "slug": "wink-hdr",
+   "title": "Wink HDR",
+   "desc": "Gambar dan video AI: Wink HDR.",
+   "method": "GET",
+   "path": "/tools/wink",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    },
+    {
+     "name": "type",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Tipe"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "fun",
+   "slug": "hitung-winrate-mlbb",
+   "title": "Hitung Winrate MLBB",
+   "desc": "Hiburan: Hitung Winrate MLBB.",
+   "method": "GET",
+   "path": "/tools/winrate-mlbb",
+   "params": [
+    {
+     "name": "total_match",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Total pertandingan"
+    },
+    {
+     "name": "wr_now",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Win rate sekarang (%)"
+    },
+    {
+     "name": "wr_target",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Win rate target (%)"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "ringkas-video-youtube",
+   "title": "Ringkas video YouTube",
+   "desc": "Alat bantu: Ringkas video YouTube.",
+   "method": "GET",
+   "path": "/tools/v1/youtube-summarize",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "tools",
+   "slug": "youtube-transcribe",
+   "title": "YouTube Transcribe",
+   "desc": "Alat bantu: YouTube Transcribe.",
+   "method": "GET",
+   "path": "/tools/yt-transcribe",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "8-font",
+   "title": "8 Font",
+   "desc": "Cari di 8 Font.",
+   "method": "GET",
+   "path": "/search/8font",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    },
+    {
+     "name": "page",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Halaman"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "apple-music",
+   "title": "Apple Music",
+   "desc": "Cari di Apple Music.",
+   "method": "GET",
+   "path": "/search/applemusic",
    "params": [
     {
      "name": "q",
@@ -757,12 +3011,12 @@
    }
   },
   {
-   "category": "downloader",
-   "slug": "youtube-playvid",
-   "title": "YT-Playvid",
-   "desc": "Unduh media dari YT-Playvid lewat tautan.",
+   "category": "search",
+   "slug": "bilibili",
+   "title": "Bilibili",
+   "desc": "Cari di Bilibili.",
    "method": "GET",
-   "path": "/downloader/ytplayvid",
+   "path": "/search/bilibili",
    "params": [
     {
      "name": "q",
@@ -778,6 +3032,856 @@
    "example": {
     "q": "naruto"
    }
+  },
+  {
+   "category": "search",
+   "slug": "bing-image",
+   "title": "Bing Image",
+   "desc": "Cari di Bing Image.",
+   "method": "GET",
+   "path": "/search/bingimage",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "brave",
+   "title": "Brave",
+   "desc": "Cari di Brave.",
+   "method": "GET",
+   "path": "/search/brave",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "capcut",
+   "title": "CapCut",
+   "desc": "Cari di CapCut.",
+   "method": "GET",
+   "path": "/search/capcut",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "douyin",
+   "title": "Douyin",
+   "desc": "Cari di Douyin.",
+   "method": "GET",
+   "path": "/search/douyin",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "github",
+   "title": "GitHub",
+   "desc": "Cari di GitHub.",
+   "method": "GET",
+   "path": "/search/github",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "google-image",
+   "title": "Google Image",
+   "desc": "Cari di Google Image.",
+   "method": "GET",
+   "path": "/search/googleimage",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "gsmarena",
+   "title": "GSMArena",
+   "desc": "Cari di GSMArena.",
+   "method": "GET",
+   "path": "/search/gsmarena",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "istock",
+   "title": "iStock",
+   "desc": "Cari di iStock.",
+   "method": "GET",
+   "path": "/search/istock",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "lirik",
+   "title": "Lyrics",
+   "desc": "Cari di Lyrics.",
+   "method": "GET",
+   "path": "/search/lyrics",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "npm-package",
+   "title": "NPM Package",
+   "desc": "Cari di NPM Package.",
+   "method": "GET",
+   "path": "/search/npmjs",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "pinterest",
+   "title": "Pinterest",
+   "desc": "Cari di Pinterest.",
+   "method": "GET",
+   "path": "/search/pinterest",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "pinterest-video",
+   "title": "Pinterest Video",
+   "desc": "Cari di Pinterest Video.",
+   "method": "GET",
+   "path": "/search/pinterestvideo",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "playstore",
+   "title": "Play Store",
+   "desc": "Cari di Play Store.",
+   "method": "GET",
+   "path": "/search/playstore",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "resep-masakan",
+   "title": "Resep masakan",
+   "desc": "Cari di Resep masakan.",
+   "method": "GET",
+   "path": "/search/resep",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "sfile",
+   "title": "SFile",
+   "desc": "Cari di SFile.",
+   "method": "GET",
+   "path": "/search/sfile",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "soundcloud",
+   "title": "SoundCloud",
+   "desc": "Cari di SoundCloud.",
+   "method": "GET",
+   "path": "/search/soundcloud",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "spotify",
+   "title": "Spotify",
+   "desc": "Cari di Spotify.",
+   "method": "GET",
+   "path": "/search/spotify",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "stickerly",
+   "title": "Stickerly",
+   "desc": "Cari di Stickerly.",
+   "method": "GET",
+   "path": "/search/stickerly",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "tidal",
+   "title": "Tidal",
+   "desc": "Cari di Tidal.",
+   "method": "GET",
+   "path": "/search/tidal",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    },
+    {
+     "name": "type",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Tipe"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "tiktok",
+   "title": "TikTok",
+   "desc": "Cari di TikTok.",
+   "method": "GET",
+   "path": "/search/tiktok",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "tiktok-photo",
+   "title": "TikTok Photo",
+   "desc": "Cari di TikTok Photo.",
+   "method": "GET",
+   "path": "/search/tiktokphoto",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "tiktok-trending",
+   "title": "TikTok Trending",
+   "desc": "Cari di TikTok Trending.",
+   "method": "GET",
+   "path": "/search/tiktoktrend",
+   "params": [
+    {
+     "name": "id",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Kode wilayah (mis. ID)"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "search",
+   "slug": "wallcraft",
+   "title": "Wallcraft",
+   "desc": "Cari di Wallcraft.",
+   "method": "GET",
+   "path": "/search/wallcraft",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "wikipedia",
+   "title": "Wikipedia",
+   "desc": "Cari di Wikipedia.",
+   "method": "GET",
+   "path": "/search/wikipedia",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "youtube",
+   "title": "YouTube",
+   "desc": "Cari di YouTube.",
+   "method": "GET",
+   "path": "/search/youtube",
+   "params": [
+    {
+     "name": "q",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "q": "naruto"
+   }
+  },
+  {
+   "category": "info",
+   "slug": "cuaca",
+   "title": "Cuaca",
+   "desc": "Info: Cuaca.",
+   "method": "GET",
+   "path": "/information/cuaca",
+   "params": [
+    {
+     "name": "kota",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Kota"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "kota": "Jakarta"
+   }
+  },
+  {
+   "category": "info",
+   "slug": "kurs-mata-uang",
+   "title": "Kurs mata uang",
+   "desc": "Info: Kurs mata uang.",
+   "method": "GET",
+   "path": "/information/curs",
+   "params": [
+    {
+     "name": "amount",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Jumlah"
+    },
+    {
+     "name": "source",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Mata uang asal (mis. USD)"
+    },
+    {
+     "name": "target",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Mata uang tujuan (mis. IDR)"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "info",
+   "slug": "gempa",
+   "title": "Info Gempa",
+   "desc": "Info: Info Gempa.",
+   "method": "GET",
+   "path": "/information/gempa",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "info",
+   "slug": "grow-a-garden-stock",
+   "title": "Grow A Garden Stock",
+   "desc": "Info: Grow A Garden Stock.",
+   "method": "GET",
+   "path": "/information/growagarden",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "info",
+   "slug": "hari-libur-nasional",
+   "title": "Hari Libur Nasional",
+   "desc": "Info: Hari Libur Nasional.",
+   "method": "GET",
+   "path": "/information/hari-libur",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "info",
+   "slug": "jadwal-bola",
+   "title": "Jadwal-Sepakbola",
+   "desc": "Info: Jadwal-Sepakbola.",
+   "method": "GET",
+   "path": "/information/jadwalbola",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "islami",
+   "slug": "jadwal-sholat",
+   "title": "Jadwal Sholat",
+   "desc": "Islami: Jadwal Sholat.",
+   "method": "GET",
+   "path": "/information/jadwalsholat",
+   "params": [
+    {
+     "name": "kota",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Kota"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "kota": "Jakarta"
+   }
+  },
+  {
+   "category": "info",
+   "slug": "jadwal-tv",
+   "title": "Jadwal TV",
+   "desc": "Info: Jadwal TV.",
+   "method": "GET",
+   "path": "/information/jadwaltv",
+   "params": [
+    {
+     "name": "channel",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Channel TV"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "news",
+   "slug": "antara",
+   "title": "Antara",
+   "desc": "Berita terbaru dari Antara.",
+   "method": "GET",
+   "path": "/berita/antara",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "cnbc-indonesia",
+   "title": "CNBC Indonesia",
+   "desc": "Berita terbaru dari CNBC Indonesia.",
+   "method": "GET",
+   "path": "/berita/cnbcindonesia",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "cnn",
+   "title": "CNN",
+   "desc": "Berita terbaru dari CNN.",
+   "method": "GET",
+   "path": "/berita/cnn",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "free-fire-news",
+   "title": "Free Fire News",
+   "desc": "Berita terbaru dari Free Fire News.",
+   "method": "GET",
+   "path": "/berita/ffnews",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "jkt48",
+   "title": "JKT48",
+   "desc": "Berita terbaru dari JKT48.",
+   "method": "GET",
+   "path": "/berita/jkt48",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "kompas",
+   "title": "Kompas",
+   "desc": "Berita terbaru dari Kompas.",
+   "method": "GET",
+   "path": "/berita/kompas",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "merdeka",
+   "title": "Merdeka",
+   "desc": "Berita terbaru dari Merdeka.",
+   "method": "GET",
+   "path": "/berita/merdeka",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "mlbb-news",
+   "title": "MLBB News",
+   "desc": "Berita terbaru dari MLBB News.",
+   "method": "GET",
+   "path": "/berita/mlbb",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "sindo-news",
+   "title": "Sindo News",
+   "desc": "Berita terbaru dari Sindo News.",
+   "method": "GET",
+   "path": "/berita/sindonews",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "suara",
+   "title": "Suara",
+   "desc": "Berita terbaru dari Suara.",
+   "method": "GET",
+   "path": "/berita/suara",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
   }
  ]
 }

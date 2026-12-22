@@ -78,6 +78,8 @@ function buildRequest(ep, provider, values = {}, files = {}) {
 
   const path = ep.path.replace(/\{([^}]+)\}/g, (_, n) => {
     if (isEmpty(vals[n])) throw new RequestError('MISSING', `Parameter "${n}" wajib diisi`);
+    // "." dan ".." tidak di-encode dan akan menggeser path di sisi penyedia.
+    if (/^\s*\.{1,2}\s*$/.test(String(vals[n]))) throw new RequestError('MISSING', `Parameter "${n}" tidak valid`);
     return encodeURIComponent(vals[n]);
   });
   const url = new URL(provider.base + path);

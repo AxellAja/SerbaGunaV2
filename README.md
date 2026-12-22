@@ -56,7 +56,9 @@ Ada dua cara:
 
 | Penyedia | Di katalog | Catatan |
 |---|---|---|
-| LolHuman, Nexray, Gencipta | sebagian | Baru sebagian dokumentasi yang disalin |
+| Nexray | sebagian | Kategori downloader, AI, alat, pencarian, info, berita. Tidak butuh key |
+| LolHuman | sebagian | Halaman pertama daftar semua, plus kategori information, searcher, downloader, islami. Butuh key |
+| Gencipta | sebagian | Baru satu endpoint (TikTok). Butuh key |
 | Fgsi, Neoxr, Velyn, Anabot, Xrina, api-cloud, api-faa | belum | Dokumentasi belum bisa dibaca; butuh daftar endpoint |
 
 Endpoint disalin dari halaman dokumentasi dan bisa berubah sewaktu-waktu. Buka jendela **Status Server** di aplikasi untuk menguji yang aktif.
@@ -66,7 +68,7 @@ Endpoint disalin dari halaman dokumentasi dan bisa berubah sewaktu-waktu. Buka j
 - Dikunci password; percobaan salah berulang dikunci sementara.
 - Pembatasan laju per IP, pemeriksaan asal permintaan, Content-Security-Policy ketat.
 - Key disamarkan bila penyedia memantulkannya di respons.
-- Kategori sensitif sengaja tidak disertakan: konten dewasa, pencarian data pribadi/stalking, pembuat dokumen atau bukti palsu, bypass captcha/iklan, serta endpoint akun/dompet/operator.
+- Kategori sensitif sengaja tidak disertakan: konten dewasa, pencarian data pribadi/stalking, pembuat dokumen atau bukti palsu, bypass captcha/iklan/paywall, pembuang watermark, ubah foto orang jadi video, serta endpoint akun/dompet/operator.
 
 Penguncian dan pembatasan laju disimpan di memori tiap instance fungsi, jadi sifatnya pengaman dasar. Pakai password yang panjang.
 

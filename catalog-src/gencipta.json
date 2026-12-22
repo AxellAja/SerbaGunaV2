@@ -17,7 +17,7 @@
    "category": "downloader",
    "slug": "tiktok",
    "title": "TikTok",
-   "desc": "Unduh media dari TikTok lewat tautan.",
+   "desc": "Unduh dari TikTok lewat tautan.",
    "method": "GET",
    "path": "/api/downloader/tiktok",
    "params": [

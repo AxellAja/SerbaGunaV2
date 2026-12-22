@@ -41,3 +41,197 @@ GET|/downloader/ytmp4|url*,resolusi|YouTube-MP4
 GET|/downloader/v1/ytmp4|url*,resolusi|YouTube-MP4 v1
 GET|/downloader/ytplay|q*|YT-Play
 GET|/downloader/ytplayvid|q*|YT-Playvid
+# --- otomatis dari halaman dokumentasi ---
+# sumber: https://api.nexray.eu.cc/category/ai
+@ai
+GET|/ai/alisia|text*|Alisia
+GET|/ai/andisearch|text*|Andisearch
+GET|/ai/bypass|text*|Bypass
+GET|/ai/chatgpt|text*|ChatGPT
+GET|/ai/claude|text*|Claude
+GET|/ai/copilot|text*|Copilot
+GET|/ai/deepimg|prompt*|DeepImg
+GET|/ai/deepsearch|text*|DeepSearch
+GET|/ai/deepseek|text*|DeepSeek
+GET|/ai/dgaf|text*|Dgaf
+GET|/ai/dolphin|text*,template|Dolphin
+GET|/ai/dracin-tts|text*,speed,volume,music|Dracin Tts
+GET|/ai/dreamanalyze|text*|Dream Analyze
+GET|/ai/duck|text*,model|Duck
+GET|/ai/epsilon|text*|Epsilon
+GET|/ai/felo|text*|Felo
+GET|/ai/v1/flux|prompt*|Flux v1
+GET|/ai/gemini-tts|text*|Gemini Tts
+GET|/ai/gemini|text*,session_id|Gemini
+GET|/ai/gitagpt|text*|GitaGPT
+GET|/ai/glm|text*,model|GLM
+GET|/ai/gpt-3.5-turbo|text*|GPT-3.5 Turbo
+POST|/ai/gptimage|image*(file),param*|GPT Image
+GET|/ai/grammarcheck|text*|Grammar Check
+GET|/ai/hammer|text*,model*|Hammer
+GET|/ai/heck|text*,model|Heck
+GET|/ai/ideogram|prompt*|Ideogram
+GET|/ai/image2prompt|url*|Image to Prompt
+GET|/ai/islamcity|text*|IslamCity
+GET|/ai/islamic|text*|Islamic
+GET|/ai/jadve|text*|Jadve
+GET|/ai/jeeves|text*|Jeeves
+GET|/ai/kimi|text*|Kimi
+GET|/ai/llamacoder|text*,model|LlamaCoder
+GET|/ai/lumin|text*|Lumin
+GET|/ai/magicstudio|prompt*|MagicStudio
+GET|/ai/mathgpt|text*|MathGPT
+GET|/ai/monica|text*|Monica
+GET|/ai/morphic|text*|Morphic
+GET|/ai/muslim|text*|Muslim
+POST|/ai/nanobanana|image*(file),param*|Nano Banana
+GET|/ai/Natalie|text*|Natalie
+GET|/ai/nexray|text*|NexRay
+GET|/ai/nowtech|text*|Nowtech
+GET|/ai/openai|text*|OpenAI
+GET|/ai/overchat|text*|Overchat
+GET|/ai/perplexity|text*|Perplexity
+GET|/ai/powerbrain|text*|PowerBrain
+GET|/ai/public|text*|Public
+GET|/ai/quillbot|text*|QuillBot
+GET|/ai/riple|text*|Riple
+GET|/ai/schoolhub|text*|SchoolHub
+GET|/ai/screnapp|url_image*,text*|Scren App
+GET|/ai/simisimi|text*|Simi Simi
+GET|/ai/skole|text*|Skole
+GET|/ai/sologo|prompt*|Sologo
+GET|/ai/story|prompt*,mode,length,creative|Story
+GET|/ai/suno|prompt*|Suno
+GET|/ai/v1/text2image|prompt*|Text to Image v1
+GET|/ai/turbochat|text*|TurboChat
+GET|/ai/turboseek|text*|Turboseek
+GET|/ai/venice|text*|Venice
+GET|/ai/veo2|prompt*|Veo2
+GET|/ai/veo3|prompt*,image_url*|Veo3
+GET|/ai/vider|prompt*|Vider
+GET|/ai/webpilot|text*|Webpilot
+GET|/ai/writecream|text*,logic*|Write Cream
+GET|/ai/writecreamimg|prompt*,ratio|Write Cream Image
+GET|/ai/zahanat|text*|Zahanat
+# sumber: https://api.nexray.eu.cc/category/tools
+@tools
+GET|/tools/alightmotion|url*|Alight-Motion
+GET|/tools/blurface|url*|Blur-Face
+POST|/tools/bypass/cf|url*,siteKey,mode*,source|Bypass Cloudflare
+GET|/tools/cekresi|noresi*,ekspedisi*|Cek Resi
+POST|/tools/codeconvert|file*(file),mode*|Code Converter
+GET|/tools/colorize|url*|Colorize
+GET|/tools/converter|url*,format|Converter
+GET|/tools/dewatermark|url*|DeWatermark
+GET|/tools/v1/dewatermark|url*|DeWatermark v1
+GET|/tools/v2/dewatermark|url*|DeWatermark v2
+GET|/tools/emojigif|emoji*|Emoji-Gif
+GET|/tools/emojimix|emoji1*,emoji2*|Emoji-Mix
+GET|/tools/emojipedia|emoji*|Emojipedia
+GET|/tools/enhancer|url*,resolusi*|Enhancer
+GET|/tools/v1/enhancer|url*|Enhancer v1
+GET|/tools/v2/enhancer|url*,type*|Enhancer v2
+GET|/tools/faceswap|url1*,url2*|Face Swap
+GET|/tools/hdvideo|url*|HD Video
+GET|/tools/v1/hdvideo|url*,resolusi|HD Video v1
+GET|/tools/html2img|html*,css,width,height,font|HTML to Image
+GET|/tools/image2qr|url*|Image To QR
+GET|/tools/nikparse|nik*|NIK Parse
+GET|/tools/nsfw-checker|url*|NSFW Checker
+GET|/tools/ocr|url*|Ocr-Image
+GET|/tools/qrcode|text*|QR Code
+GET|/tools/remini|url*|Remini
+GET|/tools/removebg|url*|Removebg
+GET|/tools/v1/removebg|url*|Removebg v1
+GET|/tools/v2/removebg|url*|Removebg v2
+GET|/tools/removevokal|url*|Remove Vocal
+GET|/tools/skip/adlinksumo|url*|Adlinksumo
+GET|/tools/spamngl|url*,pesan*,jumlah*|NGL Spam
+GET|/tools/ssweb|url*,width,height,device_scale|Website Screenshot
+GET|/tools/subdomainfinder|domain*|Subdomain Finder
+GET|/tools/telegram-sticker|url*|Telegram Sticker
+GET|/tools/temp-nexray|email,id|Temp Nexray Mail
+GET|/tools/tiktokearnings|username*|TikTok Earnings
+GET|/tools/tiktokhashtags|hashtags*|TikTok Hashtags
+GET|/tools/trackip|target*|Track IP
+GET|/tools/translate|text*,lang*|Translate
+GET|/tools/tts-google|text*|Google TTS
+GET|/tools/unblur|url*|Unblur Image
+GET|/tools/upscale|url*,resolusi*|Upscale
+GET|/tools/v1/upscale|url*|Upscale v1
+GET|/tools/v2/upscale|url*|Upscale v2
+GET|/tools/v3/upscale|url*|Upscale v3
+GET|/tools/v4/upscale|url*,resolusi*|Upscale v4
+GET|/tools/v5/upscale|url*|Upscale v5
+GET|/tools/usernamegen|name*,mode,theme|Username Generator
+GET|/tools/vcc|type*|VCC Generator
+GET|/tools/virtual-number|number|Get Virtual Number
+GET|/tools/v1/virtual-number|country_id,number_id|Get Virtual Number v1
+GET|/tools/webphishing|url*|Web Phishing
+GET|/tools/webtozip|url*|Web to ZIP
+GET|/tools/whatsmusic|url*|Whats-Music
+GET|/tools/wink|url*,type|Wink HDR
+GET|/tools/winrate-mlbb|total_match*,wr_now*,wr_target*|Hitung Winrate MLBB
+GET|/tools/v1/youtube-summarize|url*|YouTube Summarize v1
+GET|/tools/v2/youtube-summarize|url*|YouTube Summarize v2
+GET|/tools/yt-transcribe|url*|YouTube Transcribe
+# sumber: https://api.nexray.eu.cc/category/search
+@search
+GET|/search/8font|q*,page|8 Font
+GET|/search/applemusic|q*|Apple Music
+GET|/search/bilibili|q*|Bilibili
+GET|/search/bingimage|q*|Bing Image
+GET|/search/brave|q*|Brave
+GET|/search/capcut|q*|CapCut
+GET|/search/douyin|q*|Douyin
+GET|/search/facebook|q*|Facebook
+GET|/search/github|q*|GitHub
+GET|/search/googleimage|q*|Google
+GET|/search/groupsor|q*|Groupsor
+GET|/search/gsmarena|q*|GSMArena
+GET|/search/happymood|q*|HappyMood
+GET|/search/istock|q*|iStock
+GET|/search/lyrics|q*|Lyrics
+GET|/search/npmjs|q*|NPM-Package
+GET|/search/pinterest|q*|Pinterest
+GET|/search/pinterestvideo|q*|Pinterest Video
+GET|/search/playstore|q*|Play Store
+GET|/search/resep|q*|Resep Koki
+GET|/search/sfile|q*|SFile
+GET|/search/soundcloud|q*|SoundCloud
+GET|/search/spotify|q*|Spotify
+GET|/search/v1/spotify|q*|Spotify v1
+GET|/search/stickerly|q*|Stickerly
+GET|/search/terabox|q*|Terabox
+GET|/search/tidal|q*,type|Tidal
+GET|/search/tiktok|q*|TikTok
+GET|/search/tiktokphoto|q*|TikTok Photo
+GET|/search/tiktoktrend|id*|TikTok Trending
+GET|/search/tiktokuser|username*|TikTok User
+GET|/search/wallcraft|q*|Wallcraft
+GET|/search/wikipedia|q*|Wikipedia
+GET|/search/youtube|q*|YouTube
+# sumber: https://api.nexray.eu.cc/category/information
+@information
+GET|/information/cektagihanpln|nopel*|Cek-Tagihan-Listrik-PLN
+GET|/information/check-rekening|number*,bank*|Check Rekening
+GET|/information/cuaca|kota*|Cuaca
+GET|/information/curs|amount*,source*,target*|Curs
+GET|/information/gempa||Gempa
+GET|/information/growagarden||Grow A Garden Stock
+GET|/information/hari-libur||Hari Libur Nasional
+GET|/information/jadwalbola||Jadwal-Sepakbola
+GET|/information/jadwalsholat|kota*|Jadwal Sholat
+GET|/information/jadwaltv|channel*|Jadwal TV
+# sumber: https://api.nexray.eu.cc/category/berita
+@berita
+GET|/berita/antara||Antara
+GET|/berita/cnbcindonesia||CNBC Indonesia
+GET|/berita/cnn||CNN
+GET|/berita/ffnews||Free Fire News
+GET|/berita/jkt48||JKT48
+GET|/berita/kompas||Kompas
+GET|/berita/merdeka||Merdeka
+GET|/berita/mlbb||MLBB News
+GET|/berita/sindonews||Sindo News
+GET|/berita/suara||Suara
