@@ -235,3 +235,134 @@ GET|/berita/merdeka||Merdeka
 GET|/berita/mlbb||MLBB News
 GET|/berita/sindonews||Sindo News
 GET|/berita/suara||Suara
+# sumber: https://api.nexray.eu.cc/category/maker
+@maker
+GET|/maker/attp|text*|Attp Maker
+GET|/maker/balogo|text*|Generate Blue Archive style logo
+GET|/maker/brat|text*|Brat Maker
+GET|/maker/bratanime|text*|Brat Anime Maker
+GET|/maker/brathd|text*|Brat HD Maker
+GET|/maker/bratvid|text*|Bratvid Maker.
+GET|/maker/bratvidhd|text*|Bratvid HD Maker
+GET|/maker/codesnap|code*|Create code snippet image
+GET|/maker/fakebank-jago|nama*,saldo*|Fake Bank Jago Maker
+GET|/maker/fakedana|nominal*|Fake Dana Maker
+GET|/maker/fakelobyff|nickname*|Generate fake Free Fire lobby card with random template
+GET|/maker/fakelobyml|avatar*,nickname*|Create Mobile Legends lobby
+GET|/maker/fakestory|username*,caption*,avatar*|Membuat gambar fake Instagram story
+GET|/maker/fakethreads|username*,avatar*,text*,likes|Generate fake Threads
+GET|/maker/iqc|text*|Membuat gambar IQC dari teks
+GET|/maker/v1/iqc|text*,provider,jam,baterai|Membuat gambar IQC dari teks v1
+GET|/maker/msg|message*,title,icon|Generate Windows-style message box image
+GET|/maker/nulis|text*|Membuat gambar tulisan dengan gaya buku tulis
+GET|/maker/qc|text*,name*,avatar*,color*|Membuat gambar quoted chat
+GET|/maker/smeme|text_atas*,text_bawah*,background*|Membuat meme dengan teks atas dan bawah
+GET|/maker/ttp|text*|Convert text to centered PNG image
+GET|/maker/ustadz|text*|Membuat gambar dengan teks di template ustadz
+# sumber: https://api.nexray.eu.cc/category/ephoto
+@ephoto
+GET|/ephoto/anime|url*|Anime
+GET|/ephoto/art|url*|Art
+GET|/ephoto/asci|url*|ASCII Art
+GET|/ephoto/borealis|url*|Borealis
+GET|/ephoto/botak|url*|Botak
+GET|/ephoto/bravegreen|url*|Brave Green
+GET|/ephoto/chibi|url*|Chibi
+GET|/ephoto/cinematic|url*|Cinematic
+GET|/ephoto/comic|url*|Comic
+GET|/ephoto/fairglow|url*|Fair Glow
+GET|/ephoto/v1/figure|url*|Figure v1
+GET|/ephoto/v2/figure|url*|Figure v2
+GET|/ephoto/ghibli|url*|Ghibli
+GET|/ephoto/hitam|url*|Hitam
+GET|/ephoto/luminare|url*|Luminare
+GET|/ephoto/mafia|url*|Mafia
+GET|/ephoto/mirror|url*|Mirror Selfie
+GET|/ephoto/monochrome|url*|Monochrome
+GET|/ephoto/mountain|url*|Mountain
+GET|/ephoto/nft|url*|NFT
+GET|/ephoto/pixel|url*|Pixel Art
+GET|/ephoto/playlist|url*|Playlist
+GET|/ephoto/qin|url*|Qin
+GET|/ephoto/real|url*|Real Human
+GET|/ephoto/statue|url*|Statue
+GET|/ephoto/street|url*|Street Art
+# sumber: https://api.nexray.eu.cc/category/textpro
+@textpro
+GET|/textpro/avengers|text1*,text2*|Avengers
+GET|/textpro/bear|text*|Bear
+GET|/textpro/blackpink|text*|BlackPink
+GET|/textpro/cartoon-graffiti|text*|Cartoon Graffiti
+GET|/textpro/comic|text*|Comic
+GET|/textpro/devil-wings|text*|Devil Wings
+GET|/textpro/dragonball|text*|Dragon Ball
+GET|/textpro/foggy-glass|text*,background|Foggy Glass
+GET|/textpro/glitch|text*|Glitch
+GET|/textpro/v1/graffiti|text1*,text2*|Graffiti v1
+GET|/textpro/v5/graffiti|text*|Graffiti v5
+GET|/textpro/marvel|text1*,text2*,background|Marvel
+GET|/textpro/mascot|text1*,text2*,style|Mascot
+GET|/textpro/naruto|text*|Naruto
+GET|/textpro/painting|text1*,text2*|Painting
+GET|/textpro/pavement|text*|Pavement
+GET|/textpro/pixel-glitch|text*|Pixel Glitch
+GET|/textpro/pornhub|text1*,text2*|Pornhub
+GET|/textpro/typography|text*|Typography
+GET|/textpro/wetglass|text*|Wet Glass
+GET|/textpro/wolf-galaxy|text1*,text2*|Wolf Galaxy
+GET|/textpro/write-graffiti|text*|Write Graffiti
+# sumber: https://api.nexray.eu.cc/category/anime
+@anime
+GET|/anime/anichin/detail|url*|Anichin Detail
+GET|/anime/anichin/genre|slug*,page|Anichin by Genre
+GET|/anime/anichin/genres||Anichin Genre List
+GET|/anime/anichin/home||Anichin Home
+GET|/anime/anichin/schedule||Anichin Schedule
+GET|/anime/anichin/search|q*,page|Anichin Search
+GET|/anime/anichin/stream|url*|Anichin Stream
+GET|/anime/komiku/chapter|url*|Komiku Chapter
+GET|/anime/komiku/detail|url*|Komiku Detail
+GET|/anime/komiku/home||Komiku Home
+GET|/anime/komiku/popular|page|Komiku Popular
+GET|/anime/komiku/search|q*|Komiku Search
+GET|/anime/samehadaku/detail|url*|Samehadaku Detail
+GET|/anime/samehadaku/embed|post*,nume*,type*,url|Samehadaku Embed URL
+GET|/anime/samehadaku/home||Samehadaku Home
+GET|/anime/samehadaku/page|page|Samehadaku Page
+GET|/anime/samehadaku/schedule||Samehadaku Schedule
+GET|/anime/samehadaku/search|q*|Samehadaku Search
+GET|/anime/samehadaku/stream|url*|Samehadaku Stream
+# sumber: https://api.nexray.eu.cc/category/games
+@games
+GET|/games/asahotak||Asah Otak
+GET|/games/islamic||Islamic
+GET|/games/siapakahaku||Siapakah Aku
+GET|/games/susunkata||Susun Kata
+GET|/games/tebakkimia||Tebak Kimia
+GET|/games/tebaklirik||Tebak Lirik
+GET|/games/tebaktebakan||Tebak Tebakan
+GET|/games/tekateki||Teka Teki
+# sumber: https://api.nexray.eu.cc/category/primbon
+@primbon
+GET|/primbon/artinama|name*|Arti Nama
+GET|/primbon/nomerhoki|phone_number*|Nomor Hoki
+GET|/primbon/pasangan|nama1*,nama2*|Kecocokan Nama Pasangan
+GET|/primbon/penyakit|tanggal*,bulan*,tahun*|Cek Potensi Penyakit
+GET|/primbon/ramalanjodoh|nama1*,tanggal1*,bulan1*,tahun1*,nama2*,tanggal2*,bulan2*,tahun2*|Ramalan Jodoh
+GET|/primbon/ramalanjodohbali|nama1*,tanggal1*,bulan1*,tahun1*,nama2*,tanggal2*,bulan2*,tahun2*|Ramalan Jodoh Bali
+GET|/primbon/rejekihoki-weton|tanggal*,bulan*,tahun*|Rejeki Hoki Weton
+GET|/primbon/sifatusaha-bisnis|tanggal*,bulan*,tahun*|Sifat Usaha Bisnis
+GET|/primbon/tafsirmimpi|mimpi*|Tafsir Mimpi
+GET|/primbon/zodiak|zodiak*|Zodiak
+# sumber: https://api.nexray.eu.cc/category/random
+@random
+GET|/random/anime|type|Anime
+GET|/random/ba|| Blue-Archive
+GET|/random/cecan/china||Cecan China
+GET|/random/cecan/indonesia||Cecan Indonesia
+GET|/random/cecan/japan||Cecan Japan
+GET|/random/cecan/korea||Cecan Korea
+GET|/random/cecan/thailand||Cecan Thailand
+GET|/random/cecan/vietnam||Cecan Vietnam
+GET|/random/loli||Loli
+GET|/random/pap||Pap

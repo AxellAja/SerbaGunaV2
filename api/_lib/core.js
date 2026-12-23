@@ -84,7 +84,7 @@ function buildRequest(ep, provider, values = {}, files = {}) {
   });
   const url = new URL(provider.base + path);
   const headers = {
-    'user-agent': 'OezyLabsV2/1.0 (+https://github.com/AxellAja/OezyLabsV2)',
+    'user-agent': 'OezyLabsV2/1.0',
     accept: 'application/json, image/*, audio/*, video/*, */*;q=0.8'
   };
 
@@ -286,7 +286,12 @@ async function selftest({ provider, offset = 0, limit = 6, timeoutMs = 12000 }) 
   const redact = makeRedactor();
   const p = catalog.providers[provider];
   if (!p) return { status: 404, body: { ok: false, error: 'Provider tidak dikenal' } };
-  const all = catalog.endpoints.filter((e) => e.provider === provider && e.example && e.tier !== 'premium' && e.tier !== 'vip');
+  // Cukup contoh per kategori: menguji semuanya menghabiskan kuota key dan kena batas laju penyedia.
+  const perCat = p.keyRequired ? 1 : 2;
+  const used = {};
+  const all = catalog.endpoints
+    .filter((e) => e.provider === provider && e.example && e.tier !== 'premium' && e.tier !== 'vip')
+    .filter((e) => (used[e.category] = (used[e.category] || 0) + 1) <= perCat);
   const slice = all.slice(offset, offset + limit);
   const out = [];
   for (const ep of slice) {

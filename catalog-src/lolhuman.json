@@ -2095,6 +2095,1974 @@
    "example": {
     "surah": "18"
    }
+  },
+  {
+   "category": "random",
+   "slug": "anime-awoo",
+   "title": "Anime Awoo",
+   "desc": "Hasil acak: Anime Awoo.",
+   "method": "GET",
+   "path": "/api/random/sfw/awoo",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-bite",
+   "title": "Anime Bite",
+   "desc": "Hasil acak: Anime Bite.",
+   "method": "GET",
+   "path": "/api/random/sfw/bite",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "blackpink",
+   "title": "Blackpink",
+   "desc": "Hasil acak: Blackpink.",
+   "method": "GET",
+   "path": "/api/random/blackpink",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-blush",
+   "title": "Anime Blush",
+   "desc": "Hasil acak: Anime Blush.",
+   "method": "GET",
+   "path": "/api/random/sfw/blush",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-bonk",
+   "title": "Anime Bonk",
+   "desc": "Hasil acak: Anime Bonk.",
+   "method": "GET",
+   "path": "/api/random/sfw/bonk",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "bts",
+   "title": "BTS",
+   "desc": "Hasil acak: BTS.",
+   "method": "GET",
+   "path": "/api/random/bts",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-bully",
+   "title": "Anime Bully",
+   "desc": "Hasil acak: Anime Bully.",
+   "method": "GET",
+   "path": "/api/random/sfw/bully",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-cringe",
+   "title": "Anime Cringe",
+   "desc": "Hasil acak: Anime Cringe.",
+   "method": "GET",
+   "path": "/api/random/sfw/cringe",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-cry",
+   "title": "Anime Cry",
+   "desc": "Hasil acak: Anime Cry.",
+   "method": "GET",
+   "path": "/api/random/sfw/cry",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-cuddle",
+   "title": "Anime Cuddle",
+   "desc": "Hasil acak: Anime Cuddle.",
+   "method": "GET",
+   "path": "/api/random/sfw/cuddle",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-dance",
+   "title": "Anime Dance",
+   "desc": "Hasil acak: Anime Dance.",
+   "method": "GET",
+   "path": "/api/random/sfw/dance",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "elaina",
+   "title": "Elaina",
+   "desc": "Hasil acak: Elaina.",
+   "method": "GET",
+   "path": "/api/random/elaina",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "estetic-picture",
+   "title": "Estetic Picture",
+   "desc": "Hasil acak: Estetic Picture.",
+   "method": "GET",
+   "path": "/api/random/estetic",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "exo",
+   "title": "EXO",
+   "desc": "Hasil acak: EXO.",
+   "method": "GET",
+   "path": "/api/random/exo",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-glomp",
+   "title": "Anime Glomp",
+   "desc": "Hasil acak: Anime Glomp.",
+   "method": "GET",
+   "path": "/api/random/sfw/glomp",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-handhold",
+   "title": "Anime Handhold",
+   "desc": "Hasil acak: Anime Handhold.",
+   "method": "GET",
+   "path": "/api/random/sfw/handhold",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-happy",
+   "title": "Anime Happy",
+   "desc": "Hasil acak: Anime Happy.",
+   "method": "GET",
+   "path": "/api/random/sfw/happy",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-highfive",
+   "title": "Anime Highfive",
+   "desc": "Hasil acak: Anime Highfive.",
+   "method": "GET",
+   "path": "/api/random/sfw/highfive",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-hug",
+   "title": "Anime Hug",
+   "desc": "Hasil acak: Anime Hug.",
+   "method": "GET",
+   "path": "/api/random/sfw/hug",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "husbu",
+   "title": "Husbu",
+   "desc": "Hasil acak: Husbu.",
+   "method": "GET",
+   "path": "/api/random/husbu",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-kick",
+   "title": "Anime Kick",
+   "desc": "Hasil acak: Anime Kick.",
+   "method": "GET",
+   "path": "/api/random/sfw/kick",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-kill",
+   "title": "Anime Kill",
+   "desc": "Hasil acak: Anime Kill.",
+   "method": "GET",
+   "path": "/api/random/sfw/kill",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-kiss",
+   "title": "Anime Kiss",
+   "desc": "Hasil acak: Anime Kiss.",
+   "method": "GET",
+   "path": "/api/random/sfw/kiss",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-lick",
+   "title": "Anime Lick",
+   "desc": "Hasil acak: Anime Lick.",
+   "method": "GET",
+   "path": "/api/random/sfw/lick",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-neko",
+   "title": "Anime Neko",
+   "desc": "Hasil acak: Anime Neko.",
+   "method": "GET",
+   "path": "/api/random/sfw/neko",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-nom",
+   "title": "Anime Nom",
+   "desc": "Hasil acak: Anime Nom.",
+   "method": "GET",
+   "path": "/api/random/sfw/nom",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-pat",
+   "title": "Anime Pat",
+   "desc": "Hasil acak: Anime Pat.",
+   "method": "GET",
+   "path": "/api/random/sfw/pat",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-poke",
+   "title": "Anime Poke",
+   "desc": "Hasil acak: Anime Poke.",
+   "method": "GET",
+   "path": "/api/random/sfw/poke",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "pp-couple",
+   "title": "PP Couple",
+   "desc": "Hasil acak: PP Couple.",
+   "method": "GET",
+   "path": "/api/random/ppcouple",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-shinobu",
+   "title": "Anime Shinobu",
+   "desc": "Hasil acak: Anime Shinobu.",
+   "method": "GET",
+   "path": "/api/random/sfw/shinobu",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-slap",
+   "title": "Anime Slap",
+   "desc": "Hasil acak: Anime Slap.",
+   "method": "GET",
+   "path": "/api/random/sfw/slap",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-smile",
+   "title": "Anime Smile",
+   "desc": "Hasil acak: Anime Smile.",
+   "method": "GET",
+   "path": "/api/random/sfw/smile",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "smile",
+   "title": "Smile",
+   "desc": "Hasil acak: Smile.",
+   "method": "GET",
+   "path": "/api/random/smile",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-smug",
+   "title": "Anime Smug",
+   "desc": "Hasil acak: Anime Smug.",
+   "method": "GET",
+   "path": "/api/random/sfw/smug",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "sticker-amongus",
+   "title": "Sticker Amongus",
+   "desc": "Hasil acak: Sticker Amongus.",
+   "method": "GET",
+   "path": "/api/sticker/amongus",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "sticker-anjing",
+   "title": "Sticker Anjing",
+   "desc": "Hasil acak: Sticker Anjing.",
+   "method": "GET",
+   "path": "/api/sticker/anjing",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "sticker-bucinstick",
+   "title": "Sticker Bucinstick",
+   "desc": "Hasil acak: Sticker Bucinstick.",
+   "method": "GET",
+   "path": "/api/sticker/bucinstick",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "sticker-dadu",
+   "title": "Sticker Dadu",
+   "desc": "Hasil acak: Sticker Dadu.",
+   "method": "GET",
+   "path": "/api/sticker/dadu",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "sticker-gawrgura",
+   "title": "Sticker Gawrgura",
+   "desc": "Hasil acak: Sticker Gawrgura.",
+   "method": "GET",
+   "path": "/api/sticker/gawrgura",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "sticker-patrick",
+   "title": "Sticker Patrick",
+   "desc": "Hasil acak: Sticker Patrick.",
+   "method": "GET",
+   "path": "/api/sticker/patrick",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-waifu",
+   "title": "Anime Waifu",
+   "desc": "Hasil acak: Anime Waifu.",
+   "method": "GET",
+   "path": "/api/random/sfw/waifu",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "wallpaper-anime",
+   "title": "Wallpaper Anime",
+   "desc": "Hasil acak: Wallpaper Anime.",
+   "method": "GET",
+   "path": "/api/random/wallnime",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-wave",
+   "title": "Anime Wave",
+   "desc": "Hasil acak: Anime Wave.",
+   "method": "GET",
+   "path": "/api/random/sfw/wave",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-wink",
+   "title": "Anime Wink",
+   "desc": "Hasil acak: Anime Wink.",
+   "method": "GET",
+   "path": "/api/random/sfw/wink",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "anime-yeet",
+   "title": "Anime Yeet",
+   "desc": "Hasil acak: Anime Yeet.",
+   "method": "GET",
+   "path": "/api/random/sfw/yeet",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "fakta-unik",
+   "title": "Fakta Unik",
+   "desc": "Hasil acak: Fakta Unik.",
+   "method": "GET",
+   "path": "/api/random/faktaunik",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "generate-nama-random",
+   "title": "Generate Nama Random",
+   "desc": "Hasil acak: Generate Nama Random.",
+   "method": "GET",
+   "path": "/api/random/nama",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "kata-bijak",
+   "title": "Kata Bijak",
+   "desc": "Hasil acak: Kata Bijak.",
+   "method": "GET",
+   "path": "/api/random/katabijak",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "kata-bucin-1",
+   "title": "Kata Bucin 1",
+   "desc": "Hasil acak: Kata Bucin 1.",
+   "method": "GET",
+   "path": "/api/random/bucin",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "kata-bucin-2",
+   "title": "Kata Bucin 2",
+   "desc": "Hasil acak: Kata Bucin 2.",
+   "method": "GET",
+   "path": "/api/random/katabucin",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "pantun",
+   "title": "Pantun",
+   "desc": "Hasil acak: Pantun.",
+   "method": "GET",
+   "path": "/api/random/pantun",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "puisi",
+   "title": "Puisi",
+   "desc": "Hasil acak: Puisi.",
+   "method": "GET",
+   "path": "/api/random/puisi",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "quotes",
+   "title": "Quotes",
+   "desc": "Hasil acak: Quotes.",
+   "method": "GET",
+   "path": "/api/random/quotes",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "quotes-anime",
+   "title": "Quotes Anime",
+   "desc": "Hasil acak: Quotes Anime.",
+   "method": "GET",
+   "path": "/api/random/quotesnime",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "quotes-dilan",
+   "title": "Quotes Dilan",
+   "desc": "Hasil acak: Quotes Dilan.",
+   "method": "GET",
+   "path": "/api/quotes/dilan",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "quotes-image",
+   "title": "Quotes Image",
+   "desc": "Hasil acak: Quotes Image.",
+   "method": "GET",
+   "path": "/api/random/quotesimage",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "quotes-islami",
+   "title": "Quotes Islami",
+   "desc": "Hasil acak: Quotes Islami.",
+   "method": "GET",
+   "path": "/api/quotes/islami",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "primbon",
+   "slug": "tanggal-jadian",
+   "title": "Tanggal jadian",
+   "desc": "Primbon: Tanggal jadian.",
+   "method": "GET",
+   "path": "/api/jadian/{tanggal}/{bulan}/{tahun}",
+   "params": [
+    {
+     "name": "tanggal",
+     "in": "path",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tanggal"
+    },
+    {
+     "name": "bulan",
+     "in": "path",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Bulan"
+    },
+    {
+     "name": "tahun",
+     "in": "path",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tahun"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "tanggal": "20",
+    "bulan": "12",
+    "tahun": "2020"
+   }
+  },
+  {
+   "category": "primbon",
+   "slug": "jodoh",
+   "title": "Jodoh",
+   "desc": "Primbon: Jodoh.",
+   "method": "GET",
+   "path": "/api/jodoh/{nama1}/{nama2}",
+   "params": [
+    {
+     "name": "nama1",
+     "in": "path",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Nama pertama"
+    },
+    {
+     "name": "nama2",
+     "in": "path",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Nama kedua"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "nama1": "Budi",
+    "nama2": "Ani"
+   }
+  },
+  {
+   "category": "primbon",
+   "slug": "tebak-gender",
+   "title": "Tebak Gender",
+   "desc": "Primbon: Tebak Gender.",
+   "method": "GET",
+   "path": "/api/tebakgender",
+   "params": [
+    {
+     "name": "name",
+     "in": "query",
+     "type": "text",
+     "role": "name",
+     "required": true,
+     "label": "Nama"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "name": "Budi"
+   }
+  },
+  {
+   "category": "primbon",
+   "slug": "tebak-umur",
+   "title": "Tebak Umur",
+   "desc": "Primbon: Tebak Umur.",
+   "method": "GET",
+   "path": "/api/tebakumur",
+   "params": [
+    {
+     "name": "name",
+     "in": "query",
+     "type": "text",
+     "role": "name",
+     "required": true,
+     "label": "Nama"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "name": "Budi"
+   }
+  },
+  {
+   "category": "primbon",
+   "slug": "weton",
+   "title": "Weton",
+   "desc": "Primbon: Weton.",
+   "method": "GET",
+   "path": "/api/weton/{tanggal}/{bulan}/{tahun}",
+   "params": [
+    {
+     "name": "tanggal",
+     "in": "path",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tanggal"
+    },
+    {
+     "name": "bulan",
+     "in": "path",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Bulan"
+    },
+    {
+     "name": "tahun",
+     "in": "path",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tahun"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "tanggal": "11",
+    "bulan": "11",
+    "tahun": "2011"
+   }
+  },
+  {
+   "category": "primbon",
+   "slug": "zodiak",
+   "title": "Zodiak",
+   "desc": "Primbon: Zodiak.",
+   "method": "GET",
+   "path": "/api/zodiak/{zodiak}",
+   "params": [
+    {
+     "name": "zodiak",
+     "in": "path",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Zodiak (mis. leo)"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "zodiak": "leo"
+   }
+  },
+  {
+   "category": "anime",
+   "slug": "character-search",
+   "title": "Character Search",
+   "desc": "Anime dan manga: Character Search.",
+   "method": "GET",
+   "path": "/api/character",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "anime",
+   "slug": "manga-search",
+   "title": "Manga Search",
+   "desc": "Anime dan manga: Manga Search.",
+   "method": "GET",
+   "path": "/api/manga",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "anime",
+   "slug": "kenali-anime-dari-gambar",
+   "title": "Kenali anime dari gambar",
+   "desc": "Anime dan manga: Kenali anime dari gambar.",
+   "method": "GET",
+   "path": "/api/wait",
+   "params": [
+    {
+     "name": "img",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "URL gambar",
+     "placeholder": "https://…/gambar.jpg"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png"
+   }
+  },
+  {
+   "category": "anime",
+   "slug": "kenali-manga-dari-gambar",
+   "title": "Kenali manga dari gambar",
+   "desc": "Anime dan manga: Kenali manga dari gambar.",
+   "method": "GET",
+   "path": "/api/wmit",
+   "params": [
+    {
+     "name": "img",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "URL gambar",
+     "placeholder": "https://…/gambar.jpg"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png"
+   }
+  },
+  {
+   "category": "fun",
+   "slug": "bahasa-purba",
+   "title": "Bahasa Purba",
+   "desc": "Hiburan: Bahasa Purba.",
+   "method": "GET",
+   "path": "/api/bahasapurba",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "fun",
+   "slug": "besar-kecil",
+   "title": "BeSAr KEcIl",
+   "desc": "Hiburan: BeSAr KEcIl.",
+   "method": "GET",
+   "path": "/api/upperlower",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "fun",
+   "slug": "cak-lontong",
+   "title": "Cak Lontong",
+   "desc": "Hiburan: Cak Lontong.",
+   "method": "GET",
+   "path": "/api/tebak/caklontong",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "cak-lontong-2",
+   "title": "Cak Lontong 2",
+   "desc": "Hiburan: Cak Lontong 2.",
+   "method": "GET",
+   "path": "/api/tebak/caklontong2",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "family-100",
+   "title": "Family 100",
+   "desc": "Hiburan: Family 100.",
+   "method": "GET",
+   "path": "/api/tebak/family100",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "generate-nama-ninja",
+   "title": "Generate Nama Ninja",
+   "desc": "Hiburan: Generate Nama Ninja.",
+   "method": "GET",
+   "path": "/api/ninja",
+   "params": [
+    {
+     "name": "nama",
+     "in": "query",
+     "type": "text",
+     "role": "name",
+     "required": true,
+     "label": "Nama"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "nama": "Budi"
+   }
+  },
+  {
+   "category": "fun",
+   "slug": "hilih",
+   "title": "Hilih",
+   "desc": "Hiburan: Hilih.",
+   "method": "GET",
+   "path": "/api/hilih",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "openai",
+   "title": "OpenAI",
+   "desc": "Ngobrol dengan OpenAI.",
+   "method": "GET",
+   "path": "/api/openai",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    },
+    {
+     "name": "user",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "ID pengguna",
+     "default": "oezylabs"
+    }
+   ],
+   "tier": "premium",
+   "verified": true
+  },
+  {
+   "category": "ai",
+   "slug": "gpt-3-5-turbo",
+   "title": "GPT-3.5 Turbo",
+   "desc": "Ngobrol dengan GPT-3.5 Turbo.",
+   "method": "GET",
+   "path": "/api/openai-turbo",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    },
+    {
+     "name": "system",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Instruksi / peran AI",
+     "default": "Kamu asisten yang membantu."
+    }
+   ],
+   "tier": "premium",
+   "verified": true
+  },
+  {
+   "category": "fun",
+   "slug": "random-bahasa",
+   "title": "Random Bahasa",
+   "desc": "Hiburan: Random Bahasa.",
+   "method": "GET",
+   "path": "/api/randombahasa",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "fun",
+   "slug": "sambung-kata",
+   "title": "Sambung Kata",
+   "desc": "Hiburan: Sambung Kata.",
+   "method": "GET",
+   "path": "/api/sambungkata",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "siapakah-aku",
+   "title": "Siapakah Aku?",
+   "desc": "Hiburan: Siapakah Aku?.",
+   "method": "GET",
+   "path": "/api/tebak/siapaaku",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "ai",
+   "slug": "simi-simi",
+   "title": "Simi Simi",
+   "desc": "Ngobrol dengan Simi Simi.",
+   "method": "GET",
+   "path": "/api/simi",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan"
+    },
+    {
+     "name": "badword",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Kata kasar (true/false)",
+     "default": "false"
+    }
+   ],
+   "tier": "free",
+   "verified": true
+  },
+  {
+   "category": "fun",
+   "slug": "susun-kata",
+   "title": "Susun Kata",
+   "desc": "Hiburan: Susun Kata.",
+   "method": "GET",
+   "path": "/api/tebak/susunkata",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-bendera",
+   "title": "Tebak Bendera",
+   "desc": "Hiburan: Tebak Bendera.",
+   "method": "GET",
+   "path": "/api/tebak/bendera",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-character-anime",
+   "title": "Tebak Character Anime",
+   "desc": "Hiburan: Tebak Character Anime.",
+   "method": "GET",
+   "path": "/api/tebakchara",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-gambar",
+   "title": "Tebak Gambar",
+   "desc": "Hiburan: Tebak Gambar.",
+   "method": "GET",
+   "path": "/api/tebak/gambar",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-gambar-2",
+   "title": "Tebak Gambar 2",
+   "desc": "Hiburan: Tebak Gambar 2.",
+   "method": "GET",
+   "path": "/api/tebak/gambar2",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-kabupaten",
+   "title": "Tebak Kabupaten",
+   "desc": "Hiburan: Tebak Kabupaten.",
+   "method": "GET",
+   "path": "/api/tebak/kabupaten",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-kata",
+   "title": "Tebak Kata",
+   "desc": "Hiburan: Tebak Kata.",
+   "method": "GET",
+   "path": "/api/tebak/kata",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-lirik-lagu",
+   "title": "Tebak Lirik Lagu",
+   "desc": "Hiburan: Tebak Lirik Lagu.",
+   "method": "GET",
+   "path": "/api/tebak/lirik",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-provinsi",
+   "title": "Tebak Provinsi",
+   "desc": "Hiburan: Tebak Provinsi.",
+   "method": "GET",
+   "path": "/api/tebak/provinsi",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-tebakan-jenaka",
+   "title": "Tebak Tebakan Jenaka",
+   "desc": "Hiburan: Tebak Tebakan Jenaka.",
+   "method": "GET",
+   "path": "/api/tebak/jenaka",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-unsur-kimia",
+   "title": "Tebak Unsur Kimia",
+   "desc": "Hiburan: Tebak Unsur Kimia.",
+   "method": "GET",
+   "path": "/api/tebak/unsurkimia",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "meme-1cak",
+   "title": "Meme 1cak",
+   "desc": "Hiburan: Meme 1cak.",
+   "method": "GET",
+   "path": "/api/onecak",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "maker",
+   "slug": "change-my-mind",
+   "title": "Change my mind",
+   "desc": "Buat gambar atau teks dengan efek Change my mind.",
+   "method": "GET",
+   "path": "/api/creator/changemymind",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "meme-dari-gambar",
+   "title": "Meme dari gambar",
+   "desc": "Buat gambar atau teks dengan efek Meme dari gambar.",
+   "method": "GET",
+   "path": "/api/memecreator",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    },
+    {
+     "name": "img",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "URL gambar",
+     "placeholder": "https://…/gambar.jpg"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text1": "OezyLabs",
+    "text2": "OezyLabs",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "meme-maker-1",
+   "title": "Meme maker 1",
+   "desc": "Buat gambar atau teks dengan efek Meme maker 1.",
+   "method": "GET",
+   "path": "/api/meme1",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "meme-maker-2",
+   "title": "Meme maker 2",
+   "desc": "Buat gambar atau teks dengan efek Meme maker 2.",
+   "method": "GET",
+   "path": "/api/meme2",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text1": "OezyLabs",
+    "text2": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "meme-maker-3",
+   "title": "Meme maker 3",
+   "desc": "Buat gambar atau teks dengan efek Meme maker 3.",
+   "method": "GET",
+   "path": "/api/meme3",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    },
+    {
+     "name": "text3",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 3"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text1": "OezyLabs",
+    "text2": "OezyLabs",
+    "text3": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "meme-maker-4",
+   "title": "Meme maker 4",
+   "desc": "Buat gambar atau teks dengan efek Meme maker 4.",
+   "method": "GET",
+   "path": "/api/meme4",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "meme-maker-5",
+   "title": "Meme maker 5",
+   "desc": "Buat gambar atau teks dengan efek Meme maker 5.",
+   "method": "GET",
+   "path": "/api/meme5",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "meme-maker-6",
+   "title": "Meme maker 6",
+   "desc": "Buat gambar atau teks dengan efek Meme maker 6.",
+   "method": "GET",
+   "path": "/api/meme6",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    },
+    {
+     "name": "text3",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 3"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text1": "OezyLabs",
+    "text2": "OezyLabs",
+    "text3": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "meme-maker-7",
+   "title": "Meme maker 7",
+   "desc": "Buat gambar atau teks dengan efek Meme maker 7.",
+   "method": "GET",
+   "path": "/api/meme7",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text1": "OezyLabs",
+    "text2": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "meme-maker-8",
+   "title": "Meme maker 8",
+   "desc": "Buat gambar atau teks dengan efek Meme maker 8.",
+   "method": "GET",
+   "path": "/api/meme8",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text1": "OezyLabs",
+    "text2": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "meme-teks-atas-bawah",
+   "title": "Meme teks atas-bawah",
+   "desc": "Buat gambar atau teks dengan efek Meme teks atas-bawah.",
+   "method": "GET",
+   "path": "/api/memegen",
+   "params": [
+    {
+     "name": "texttop",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Teks atas"
+    },
+    {
+     "name": "textbottom",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Teks bawah"
+    },
+    {
+     "name": "img",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "URL gambar",
+     "placeholder": "https://…/gambar.jpg"
+    }
+   ],
+   "tier": "free",
+   "verified": true
+  },
+  {
+   "category": "fun",
+   "slug": "random-meme-indo",
+   "title": "Random meme indo",
+   "desc": "Hiburan: Random meme indo.",
+   "method": "GET",
+   "path": "/api/meme/memeindo",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "maker",
+   "slug": "oh-no",
+   "title": "Oh No",
+   "desc": "Buat gambar atau teks dengan efek Oh No.",
+   "method": "GET",
+   "path": "/api/creator/ohno",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "free",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "fun",
+   "slug": "random-meme",
+   "title": "Random meme",
+   "desc": "Hiburan: Random meme.",
+   "method": "GET",
+   "path": "/api/random/meme",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "maker",
+   "slug": "stiker-meme",
+   "title": "Stiker meme",
+   "desc": "Buat gambar atau teks dengan efek Stiker meme.",
+   "method": "GET",
+   "path": "/api/stickermeme",
+   "params": [
+    {
+     "name": "texttop",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Teks atas"
+    },
+    {
+     "name": "textbottom",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Teks bawah"
+    },
+    {
+     "name": "img",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "URL gambar",
+     "placeholder": "https://…/gambar.jpg"
+    }
+   ],
+   "tier": "free",
+   "verified": true
+  },
+  {
+   "category": "news",
+   "slug": "cnn-indonesia",
+   "title": "CNN Indonesia",
+   "desc": "Berita terbaru dari CNN Indonesia.",
+   "method": "GET",
+   "path": "/api/cnnindonesia",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "cnn-indonesia-ekonomi",
+   "title": "CNN Indonesia Ekonomi",
+   "desc": "Berita terbaru dari CNN Indonesia Ekonomi.",
+   "method": "GET",
+   "path": "/api/cnnindonesia/ekonomi",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "cnn-indonesia-hiburan",
+   "title": "CNN Indonesia Hiburan",
+   "desc": "Berita terbaru dari CNN Indonesia Hiburan.",
+   "method": "GET",
+   "path": "/api/cnnindonesia/hiburan",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "cnn-indonesia-internasional",
+   "title": "CNN Indonesia Internasional",
+   "desc": "Berita terbaru dari CNN Indonesia Internasional.",
+   "method": "GET",
+   "path": "/api/cnnindonesia/internasional",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "cnn-indonesia-nasional",
+   "title": "CNN Indonesia Nasional",
+   "desc": "Berita terbaru dari CNN Indonesia Nasional.",
+   "method": "GET",
+   "path": "/api/cnnindonesia/nasional",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "cnn-indonesia-olahraga",
+   "title": "CNN Indonesia Olahraga",
+   "desc": "Berita terbaru dari CNN Indonesia Olahraga.",
+   "method": "GET",
+   "path": "/api/cnnindonesia/olahraga",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "cnn-indonesia-social",
+   "title": "CNN Indonesia Social",
+   "desc": "Berita terbaru dari CNN Indonesia Social.",
+   "method": "GET",
+   "path": "/api/cnnindonesia/social",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "cnn-indonesia-teknologi",
+   "title": "CNN Indonesia Teknologi",
+   "desc": "Berita terbaru dari CNN Indonesia Teknologi.",
+   "method": "GET",
+   "path": "/api/cnnindonesia/teknologi",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "detik-news",
+   "title": "Detik News",
+   "desc": "Berita terbaru dari Detik News.",
+   "method": "GET",
+   "path": "/api/detik",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "jalan-tikus",
+   "title": "Jalan Tikus",
+   "desc": "Berita terbaru dari Jalan Tikus.",
+   "method": "GET",
+   "path": "/api/jalantikus",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "kumparan",
+   "title": "Kumparan",
+   "desc": "Berita terbaru dari Kumparan.",
+   "method": "GET",
+   "path": "/api/kumparan",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "liputan-6",
+   "title": "Liputan 6",
+   "desc": "Berita terbaru dari Liputan 6.",
+   "method": "GET",
+   "path": "/api/liputan6",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "news-info",
+   "title": "News Info",
+   "desc": "Berita terbaru dari News Info.",
+   "method": "GET",
+   "path": "/api/newsinfo",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "republika",
+   "title": "Republika",
+   "desc": "Berita terbaru dari Republika.",
+   "method": "GET",
+   "path": "/api/republika",
+   "params": [],
+   "tier": "free",
+   "verified": true,
+   "example": {}
   }
  ]
 }

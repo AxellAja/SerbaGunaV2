@@ -378,8 +378,14 @@
     const t = h('table');
     const entries = Object.entries(obj).slice(0, 40);
     if (!entries.length) return document.createTextNode('(kosong)');
-    for (const [k, v] of entries) t.append(h('tr', {}, h('td', { text: k }), h('td', {}, cell(v, depth))));
+    for (const [k, v] of entries) t.append(h('tr', {}, h('td', { text: k }), h('td', {}, hideAnswers && /^(jawaban|answer)$/i.test(k) ? reveal(v, depth) : cell(v, depth))));
     return t;
+  }
+  let hideAnswers = false; // diisi per hasil; hanya untuk kategori hiburan (kuis)
+  function reveal(v, depth) {
+    const b = h('button', { type: 'button', text: 'Lihat jawaban' });
+    b.addEventListener('click', () => b.replaceWith(cell(v, depth)));
+    return b;
   }
   function summary(body) {
     if (body == null) return null;
@@ -496,6 +502,7 @@
           } else if (r.kind === 'json') {
             const grid = mediaGrid(collectMedia(r.json));
             if (grid) res.append(grid);
+            hideAnswers = f.category === 'fun';
             const sum = summary(unwrap(r.json));
             if (sum) res.append(sum);
             const pretty = short(JSON.stringify(r.json, null, 2), 200000);
@@ -580,7 +587,7 @@
     const label = btn.textContent;
     btn.textContent = 'Menguji…';
     const ul = h('ul', { class: 'log' });
-    log.replaceChildren(h('b', { text: 'Hasil tes ' + p.name }), ul);
+    log.replaceChildren(h('b', { text: `Hasil tes ${p.name} (contoh per kategori)` }), ul);
     let offset = 0;
     let total = 1;
     let okN = 0;

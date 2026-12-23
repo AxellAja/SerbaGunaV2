@@ -61,16 +61,30 @@ const SKIP = [
   /cektagihan|check-rekening|nikparse|trackip|subdomain|tiktokearnings/i, /temp-nexray|virtual-number|\/vcc\b|webphishing|webtozip|spamngl/i,
   /nsfw|bypass|\/skip\//i, /\/ai\/(dgaf|dolphin|venice|hammer)\b/i, /urdict|html2img/i,
   // membobol paywall, membuang watermark, foto orang jadi video bebas, situs yang lekat dengan video dewasa
-  /\/downloader\/(scribd|videy)$/i, /dewatermark/i, /\/ai\/veo3$/i
+  /\/downloader\/(scribd|videy)$/i, /dewatermark/i, /\/ai\/veo3$/i,
+  // pembuat bukti/percakapan/unggahan palsu atau kutipan atas nama orang
+  /fake|\/maker\/(v\d+\/)?iqc$|\/maker\/(qc|ustadz)$/i,
+  // foto orang sungguhan acak, data diri buatan, karakter anak, kategori dewasa
+  /\/random2?\/(cecan|cogan|pap|people|loli|shota|kanna|sagiri|elf|ba|anime)(\/|$)|\/random2\/|\/sfw\/megumin$/i,
+  // situs anime/komik bajakan, efek yang merendahkan, merek situs dewasa, humor gelap
+  /\/anime\/(anichin|samehadaku|komiku)|kusonime|otakudesu|neonime|storynime/i, /\/ephoto\/hitam$|pornhub|darkjoke|kannagen/i
 ];
 // Varian versi lama dilewati, kecuali yang tidak punya versi tanpa nomor.
-const VERSIONED_OK = ['/tools/v1/youtube-summarize', '/ai/v1/flux', '/ai/v1/text2image'];
+const VERSIONED_OK = ['/tools/v1/youtube-summarize', '/ai/v1/flux', '/ai/v1/text2image', '/ephoto/v2/figure', '/textpro/v5/graffiti'];
 const isOldVersion = (p) => /\/v\d+\//.test(p) && !VERSIONED_OK.includes(p);
 
 // Path contoh di dokumentasi → pola dengan parameter. null = dilewati (parameternya tidak jelas / menyasar akun orang).
 const REWRITE = {
   '/api/translate/auto/id': { path: '/api/translate/{dari}/{ke}', example: { dari: 'auto', ke: 'id', text: 'Good morning' }, defaults: { dari: 'auto', ke: 'id' }, roles: { ke: 'lang' } },
   '/api/kodepos': { example: { query: 'Menteng' } },
+  '/api/jadian/20/12/2020': { path: '/api/jadian/{tanggal}/{bulan}/{tahun}', title: 'Tanggal jadian', example: { tanggal: '20', bulan: '12', tahun: '2020' } },
+  '/api/jodoh/nama1/nama2': { path: '/api/jodoh/{nama1}/{nama2}', example: { nama1: 'Budi', nama2: 'Ani' } },
+  '/api/weton/11/11/2011': { path: '/api/weton/{tanggal}/{bulan}/{tahun}', example: { tanggal: '11', bulan: '11', tahun: '2011' } },
+  '/api/zodiak/leo': { path: '/api/zodiak/{zodiak}', example: { zodiak: 'leo' } },
+  '/primbon/tafsirmimpi': { title: 'Arti Mimpi', roles: { mimpi: 'query' } },
+  '/api/simi': { title: 'Simi Simi', defaults: { badword: 'false' } },
+  '/api/openai': { title: 'OpenAI', defaults: { user: 'oezylabs' } },
+  '/api/openai-turbo': { title: 'GPT-3.5 Turbo', defaults: { system: 'Kamu asisten yang membantu.' } },
   '/api/searchplace': { example: { query: 'Monas' } },
   '/api/superhero': { example: { query: 'batman' } },
   '/api/callingcode/62': { path: '/api/callingcode/{kode}', example: { kode: '62' } },
@@ -107,7 +121,10 @@ const CAT_BY_PATH = [
   [/^\/tools\/(alightmotion|telegram-sticker)$/, 'downloader'],
   [/^\/information\/jadwalsholat$|^\/api\/sholat\//, 'islami'],
   [/^\/api\/translate\//, 'tools'],
-  [/^\/api\/(ytsearch|spotifysearch|ighashtag)$/, 'search']
+  [/^\/api\/(ytsearch|spotifysearch|ighashtag)$/, 'search'],
+  [/^\/ephoto\//, 'image-ai'],
+  [/^\/api\/(openai|openai-turbo|simi)$/, 'ai'],
+  [/^\/api\/(meme\d+|memecreator|memegen|stickermeme|creator\/)/, 'maker']
 ];
 
 const CANON = [
@@ -130,7 +147,13 @@ const TITLES = {
   '/ai/image2prompt': 'Gambar ke prompt', '/ai/screnapp': 'Tanya tentang gambar', '/ai/dracin-tts': 'Teks ke suara (Dracin)',
   '/tools/emojigif': 'Emoji GIF', '/tools/emojimix': 'Emoji Mix', '/tools/blurface': 'Blur wajah', '/tools/ocr': 'Baca teks di gambar',
   '/tools/whatsmusic': 'Kenali lagu', '/search/npmjs': 'NPM Package', '/tools/v1/youtube-summarize': 'Ringkas video YouTube',
-  '/downloader/ytplayvid': 'Youtube Play (video)'
+  '/downloader/ytplayvid': 'Youtube Play (video)', '/ephoto/v2/figure': 'Figure', '/textpro/v5/graffiti': 'Graffiti',
+  '/maker/attp': 'ATTP', '/maker/ttp': 'TTP (teks jadi gambar)', '/maker/balogo': 'Logo ala Blue Archive', '/maker/codesnap': 'Gambar potongan kode',
+  '/maker/msg': 'Kotak pesan Windows', '/maker/nulis': 'Tulisan tangan', '/maker/smeme': 'Meme dari gambar latar',
+  '/api/memecreator': 'Meme dari gambar', '/api/memegen': 'Meme teks atas-bawah', '/api/stickermeme': 'Stiker meme', '/api/onecak': 'Meme 1cak',
+  '/api/wait': 'Kenali anime dari gambar', '/api/wmit': 'Kenali manga dari gambar', '/games/islamic': 'Kuis Islami',
+  '/games/tebakkimia': 'Tebak Unsur Kimia', '/games/tebaklirik': 'Tebak Lirik Lagu', '/games/tebaktebakan': 'Tebak Tebakan Jenaka',
+  '/primbon/penyakit': 'Potensi penyakit (primbon)'
 };
 
 const slugify = (s) =>
@@ -151,12 +174,17 @@ const LABELS = {
   total_match: 'Total pertandingan', wr_now: 'Win rate sekarang (%)', wr_target: 'Win rate target (%)', logic: 'Instruksi / peran AI',
   session_id: 'ID sesi', model: 'Model', mode: 'Mode', template: 'Template', speed: 'Kecepatan', volume: 'Volume', music: 'Musik latar',
   ratio: 'Rasio', length: 'Panjang', creative: 'Kreativitas', page: 'Halaman', theme: 'Tema', kode: 'Kode negara', tanggal: 'Tanggal', bulan: 'Bulan',
-  tahun: 'Tahun', dari: 'Bahasa asal (auto/en/id)', ke: 'Bahasa tujuan (id/en)', kitab: 'Nama kitab', nomor: 'Nomor', nabi: 'Nama nabi', waktu: 'Waktu sholat'
+  tahun: 'Tahun', zodiak: 'Zodiak (mis. leo)', mimpi: 'Mimpi kamu', phone_number: 'Nomor HP', nama1: 'Nama pertama', nama2: 'Nama kedua',
+  tanggal1: 'Tanggal lahir 1', bulan1: 'Bulan lahir 1', tahun1: 'Tahun lahir 1', tanggal2: 'Tanggal lahir 2', bulan2: 'Bulan lahir 2', tahun2: 'Tahun lahir 2',
+  texttop: 'Teks atas', textbottom: 'Teks bawah', text_atas: 'Teks atas', text_bawah: 'Teks bawah', background: 'Latar (URL gambar)', color: 'Warna (mis. white)',
+  title: 'Judul', icon: 'Ikon', likes: 'Jumlah like', nickname: 'Nickname', style: 'Gaya', system: 'Instruksi / peran AI', user: 'ID pengguna', badword: 'Kata kasar (true/false)', dari: 'Bahasa asal (auto/en/id)', ke: 'Bahasa tujuan (id/en)', kitab: 'Nama kitab', nomor: 'Nomor', nabi: 'Nama nabi', waktu: 'Waktu sholat'
 };
 function paramMeta(name, category) {
   const n = name.toLowerCase();
   if (['url', 'link', 'urls'].includes(n)) return { type: 'url', role: 'url', label: 'Link', placeholder: 'https://…' };
   if (['img', 'image', 'imageurl', 'image_url', 'url_image', 'gambar'].includes(n)) return { type: 'url', role: 'imageurl', label: 'URL gambar', placeholder: 'https://…/gambar.jpg' };
+  if (n === 'avatar') return { type: 'url', role: 'imageurl', label: 'URL foto', placeholder: 'https://…' };
+  if (n === 'code') return { type: 'textarea', role: 'other', label: 'Kode' };
   if (n === 'text' || n === 'teks') return category === 'ai' ? { type: 'textarea', role: 'prompt', label: 'Pesan' } : { type: 'textarea', role: 'text', label: 'Teks' };
   if (/^text\d$/.test(n)) return { type: 'text', role: 'text', label: `Teks ${n.slice(4)}` };
   if (['query', 'q', 'search', 'keyword'].includes(n)) return { type: 'text', role: 'query', label: 'Kata kunci' };
@@ -261,8 +289,10 @@ for (const [pid, cfg] of Object.entries(PROVIDERS)) {
       continue;
     }
     seen.add(id);
-    const title = ((rw && rw.title) || TITLES[r.path] || r.title).replace(/-/g, (m, i, s) => (/^[A-Za-z]+-[A-Za-z]+(-[A-Za-z]+)+$/.test(s) ? ' ' : m)).slice(0, 60);
+    let title = ((rw && rw.title) || TITLES[r.path] || r.title.replace(/[.\s]+$/, '')).replace(/-/g, (m, i, s) => (/^[A-Za-z]+-[A-Za-z]+(-[A-Za-z]+)+$/.test(s) ? ' ' : m)).slice(0, 60);
     const family = (cfg.family || {})[catKey] || null;
+    if (r.path.startsWith('/ephoto/')) title = `Efek ${title}`;
+    if (r.path.startsWith('/api/random/sfw/')) title = `Anime ${title}`;
     let slug = canonSlug(title, family);
     const key = `${category}/${slug}`;
     if (used.has(key)) {

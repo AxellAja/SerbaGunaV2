@@ -56,8 +56,8 @@ Ada dua cara:
 
 | Penyedia | Di katalog | Catatan |
 |---|---|---|
-| Nexray | sebagian | Kategori downloader, AI, alat, pencarian, info, berita. Tidak butuh key |
-| LolHuman | sebagian | Halaman pertama daftar semua, plus kategori information, searcher, downloader, islami. Butuh key |
+| Nexray | sebagian besar | Downloader, AI, alat, pencarian, info, berita, maker, efek foto, textpro, primbon, game. Tidak butuh key |
+| LolHuman | sebagian | Downloader, pencarian, info, islami, primbon, anime, acak, hiburan, meme, berita. Butuh key |
 | Gencipta | sebagian | Baru satu endpoint (TikTok). Butuh key |
 | Fgsi, Neoxr, Velyn, Anabot, Xrina, api-cloud, api-faa | belum | Dokumentasi belum bisa dibaca; butuh daftar endpoint |
 
@@ -68,7 +68,7 @@ Endpoint disalin dari halaman dokumentasi dan bisa berubah sewaktu-waktu. Buka j
 - Dikunci password; percobaan salah berulang dikunci sementara.
 - Pembatasan laju per IP, pemeriksaan asal permintaan, Content-Security-Policy ketat.
 - Key disamarkan bila penyedia memantulkannya di respons.
-- Kategori sensitif sengaja tidak disertakan: konten dewasa, pencarian data pribadi/stalking, pembuat dokumen atau bukti palsu, bypass captcha/iklan/paywall, pembuang watermark, ubah foto orang jadi video, serta endpoint akun/dompet/operator.
+- Kategori sensitif sengaja tidak disertakan: konten dewasa, pencarian data pribadi/stalking, pembuat dokumen atau bukti palsu, bypass captcha/iklan/paywall, pembuang watermark, ubah foto orang jadi video, chat/unggahan palsu, foto acak orang sungguhan, situs anime bajakan, serta endpoint akun/dompet/operator.
 
 Penguncian dan pembatasan laju disimpan di memori tiap instance fungsi, jadi sifatnya pengaman dasar. Pakai password yang panjang.
 

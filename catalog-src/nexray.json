@@ -3882,6 +3882,1855 @@
    "tier": "unknown",
    "verified": true,
    "example": {}
+  },
+  {
+   "category": "maker",
+   "slug": "attp",
+   "title": "ATTP",
+   "desc": "Buat gambar atau teks dengan efek ATTP.",
+   "method": "GET",
+   "path": "/maker/attp",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "logo-ala-blue-archive",
+   "title": "Logo ala Blue Archive",
+   "desc": "Buat gambar atau teks dengan efek Logo ala Blue Archive.",
+   "method": "GET",
+   "path": "/maker/balogo",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "brat-maker",
+   "title": "Brat Maker",
+   "desc": "Buat gambar atau teks dengan efek Brat Maker.",
+   "method": "GET",
+   "path": "/maker/brat",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "brat-anime-maker",
+   "title": "Brat Anime Maker",
+   "desc": "Buat gambar atau teks dengan efek Brat Anime Maker.",
+   "method": "GET",
+   "path": "/maker/bratanime",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "brat-hd-maker",
+   "title": "Brat HD Maker",
+   "desc": "Buat gambar atau teks dengan efek Brat HD Maker.",
+   "method": "GET",
+   "path": "/maker/brathd",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "bratvid-maker",
+   "title": "Bratvid Maker",
+   "desc": "Buat gambar atau teks dengan efek Bratvid Maker.",
+   "method": "GET",
+   "path": "/maker/bratvid",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "bratvid-hd-maker",
+   "title": "Bratvid HD Maker",
+   "desc": "Buat gambar atau teks dengan efek Bratvid HD Maker.",
+   "method": "GET",
+   "path": "/maker/bratvidhd",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "gambar-potongan-kode",
+   "title": "Gambar potongan kode",
+   "desc": "Buat gambar atau teks dengan efek Gambar potongan kode.",
+   "method": "GET",
+   "path": "/maker/codesnap",
+   "params": [
+    {
+     "name": "code",
+     "in": "query",
+     "type": "textarea",
+     "role": "other",
+     "required": true,
+     "label": "Kode"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "maker",
+   "slug": "kotak-pesan-windows",
+   "title": "Kotak pesan Windows",
+   "desc": "Buat gambar atau teks dengan efek Kotak pesan Windows.",
+   "method": "GET",
+   "path": "/maker/msg",
+   "params": [
+    {
+     "name": "message",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    },
+    {
+     "name": "title",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Judul"
+    },
+    {
+     "name": "icon",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Ikon"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "message": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "tulisan-tangan",
+   "title": "Tulisan tangan",
+   "desc": "Buat gambar atau teks dengan efek Tulisan tangan.",
+   "method": "GET",
+   "path": "/maker/nulis",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "meme-dari-gambar-latar",
+   "title": "Meme dari gambar latar",
+   "desc": "Buat gambar atau teks dengan efek Meme dari gambar latar.",
+   "method": "GET",
+   "path": "/maker/smeme",
+   "params": [
+    {
+     "name": "text_atas",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Teks atas"
+    },
+    {
+     "name": "text_bawah",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Teks bawah"
+    },
+    {
+     "name": "background",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Latar (URL gambar)"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "maker",
+   "slug": "ttp-teks-jadi-gambar",
+   "title": "TTP (teks jadi gambar)",
+   "desc": "Buat gambar atau teks dengan efek TTP (teks jadi gambar).",
+   "method": "GET",
+   "path": "/maker/ttp",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-anime",
+   "title": "Efek Anime",
+   "desc": "Gambar dan video AI: Efek Anime.",
+   "method": "GET",
+   "path": "/ephoto/anime",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-art",
+   "title": "Efek Art",
+   "desc": "Gambar dan video AI: Efek Art.",
+   "method": "GET",
+   "path": "/ephoto/art",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-ascii-art",
+   "title": "Efek ASCII Art",
+   "desc": "Gambar dan video AI: Efek ASCII Art.",
+   "method": "GET",
+   "path": "/ephoto/asci",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-borealis",
+   "title": "Efek Borealis",
+   "desc": "Gambar dan video AI: Efek Borealis.",
+   "method": "GET",
+   "path": "/ephoto/borealis",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-botak",
+   "title": "Efek Botak",
+   "desc": "Gambar dan video AI: Efek Botak.",
+   "method": "GET",
+   "path": "/ephoto/botak",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-brave-green",
+   "title": "Efek Brave Green",
+   "desc": "Gambar dan video AI: Efek Brave Green.",
+   "method": "GET",
+   "path": "/ephoto/bravegreen",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-chibi",
+   "title": "Efek Chibi",
+   "desc": "Gambar dan video AI: Efek Chibi.",
+   "method": "GET",
+   "path": "/ephoto/chibi",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-cinematic",
+   "title": "Efek Cinematic",
+   "desc": "Gambar dan video AI: Efek Cinematic.",
+   "method": "GET",
+   "path": "/ephoto/cinematic",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-comic",
+   "title": "Efek Comic",
+   "desc": "Gambar dan video AI: Efek Comic.",
+   "method": "GET",
+   "path": "/ephoto/comic",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-fair-glow",
+   "title": "Efek Fair Glow",
+   "desc": "Gambar dan video AI: Efek Fair Glow.",
+   "method": "GET",
+   "path": "/ephoto/fairglow",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-figure",
+   "title": "Efek Figure",
+   "desc": "Gambar dan video AI: Efek Figure.",
+   "method": "GET",
+   "path": "/ephoto/v2/figure",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-ghibli",
+   "title": "Efek Ghibli",
+   "desc": "Gambar dan video AI: Efek Ghibli.",
+   "method": "GET",
+   "path": "/ephoto/ghibli",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-luminare",
+   "title": "Efek Luminare",
+   "desc": "Gambar dan video AI: Efek Luminare.",
+   "method": "GET",
+   "path": "/ephoto/luminare",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-mafia",
+   "title": "Efek Mafia",
+   "desc": "Gambar dan video AI: Efek Mafia.",
+   "method": "GET",
+   "path": "/ephoto/mafia",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-mirror-selfie",
+   "title": "Efek Mirror Selfie",
+   "desc": "Gambar dan video AI: Efek Mirror Selfie.",
+   "method": "GET",
+   "path": "/ephoto/mirror",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-monochrome",
+   "title": "Efek Monochrome",
+   "desc": "Gambar dan video AI: Efek Monochrome.",
+   "method": "GET",
+   "path": "/ephoto/monochrome",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-mountain",
+   "title": "Efek Mountain",
+   "desc": "Gambar dan video AI: Efek Mountain.",
+   "method": "GET",
+   "path": "/ephoto/mountain",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-nft",
+   "title": "Efek NFT",
+   "desc": "Gambar dan video AI: Efek NFT.",
+   "method": "GET",
+   "path": "/ephoto/nft",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-pixel-art",
+   "title": "Efek Pixel Art",
+   "desc": "Gambar dan video AI: Efek Pixel Art.",
+   "method": "GET",
+   "path": "/ephoto/pixel",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-playlist",
+   "title": "Efek Playlist",
+   "desc": "Gambar dan video AI: Efek Playlist.",
+   "method": "GET",
+   "path": "/ephoto/playlist",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-qin",
+   "title": "Efek Qin",
+   "desc": "Gambar dan video AI: Efek Qin.",
+   "method": "GET",
+   "path": "/ephoto/qin",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-real-human",
+   "title": "Efek Real Human",
+   "desc": "Gambar dan video AI: Efek Real Human.",
+   "method": "GET",
+   "path": "/ephoto/real",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-statue",
+   "title": "Efek Statue",
+   "desc": "Gambar dan video AI: Efek Statue.",
+   "method": "GET",
+   "path": "/ephoto/statue",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "image-ai",
+   "slug": "ephoto-efek-street-art",
+   "title": "Efek Street Art",
+   "desc": "Gambar dan video AI: Efek Street Art.",
+   "method": "GET",
+   "path": "/ephoto/street",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "ephoto"
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-avengers",
+   "title": "Avengers",
+   "desc": "Buat gambar atau teks dengan efek Avengers.",
+   "method": "GET",
+   "path": "/textpro/avengers",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text1": "OezyLabs",
+    "text2": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-bear",
+   "title": "Bear",
+   "desc": "Buat gambar atau teks dengan efek Bear.",
+   "method": "GET",
+   "path": "/textpro/bear",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-blackpink",
+   "title": "BlackPink",
+   "desc": "Buat gambar atau teks dengan efek BlackPink.",
+   "method": "GET",
+   "path": "/textpro/blackpink",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-cartoon-graffiti",
+   "title": "Cartoon Graffiti",
+   "desc": "Buat gambar atau teks dengan efek Cartoon Graffiti.",
+   "method": "GET",
+   "path": "/textpro/cartoon-graffiti",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-comic",
+   "title": "Comic",
+   "desc": "Buat gambar atau teks dengan efek Comic.",
+   "method": "GET",
+   "path": "/textpro/comic",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-devil-wings",
+   "title": "Devil Wings",
+   "desc": "Buat gambar atau teks dengan efek Devil Wings.",
+   "method": "GET",
+   "path": "/textpro/devil-wings",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-dragon-ball",
+   "title": "Dragon Ball",
+   "desc": "Buat gambar atau teks dengan efek Dragon Ball.",
+   "method": "GET",
+   "path": "/textpro/dragonball",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-foggy-glass",
+   "title": "Foggy Glass",
+   "desc": "Buat gambar atau teks dengan efek Foggy Glass.",
+   "method": "GET",
+   "path": "/textpro/foggy-glass",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    },
+    {
+     "name": "background",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Latar (URL gambar)"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-glitch",
+   "title": "Glitch",
+   "desc": "Buat gambar atau teks dengan efek Glitch.",
+   "method": "GET",
+   "path": "/textpro/glitch",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-graffiti",
+   "title": "Graffiti",
+   "desc": "Buat gambar atau teks dengan efek Graffiti.",
+   "method": "GET",
+   "path": "/textpro/v5/graffiti",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-marvel",
+   "title": "Marvel",
+   "desc": "Buat gambar atau teks dengan efek Marvel.",
+   "method": "GET",
+   "path": "/textpro/marvel",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    },
+    {
+     "name": "background",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Latar (URL gambar)"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text1": "OezyLabs",
+    "text2": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-mascot",
+   "title": "Mascot",
+   "desc": "Buat gambar atau teks dengan efek Mascot.",
+   "method": "GET",
+   "path": "/textpro/mascot",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    },
+    {
+     "name": "style",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Gaya"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text1": "OezyLabs",
+    "text2": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-naruto",
+   "title": "Naruto",
+   "desc": "Buat gambar atau teks dengan efek Naruto.",
+   "method": "GET",
+   "path": "/textpro/naruto",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-painting",
+   "title": "Painting",
+   "desc": "Buat gambar atau teks dengan efek Painting.",
+   "method": "GET",
+   "path": "/textpro/painting",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text1": "OezyLabs",
+    "text2": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-pavement",
+   "title": "Pavement",
+   "desc": "Buat gambar atau teks dengan efek Pavement.",
+   "method": "GET",
+   "path": "/textpro/pavement",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-pixel-glitch",
+   "title": "Pixel Glitch",
+   "desc": "Buat gambar atau teks dengan efek Pixel Glitch.",
+   "method": "GET",
+   "path": "/textpro/pixel-glitch",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-typography",
+   "title": "Typography",
+   "desc": "Buat gambar atau teks dengan efek Typography.",
+   "method": "GET",
+   "path": "/textpro/typography",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-wet-glass",
+   "title": "Wet Glass",
+   "desc": "Buat gambar atau teks dengan efek Wet Glass.",
+   "method": "GET",
+   "path": "/textpro/wetglass",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-wolf-galaxy",
+   "title": "Wolf Galaxy",
+   "desc": "Buat gambar atau teks dengan efek Wolf Galaxy.",
+   "method": "GET",
+   "path": "/textpro/wolf-galaxy",
+   "params": [
+    {
+     "name": "text1",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 1"
+    },
+    {
+     "name": "text2",
+     "in": "query",
+     "type": "text",
+     "role": "text",
+     "required": true,
+     "label": "Teks 2"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text1": "OezyLabs",
+    "text2": "OezyLabs"
+   }
+  },
+  {
+   "category": "maker",
+   "slug": "textpro-write-graffiti",
+   "title": "Write Graffiti",
+   "desc": "Buat gambar atau teks dengan efek Write Graffiti.",
+   "method": "GET",
+   "path": "/textpro/write-graffiti",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "family": "textpro",
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "fun",
+   "slug": "asah-otak",
+   "title": "Asah Otak",
+   "desc": "Hiburan: Asah Otak.",
+   "method": "GET",
+   "path": "/games/asahotak",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "kuis-islami",
+   "title": "Kuis Islami",
+   "desc": "Hiburan: Kuis Islami.",
+   "method": "GET",
+   "path": "/games/islamic",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "siapakah-aku",
+   "title": "Siapakah Aku",
+   "desc": "Hiburan: Siapakah Aku.",
+   "method": "GET",
+   "path": "/games/siapakahaku",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "susun-kata",
+   "title": "Susun Kata",
+   "desc": "Hiburan: Susun Kata.",
+   "method": "GET",
+   "path": "/games/susunkata",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-unsur-kimia",
+   "title": "Tebak Unsur Kimia",
+   "desc": "Hiburan: Tebak Unsur Kimia.",
+   "method": "GET",
+   "path": "/games/tebakkimia",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-lirik-lagu",
+   "title": "Tebak Lirik Lagu",
+   "desc": "Hiburan: Tebak Lirik Lagu.",
+   "method": "GET",
+   "path": "/games/tebaklirik",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "tebak-tebakan-jenaka",
+   "title": "Tebak Tebakan Jenaka",
+   "desc": "Hiburan: Tebak Tebakan Jenaka.",
+   "method": "GET",
+   "path": "/games/tebaktebakan",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "fun",
+   "slug": "teka-teki",
+   "title": "Teka Teki",
+   "desc": "Hiburan: Teka Teki.",
+   "method": "GET",
+   "path": "/games/tekateki",
+   "params": [],
+   "tier": "unknown",
+   "verified": true,
+   "example": {}
+  },
+  {
+   "category": "primbon",
+   "slug": "arti-nama",
+   "title": "Arti Nama",
+   "desc": "Primbon: Arti Nama.",
+   "method": "GET",
+   "path": "/primbon/artinama",
+   "params": [
+    {
+     "name": "name",
+     "in": "query",
+     "type": "text",
+     "role": "name",
+     "required": true,
+     "label": "Nama"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "name": "Budi"
+   }
+  },
+  {
+   "category": "primbon",
+   "slug": "nomor-hoki",
+   "title": "Nomor Hoki",
+   "desc": "Primbon: Nomor Hoki.",
+   "method": "GET",
+   "path": "/primbon/nomerhoki",
+   "params": [
+    {
+     "name": "phone_number",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Nomor HP"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "primbon",
+   "slug": "kecocokan-nama-pasangan",
+   "title": "Kecocokan Nama Pasangan",
+   "desc": "Primbon: Kecocokan Nama Pasangan.",
+   "method": "GET",
+   "path": "/primbon/pasangan",
+   "params": [
+    {
+     "name": "nama1",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Nama pertama"
+    },
+    {
+     "name": "nama2",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Nama kedua"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "primbon",
+   "slug": "potensi-penyakit-primbon",
+   "title": "Potensi penyakit (primbon)",
+   "desc": "Primbon: Potensi penyakit (primbon).",
+   "method": "GET",
+   "path": "/primbon/penyakit",
+   "params": [
+    {
+     "name": "tanggal",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tanggal"
+    },
+    {
+     "name": "bulan",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Bulan"
+    },
+    {
+     "name": "tahun",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tahun"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "primbon",
+   "slug": "ramalan-jodoh",
+   "title": "Ramalan Jodoh",
+   "desc": "Primbon: Ramalan Jodoh.",
+   "method": "GET",
+   "path": "/primbon/ramalanjodoh",
+   "params": [
+    {
+     "name": "nama1",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Nama pertama"
+    },
+    {
+     "name": "tanggal1",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tanggal lahir 1"
+    },
+    {
+     "name": "bulan1",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Bulan lahir 1"
+    },
+    {
+     "name": "tahun1",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tahun lahir 1"
+    },
+    {
+     "name": "nama2",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Nama kedua"
+    },
+    {
+     "name": "tanggal2",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tanggal lahir 2"
+    },
+    {
+     "name": "bulan2",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Bulan lahir 2"
+    },
+    {
+     "name": "tahun2",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tahun lahir 2"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "primbon",
+   "slug": "ramalan-jodoh-bali",
+   "title": "Ramalan Jodoh Bali",
+   "desc": "Primbon: Ramalan Jodoh Bali.",
+   "method": "GET",
+   "path": "/primbon/ramalanjodohbali",
+   "params": [
+    {
+     "name": "nama1",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Nama pertama"
+    },
+    {
+     "name": "tanggal1",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tanggal lahir 1"
+    },
+    {
+     "name": "bulan1",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Bulan lahir 1"
+    },
+    {
+     "name": "tahun1",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tahun lahir 1"
+    },
+    {
+     "name": "nama2",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Nama kedua"
+    },
+    {
+     "name": "tanggal2",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tanggal lahir 2"
+    },
+    {
+     "name": "bulan2",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Bulan lahir 2"
+    },
+    {
+     "name": "tahun2",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tahun lahir 2"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "primbon",
+   "slug": "rejeki-hoki-weton",
+   "title": "Rejeki Hoki Weton",
+   "desc": "Primbon: Rejeki Hoki Weton.",
+   "method": "GET",
+   "path": "/primbon/rejekihoki-weton",
+   "params": [
+    {
+     "name": "tanggal",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tanggal"
+    },
+    {
+     "name": "bulan",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Bulan"
+    },
+    {
+     "name": "tahun",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tahun"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "primbon",
+   "slug": "sifat-usaha-bisnis",
+   "title": "Sifat Usaha Bisnis",
+   "desc": "Primbon: Sifat Usaha Bisnis.",
+   "method": "GET",
+   "path": "/primbon/sifatusaha-bisnis",
+   "params": [
+    {
+     "name": "tanggal",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tanggal"
+    },
+    {
+     "name": "bulan",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Bulan"
+    },
+    {
+     "name": "tahun",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tahun"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "primbon",
+   "slug": "arti-mimpi",
+   "title": "Arti Mimpi",
+   "desc": "Primbon: Arti Mimpi.",
+   "method": "GET",
+   "path": "/primbon/tafsirmimpi",
+   "params": [
+    {
+     "name": "mimpi",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Mimpi kamu"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "mimpi": "naruto"
+   }
+  },
+  {
+   "category": "primbon",
+   "slug": "zodiak",
+   "title": "Zodiak",
+   "desc": "Primbon: Zodiak.",
+   "method": "GET",
+   "path": "/primbon/zodiak",
+   "params": [
+    {
+     "name": "zodiak",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Zodiak (mis. leo)"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
   }
  ]
 }

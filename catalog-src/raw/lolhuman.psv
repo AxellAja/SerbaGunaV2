@@ -128,3 +128,179 @@ Gratis|GET|/api/quran||List Surah
 Gratis|GET|/api/niatsholat/subuh||Niat Sholat
 Gratis|GET|/api/hadits/search||Search Hadits
 Gratis|GET|/api/quran/18||Surah
+# sumber: https://api.lolhuman.xyz/feature/random-image
+@random image
+Gratis|GET|/api/random/art||Anime Fanart
+Gratis|GET|/api/random/sfw/awoo||Awoo
+Gratis|GET|/api/random2/baka||Baka
+Gratis|GET|/api/random/sfw/bite||Bite
+Gratis|GET|/api/random/blackpink||Blackpink
+Gratis|GET|/api/random/sfw/blush||Blush
+Gratis|GET|/api/random/sfw/bonk||Bonk
+Gratis|GET|/api/random/bts||BTS
+Gratis|GET|/api/random/sfw/bully||Bully
+Gratis|GET|/api/random/cecan||Cecan
+Gratis|GET|/api/random/cogan||Cogan
+Gratis|GET|/api/random/sfw/cringe||Cringe
+Gratis|GET|/api/random/sfw/cry||Cry
+Gratis|GET|/api/random/sfw/cuddle||Cuddle
+Gratis|GET|/api/random/sfw/dance||Dance
+Gratis|GET|/api/random/elaina||Elaina
+Gratis|GET|/api/random/elf||Elf
+Gratis|GET|/api/random/estetic||Estetic Picture
+Gratis|GET|/api/random/exo||EXO
+Gratis|GET|/api/random2/feed||Feed
+Gratis|GET|/api/random2/feet||Feet
+Gratis|GET|/api/random2/fox_girl||Fox Girl
+Gratis|GET|/api/random2/gasm||Gasm
+Gratis|GET|/api/random/sfw/glomp||Glomp
+Gratis|GET|/api/random/sfw/handhold||Handhold
+Gratis|GET|/api/random/sfw/happy||Happy
+Gratis|GET|/api/random/sfw/highfive||Highfive
+Gratis|GET|/api/random2/holo||Holo
+Gratis|GET|/api/random/sfw/hug||Hug
+Gratis|GET|/api/random/husbu||Husbu
+Gratis|GET|/api/random/kanna||Kanna
+Gratis|GET|/api/random2/kemonomimi||Kemonomimi
+Gratis|GET|/api/random/sfw/kick||Kick
+Gratis|GET|/api/random/sfw/kill||Kill
+Gratis|GET|/api/random/sfw/kiss||Kiss
+Gratis|GET|/api/random2/kiss||Kiss
+Gratis|GET|/api/random2/les||Les
+Gratis|GET|/api/random/sfw/lick||Lick
+Gratis|GET|/api/random/sfw/megumin||Megumin
+Gratis|GET|/api/random/sfw/neko||Neko
+Gratis|GET|/api/random2/neko||Neko
+Gratis|GET|/api/random2/ngif||Ngif
+Gratis|GET|/api/random/sfw/nom||Nom
+Gratis|GET|/api/random/sfw/pat||Pat
+Gratis|GET|/api/random/sfw/poke||Poke
+Gratis|GET|/api/random/ppcouple||PP Couple
+Gratis|GET|/api/random/sagiri||Sagiri
+Gratis|GET|/api/random/sfw/shinobu||Shinobu
+Gratis|GET|/api/random/shota||Shota
+Gratis|GET|/api/random/sfw/slap||Slap
+Gratis|GET|/api/random/sfw/smile||Smile
+Gratis|GET|/api/random/smile||Smile
+Gratis|GET|/api/random/sfw/smug||Smug
+Gratis|GET|/api/sticker/amongus||Sticker Amongus
+Gratis|GET|/api/sticker/anjing||Sticker Anjing
+Gratis|GET|/api/sticker/bucinstick||Sticker Bucinstick
+Gratis|GET|/api/sticker/dadu||Sticker Dadu
+Gratis|GET|/api/sticker/gawrgura||Sticker Gawrgura
+Gratis|GET|/api/sticker/patrick||Sticker Patrick
+Gratis|GET|/api/random2/tickle||Tickle
+Gratis|GET|/api/random/sfw/waifu||Waifu
+Gratis|GET|/api/random2/waifu||Waifu
+Gratis|GET|/api/random2/wallpaper||Wallpaper
+Gratis|GET|/api/random/wallnime||Wallpaper Anime
+Gratis|GET|/api/random/sfw/wave||Wave
+Gratis|GET|/api/random/sfw/wink||Wink
+Gratis|GET|/api/random/sfw/yeet||Yeet
+# sumber: https://api.lolhuman.xyz/feature/random-text
+@random text
+Gratis|GET|/api/random/faktaunik||Fakta Unik
+Gratis|GET|/api/random/nama||Generate Nama Random
+Gratis|GET|/api/random/people||Generate People Random
+Gratis|GET|/api/random/katabijak||Kata Bijak
+Gratis|GET|/api/random/bucin||Kata Bucin 1
+Gratis|GET|/api/random/katabucin||Kata Bucin 2
+Gratis|GET|/api/random/pantun||Pantun
+Gratis|GET|/api/random/puisi||Puisi
+Gratis|GET|/api/random/quotes||Quotes
+Gratis|GET|/api/random/quotesnime||Quotes Anime
+Gratis|GET|/api/quotes/dilan||Quotes Dilan
+Gratis|GET|/api/random/quotesimage||Quotes Image
+Gratis|GET|/api/quotes/islami||Quotes Islami
+# sumber: https://api.lolhuman.xyz/feature/primbon
+@primbon
+Gratis|GET|/api/primbon/artimimpi|query|Arti Mimpi
+Gratis|GET|/api/artinama|nama|Arti Nama
+Gratis|GET|/api/jadian/20/12/2020||Jadian
+Gratis|GET|/api/jodoh/nama1/nama2||Jodoh
+Gratis|GET|/api/tebakgender|name|Tebak Gender
+Gratis|GET|/api/tebakumur|name|Tebak Umur
+Gratis|GET|/api/weton/11/11/2011||Weton
+Gratis|GET|/api/zodiak/leo||Zodiak
+# sumber: https://api.lolhuman.xyz/feature/anime-manga
+@anime manga
+Gratis|GET|/api/anime|query|Anime Search
+Gratis|GET|/api/character|query|Character Search
+Gratis|GET|/api/kusonime|url|Kusonime
+Gratis|GET|/api/kusonimesearch|query|Kusonime Search
+Gratis|GET|/api/kusonimesearch2|query|Kusonime Search 2
+Gratis|GET|/api/manga|query|Manga Search
+Gratis|GET|/api/neonimelatest||Neonime Latest
+Gratis|GET|/api/otakudesu|url|Otakudesu
+Gratis|GET|/api/otakudesusearch|query|Otakudesu Search
+Gratis|GET|/api/storynime||Story Anime
+Gratis|GET,POST|/api/wait|img|What Anime Is This
+Gratis|GET,POST|/api/wmit|img|What Manga Is This
+# sumber: https://api.lolhuman.xyz/feature/entertainment
+@entertainment
+Gratis|GET|/api/alay|text|4l4y
+Gratis|GET|/api/akinator/answer|server,frontaddr,session,signature,step,answer|Akinator Answer
+Gratis|GET|/api/akinator/back|server,session,signature,step|Akinator Back
+Gratis|GET|/api/akinator/end|server,session,signature,step|Akinator End
+Gratis|GET|/api/akinator/start||Akinator Start
+Gratis|GET|/api/tebak/asahotak||Asah Otak
+Gratis|GET|/api/bahasapurba|text|Bahasa Purba
+Gratis|GET|/api/upperlower|text|BeSAr KEcIl
+Gratis|GET|/api/tebak/caklontong||Cak Lontong
+Gratis|GET|/api/tebak/caklontong2||Cak Lontong 2
+Gratis|GET|/api/tebak/family100||Family 100
+Gratis|GET|/api/ninja|nama|Generate Nama Ninja
+Gratis|GET|/api/hilih|text|Hilih
+Premium|GET/POST|/api/openai|text,user|Open AI Chat
+Premium|GET/POST|/api/openai-turbo|text,system|Open AI Chat (GPT 3.5 Turbo)
+Gratis|GET|/api/randombahasa|text|Random Bahasa
+Gratis|GET|/api/sambungkata||Sambung Kata
+Gratis|GET|/api/tebak/siapaaku||Siapakah Aku?
+Gratis|GET|/api/simi|text,badword|SimSimi
+Gratis|GET|/api/tebak/susunkata||Susun Kata
+Gratis|GET|/api/tebak/bendera||Tebak Bendera
+Gratis|GET|/api/tebakchara||Tebak Character Anime
+Gratis|GET|/api/tebak/gambar||Tebak Gambar
+Gratis|GET|/api/tebak/gambar2||Tebak Gambar 2
+Gratis|GET|/api/tebak/kabupaten||Tebak Kabupaten
+Gratis|GET|/api/tebak/kata||Tebak Kata
+Gratis|GET|/api/tebak/lirik||Tebak Lirik Lagu
+Gratis|GET|/api/tebak/provinsi||Tebak Provinsi
+Gratis|GET|/api/tebak/jenaka||Tebak Tebakan Jenaka
+Gratis|GET|/api/tebak/unsurkimia||Tebak Unsur Kimia
+Gratis|GET|/api/onecak||Wancak
+# sumber: https://api.lolhuman.xyz/feature/meme
+@meme
+Gratis|GET|/api/creator/changemymind|text|Change my mind
+Gratis|GET|/api/meme/darkjoke||Random dark joke
+Gratis|GET|/api/creator/kannagen|text|Kanna generator
+Gratis|GET,POST|/api/memecreator|text1,text2,img|Meme maker
+Gratis|GET|/api/meme1|text|Meme maker 1
+Gratis|GET|/api/meme2|text1,text2|Meme maker 2
+Gratis|GET|/api/meme3|text1,text2,text3|Meme maker 3
+Gratis|GET|/api/meme4|text|Meme maker 4
+Gratis|GET|/api/meme5|text|Meme maker 5
+Gratis|GET|/api/meme6|text1,text2,text3|Meme maker 6
+Gratis|GET|/api/meme7|text1,text2|Meme maker 7
+Gratis|GET|/api/meme8|text1,text2|Meme maker 8
+Gratis|GET|/api/memegen|texttop,textbottom,img|Meme maker
+Gratis|GET|/api/meme/memeindo||Random meme indo
+Gratis|GET|/api/creator/ohno|text|Oh No
+Gratis|GET|/api/random/meme||Random meme
+Gratis|GET|/api/stickermeme|texttop,textbottom,img|Sticker meme maker
+# sumber: https://api.lolhuman.xyz/feature/news
+@news
+Gratis|GET|/api/cnnindonesia||CNN Indonesia
+Gratis|GET|/api/cnnindonesia/ekonomi||CNN Indonesia Ekonomi
+Gratis|GET|/api/cnnindonesia/hiburan||CNN Indonesia Hiburan
+Gratis|GET|/api/cnnindonesia/internasional||CNN Indonesia Internasional
+Gratis|GET|/api/cnnindonesia/nasional||CNN Indonesia Nasional
+Gratis|GET|/api/cnnindonesia/olahraga||CNN Indonesia Olahraga
+Gratis|GET|/api/cnnindonesia/social||CNN Indonesia Social
+Gratis|GET|/api/cnnindonesia/teknologi||CNN Indonesia Teknologi
+Gratis|GET|/api/detik||Detik News
+Gratis|GET|/api/jalantikus||Jalan Tikus
+Gratis|GET|/api/kumparan||Kumparan
+Gratis|GET|/api/liputan6||Liputan 6
+Gratis|GET|/api/newsinfo||News Info
+Gratis|GET|/api/republika||Republika
