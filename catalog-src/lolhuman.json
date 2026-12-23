@@ -826,7 +826,7 @@
      "name": "ke",
      "in": "path",
      "type": "text",
-     "role": "other",
+     "role": "lang",
      "required": true,
      "label": "Bahasa tujuan (id/en)",
      "default": "id"

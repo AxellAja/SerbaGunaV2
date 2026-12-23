@@ -69,7 +69,7 @@ const isOldVersion = (p) => /\/v\d+\//.test(p) && !VERSIONED_OK.includes(p);
 
 // Path contoh di dokumentasi → pola dengan parameter. null = dilewati (parameternya tidak jelas / menyasar akun orang).
 const REWRITE = {
-  '/api/translate/auto/id': { path: '/api/translate/{dari}/{ke}', example: { dari: 'auto', ke: 'id', text: 'Good morning' }, defaults: { dari: 'auto', ke: 'id' } },
+  '/api/translate/auto/id': { path: '/api/translate/{dari}/{ke}', example: { dari: 'auto', ke: 'id', text: 'Good morning' }, defaults: { dari: 'auto', ke: 'id' }, roles: { ke: 'lang' } },
   '/api/kodepos': { example: { query: 'Menteng' } },
   '/api/searchplace': { example: { query: 'Monas' } },
   '/api/superhero': { example: { query: 'batman' } },
@@ -288,7 +288,11 @@ for (const [pid, cfg] of Object.entries(PROVIDERS)) {
       if (r.path === '/search/tiktoktrend') Object.assign(prm, { type: 'text', role: 'other', label: 'Kode wilayah (mis. ID)' });
       params.push(prm);
     }
-    for (const prm of params) if (rw && rw.defaults && rw.defaults[prm.name] !== undefined) prm.default = rw.defaults[prm.name];
+    for (const prm of params) {
+      if (rw && rw.defaults && rw.defaults[prm.name] !== undefined) prm.default = rw.defaults[prm.name];
+      // peran yang sama = satu isian bersama antar-server, sehingga server cadangan ikut terisi
+      if (rw && rw.roles && rw.roles[prm.name]) prm.role = rw.roles[prm.name];
+    }
     const ep = { category, slug, title, desc: DESC[category](title).slice(0, 120), method: 'GET', path: epPath, params, tier: r.tier, verified: true };
     if (family) ep.family = family;
     const ex = exampleFor(ep, rw && rw.example);
