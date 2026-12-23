@@ -1,6 +1,6 @@
 'use strict';
 /*
- * Inti proxy SerbaGunaV2.
+ * Inti proxy OezyLabsV2.
  * - Memilih endpoint dari katalog (data/catalog.json); browser TIDAK bisa meminta URL/host sembarang.
  * - Menambahkan apiKey di server dari environment variable <ID>_APIKEY; key tidak pernah dikirim ke browser.
  * - Mode "auto": kalau satu server gagal, coba server lain untuk fitur yang sama.
@@ -84,7 +84,7 @@ function buildRequest(ep, provider, values = {}, files = {}) {
   });
   const url = new URL(provider.base + path);
   const headers = {
-    'user-agent': 'SerbaGunaV2/1.0 (+https://github.com/AxellAja/SerbaGunaV2)',
+    'user-agent': 'OezyLabsV2/1.0 (+https://github.com/AxellAja/OezyLabsV2)',
     accept: 'application/json, image/*, audio/*, video/*, */*;q=0.8'
   };
 

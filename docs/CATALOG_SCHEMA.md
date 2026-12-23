@@ -1,6 +1,6 @@
-# SerbaGunaV2 — Skema katalog endpoint
+# OezyLabsV2 — Skema katalog endpoint
 
-SerbaGunaV2 adalah aplikasi web serba guna (UI Windows 95/98) yang memanggil banyak REST API publik lewat
+OezyLabsV2 adalah aplikasi web serba guna (UI Windows 95/98) yang memanggil banyak REST API publik lewat
 proxy server. Daftar fitur **tidak ditulis tangan di UI**, melainkan dibaca dari katalog: satu file JSON per
 provider di `catalog-src/`. Dokumen ini menjelaskan formatnya.
 

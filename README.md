@@ -1,4 +1,4 @@
-# SerbaGuna 98
+# OezyLabsV2
 
 Aplikasi serba guna bergaya desktop retro Windows 95/98: downloader, gambar AI, maker, islami, primbon, anime, hiburan, dan lain-lain dalam satu layar. Data berasal dari beberapa penyedia API publik lewat proxy serverless.
 

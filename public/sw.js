@@ -1,5 +1,5 @@
 /* Service worker: cache cangkang aplikasi agar cepat dibuka. Panggilan /api/* tidak pernah di-cache. */
-const VERSION = 'sg98-v1';
+const VERSION = 'oezylabs-v2';
 const SHELL = [
   '/', '/css/app.css', '/js/app.js', '/js/icons.js', '/vendor/98.css', '/vendor/ms_sans_serif.woff2', '/vendor/ms_sans_serif_bold.woff2',
   '/manifest.webmanifest', '/icons/icon.svg', '/icons/icon-192.png'

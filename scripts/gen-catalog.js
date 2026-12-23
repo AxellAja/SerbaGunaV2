@@ -192,7 +192,7 @@ function exampleFor(ep, preset) {
     let v;
     if (p.role === 'url') v = ep.slug.startsWith('youtube') ? 'https://www.youtube.com/watch?v=dQw4w9WgXcQ' : ep.slug === 'tiktok' ? 'https://vt.tiktok.com/ZS5Qg6VKa/' : undefined;
     else if (p.role === 'imageurl') v = SAMPLE_IMG;
-    else if (p.role === 'text') v = 'SerbaGuna';
+    else if (p.role === 'text') v = 'OezyLabs';
     else if (p.role === 'prompt') v = 'Halo, apa kabar?';
     else if (p.role === 'query') v = ep.category === 'downloader' ? 'lofi' : 'naruto';
     else if (p.role === 'name') v = 'Budi';

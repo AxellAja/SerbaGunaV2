@@ -1,6 +1,6 @@
 'use strict';
 /*
- * Skema & validasi katalog endpoint SerbaGunaV2.
+ * Skema & validasi katalog endpoint OezyLabsV2.
  * Dipakai oleh: scripts/validate-catalog.js, scripts/build-catalog.js, dan test.
  * Format lengkap: docs/CATALOG_SCHEMA.md
  */

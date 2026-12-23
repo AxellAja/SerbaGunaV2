@@ -6,7 +6,7 @@
  */
 const crypto = require('crypto');
 
-const COOKIE = 'sg_session';
+const COOKIE = 'oz_session';
 
 function secret() {
   const s = process.env.SESSION_SECRET;
