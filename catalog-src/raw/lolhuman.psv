@@ -304,3 +304,328 @@ Gratis|GET|/api/kumparan||Kumparan
 Gratis|GET|/api/liputan6||Liputan 6
 Gratis|GET|/api/newsinfo||News Info
 Gratis|GET|/api/republika||Republika
+# sumber: https://api.lolhuman.xyz/feature/image-processing
+@image processing
+Gratis|GET/POST|/api/creator1/affect|img|Affect
+Gratis|GET/POST|/api/creator1/beautiful|img|Beautiful
+Gratis|GET/POST|/api/creator2/bed|img1,img2|Bed
+Gratis|GET|/api/bubblechat|avatar,name,text|Bubble Chat
+Gratis|GET/POST|/api/editor/cartoon|img|Cartoon
+Gratis|GET/POST|/api/deepfry|img|Deep Fry
+Gratis|GET/POST|/api/creator1/facepalm|img|Facepalm
+Gratis|GET/POST|/api/filter/1977|img|Filter 1977
+Gratis|GET/POST|/api/filter/aden|img|Filter Aden
+Gratis|GET/POST|/api/filter/brannan|img|Filter Brannan
+Gratis|GET/POST|/api/filter/brooklyn|img|Filter Brooklyn
+Gratis|GET/POST|/api/filter/clarendon|img|Filter Clarendon
+Gratis|GET/POST|/api/filter/earlybird|img|Filter Earlybird
+Gratis|GET/POST|/api/filter/gingham|img|Filter Gingham
+Gratis|GET/POST|/api/filter/hudson|img|Filter Hudson
+Gratis|GET/POST|/api/filter/inkwell|img|Filter Inkwell
+Gratis|GET/POST|/api/filter/kelvin|img|Filter Kelvin
+Gratis|GET/POST|/api/filter/lark|img|Filter Lark
+Gratis|GET/POST|/api/filter/lofi|img|Filter Lofi
+Gratis|GET/POST|/api/filter/maven|img|Filter Maven
+Gratis|GET/POST|/api/filter/mayfair|img|Filter Mayfair
+Gratis|GET/POST|/api/filter/moon|img|Filter Moon
+Gratis|GET/POST|/api/filter/nashville|img|Filter Nashville
+Gratis|GET/POST|/api/filter/perpetua|img|Filter Perpetua
+Gratis|GET/POST|/api/filter/reyes|img|Filter Reyes
+Gratis|GET/POST|/api/filter/rise|img|Filter Rise
+Gratis|GET/POST|/api/filter/slumber|img|Filter Slumber
+Gratis|GET/POST|/api/filter/stinson|img|Filter Stinson
+Gratis|GET/POST|/api/filter/toaster|img|Filter Toaster
+Gratis|GET/POST|/api/filter/valencia|img|Filter Valencia
+Gratis|GET/POST|/api/filter/walden|img|Filter Walden
+Gratis|GET/POST|/api/filter/willow|img|Filter Willow
+Gratis|GET/POST|/api/filter/xpro2|img|Filter Xpro2
+Gratis|GET/POST|/api/editor/fisheye|img|Fisheye
+Gratis|GET/POST|/api/creator1/hitler|img|Hitler
+Gratis|GET/POST|/api/imagecolor|img,hex|Image Color
+Gratis|GET/POST|/api/editor/flip|img|Image Flip
+Gratis|GET/POST|/api/editor/grayscale|img|Image Gray Scale
+Gratis|GET/POST|/api/editor/rotate|img,rotate|Image Rotate
+Gratis|GET/POST|/api/editor/roundimage|img|Image Rounded
+Premium|GET/POST|/api/imagetoanime|img|Image to Anime
+Gratis|GET/POST|/api/editor/invert|img|Invert
+Gratis|GET/POST|/api/creator1/jail|img|Jail
+Gratis|GET/POST|/api/creator1/jokeOverHead|img|Joke Over Head
+Gratis|GET/POST|/api/creator2/kiss|img1,img2|Kiss
+Gratis|GET/POST|/api/editor/pencil|img|Pencil
+Gratis|GET/POST|/api/editor/pixelate|img|Pixelate
+Gratis|GET/POST|/api/creator1/rainbow|img|Rainbow
+Premium|GET/POST|/api/removebg|img|Remove Background
+Gratis|GET/POST|/api/creator1/rip|img|Rip
+Gratis|GET/POST|/api/creator1/sepia|img|Sepia
+Gratis|GET/POST|/api/editor/skullmask|img|Skull Mask
+Gratis|GET/POST|/api/creator2/slap|img1,img2|Slap
+Gratis|GET/POST|/api/creator2/spank|img1,img2|Spank
+Gratis|GET/POST|/api/creator1/trash|img|Trash
+Gratis|GET|/api/editor/triggered|img|Triggered
+Gratis|GET/POST|/api/creator1/trigger|img|Triggered 2
+Premium|GET/POST|/api/upscale|img|Upscale Image
+Gratis|GET/POST|/api/creator1/wanted|img|Wanted
+Gratis|GET/POST|/api/editor/wasted|img|Wasted
+Premium|GET|/api/zombie-effect|img|Zombie Effect
+# sumber: https://api.lolhuman.xyz/feature/image-creator
+@image creator
+Gratis|GET|/api/amongus|text|Among Us
+Gratis|GET|/api/attp|text|ATTP
+Gratis|GET|/api/attp2|text|ATTP 2
+Gratis|GET|/api/badboy|name|Bad Boy Sertifikat
+Gratis|GET|/api/badgirl|name|Bad Girl Sertifikat
+Gratis|GET|/api/bucinserti|name|Bucin Sertifikat
+Gratis|GET/POST|/api/carbon|code,language|Carbon
+Gratis|GET|/api/tweettrump|text|Donald Trump Tweet
+Gratis|GET|/api/fuckboy|name|Fuck Boy Sertifikat
+Gratis|GET|/api/fuckgirl|name|Fuck Girl Sertifikat
+Gratis|GET|/api/goodboy|name|Good Boy Sertifikat
+Gratis|GET|/api/goodgirl|name|Good Girl Sertifikat
+Gratis|GET|/api/gsuggest|text1,text2,text3|Google Suggest
+Gratis|GET|/api/gtapassed|text1,text2|GTA Mission Passed
+Gratis|GET|/api/hartacustom|text|Harta Custom
+Gratis|GET|/api/hartatahta|text|Harta Tahta
+Gratis|GET|/api/idulfitri|text|Idul Fitri
+Gratis|GET|/api/creator/invoice|produk,id,jumlah,username,refid,waktu|Invoice Creator
+Gratis|GET|/api/creator/invoice2|produk,id,jumlah,username,refid,waktu,status|Invoice Creator 2
+Gratis|GET|/api/kartunikah|ppsuami,ppistri,qrcode,suami,istri,tgl,kec,prov,akta|Kartu Nikah
+Premium|GET|/api/ktpmaker|nik,prov,kabu,name,ttl,jk,jl,rtrw,lurah,camat,agama,nikah,kerja,warga,until,img|KTP Maker
+Gratis|GET|/api/base/leave|img1,img2,background,username,member,groupname|Leave Maker
+Gratis|GET|/api/nulis|text|Nulis
+Gratis|GET|/api/pacarserti|name1,name2|Pacar Sertifikat
+Gratis|GET|/api/phcomment|img,text,username|PH Comment
+Gratis|GET|/api/qrcode|text|QR Code
+Gratis|GET|/api/quotemaker|text|Quotes Maker
+Gratis|GET|/api/quotemaker2|text,author|Quotes Maker 2
+Gratis|GET/POST|/api/quotemaker3|text,img|Quotes Maker 3
+Gratis|GET|/api/ramadhan|text|Ramadhan
+Gratis|GET|/api/rank|img,background,username,level,ranking,currxp,xpneed|Rank Maker
+Gratis|GET/POST|/api/read-qr|img|Read QR Code
+Gratis|GET|/api/creator/receipt|logo,name,product,reff_id,serial_number,price,status|Receipt Creator
+Gratis|GET|/api/creator/receipt2|logo,name,background,product,reff_id,serial_number,destination,status,time,status_color|Receipt Creator 2
+Gratis|GET|/api/gtts/id|text|Text To Speak
+Gratis|GET|/api/toloserti|name|Tolol Sertifikat
+Gratis|GET|/api/ttp|text|TTP
+Gratis|GET|/api/ttp2|text|TTP 2
+Gratis|GET|/api/ttp3|text|TTP 3
+Gratis|GET|/api/ttp4|text|TTP 4
+Gratis|GET|/api/ttp5|text|TTP 5
+Gratis|GET|/api/ttp6|text|TTP 6
+Gratis|GET/POST|/api/welcomeimage|img,text|Welcome Maker
+Gratis|GET|/api/base/welcome|img1,img2,background,username,member,groupname|Welcome Maker 2
+Gratis|GET|/api/ytcomment|username,comment,img|Youtube Comment
+Gratis|GET/POST|/api/yugioh|img,title,desc,atk,def|Yu Gi Oh
+# sumber: https://api.lolhuman.xyz/feature/textprome
+@textpro.me
+Gratis|GET|/api/textprome2/avenger|text1,text2|Avenger
+Gratis|GET|/api/textprome/blackpink|text|Blackpink
+Gratis|GET|/api/textprome/bloodfrosted|text|Blood Frosted
+Gratis|GET|/api/textprome/bokeh|text|Bokeh
+Gratis|GET|/api/textprome/box3d|text|Box 3D
+Gratis|GET|/api/textprome/breakwall|text|Break Wall
+Gratis|GET|/api/textprome/cloud|text|Cloud
+Gratis|GET|/api/textprome2/coolgravity|text1,text2|Cool Gravity
+Gratis|GET|/api/textprome/deluxesilver|text|Deluxe Silver
+Gratis|GET|/api/textprome/fireworksparkle|text|Firework Sparkle
+Gratis|GET|/api/textprome/foggywindow|text|Foggy Window
+Gratis|GET|/api/textprome/futureneon|text|Future Neon
+Gratis|GET|/api/textprome2/glitch|text1,text2|Glitch
+Gratis|GET|/api/textprome/greenneon|text|Green Neon
+Gratis|GET|/api/textprome/halloween|text|Halloween
+Gratis|GET|/api/textprome/harrypotter|text|Harry Potter
+Gratis|GET|/api/textprome/holographic|text|Holographic
+Gratis|GET|/api/textprome/horrorblood|text|Horror Blood
+Gratis|GET|/api/textprome/icecold|text|Ice Cold
+Gratis|GET|/api/textprome/impressiveglitch|text|Impressive Glitch
+Gratis|GET|/api/textprome/jokerlogo|text|Joker Logo
+Gratis|GET|/api/textprome/sliced|text|Light Glow Sliced
+Gratis|GET|/api/textprome2/lionlogo|text1,text2|Lion Logo
+Gratis|GET|/api/textprome/luxury|text|Luxury
+Gratis|GET|/api/textprome/magma|text|Magma
+Gratis|GET|/api/textprome2/marvelstudio|text1,text2|Marvel Studio
+Gratis|GET|/api/textprome/metaldark|text|Metal Dark
+Gratis|GET|/api/textprome/minion|text|Minion
+Gratis|GET|/api/textprome/natureleaves|text|Nature Leaves
+Gratis|GET|/api/textprome/neon|text|Neon
+Gratis|GET|/api/textprome/neonlight|text|Neon Light
+Gratis|GET|/api/textprome/newyearcard|text|New Year Card
+Gratis|GET|/api/textprome2/ninjalogo|text1,text2|Ninja Logo
+Gratis|GET|/api/textprome2/pornhub|text1,text2|Pornhub
+Gratis|GET|/api/textprome/roadwarning|text|Road Warning
+Gratis|GET|/api/textprome/sandsummer|text|Sand Summer
+Gratis|GET|/api/textprome/sandwriting|text|Sand Writing
+Gratis|GET|/api/textprome/sandengraved|text|Sandengraved
+Gratis|GET|/api/textprome2/space|text1,text2|Space
+Gratis|GET|/api/textprome2/steel3d|text1,text2|Steel 3D
+Gratis|GET|/api/textprome/strawberry|text|Strawberry
+Gratis|GET|/api/textprome/summersand|text|Summersand
+Gratis|GET|/api/textprome/text1917|text|Text 1917
+Gratis|GET|/api/textprome/thunder|text|Thunder
+Gratis|GET|/api/textprome/toxic|text|Toxic
+Gratis|GET|/api/textprome2/wallgravity|text1,text2|Wall Gravity
+Gratis|GET|/api/textprome/watercolor|text|Water Color
+Gratis|GET|/api/textprome2/wolflogo|text1,text2|Wolf Logo
+Gratis|GET|/api/textprome/wonderfulgraffiti|text|Wonderful Graffiti
+# sumber: https://api.lolhuman.xyz/feature/photooxy
+@photo oxy
+Gratis|GET|/api/photooxy2/arcade8bit|text1,text2|Arcade 8bit
+Gratis|GET|/api/photooxy3/bannerlol|text|Banner LOL
+Gratis|GET|/api/photooxy2/battlefield4|text1,text2|Battlefield 4
+Gratis|GET|/api/photooxy1/burnpaper|text|Burn Paper
+Gratis|GET|/api/photooxy1/carvedwood|text|Carved Wood
+Gratis|GET|/api/photooxy1/coffe|text|Coffe
+Gratis|GET|/api/photooxy1/cup|text|Cup
+Gratis|GET|/api/photooxy1/cup1|text|Cup 2
+Gratis|GET|/api/photooxy1/fallleaves|text|Fall Leaves
+Gratis|GET|/api/photooxy1/flamming|text|Flamming
+Gratis|GET|/api/photooxy1/golderrose|text|Golden Rose
+Gratis|GET|/api/photooxy1/harrypotter|text|Harry Potter
+Gratis|GET|/api/photooxy1/lovemessage|text|Love Message
+Gratis|GET|/api/photooxy1/nature3d|text|Nature 3D
+Gratis|GET|/api/photooxy2/pubg|text1,text2|PUBG
+Gratis|GET|/api/photooxy1/romance|text|Romance
+Gratis|GET|/api/photooxy1/shadow|text|Shadow
+Gratis|GET|/api/photooxy1/smoke|text|Smoke
+Gratis|GET|/api/photooxy1/summer3d|text|Summer 3D
+Gratis|GET|/api/photooxy1/summernature|text|Summer Nature
+Gratis|GET|/api/photooxy2/tiktok|text1,text2|Tiktok
+Gratis|GET|/api/photooxy1/undergrass|text|Under Grass
+Gratis|GET|/api/photooxy1/underwater|text|Under Water
+Gratis|GET|/api/photooxy1/wolfmetal|text|Wolf Metal
+Gratis|GET|/api/photooxy1/woodheart|text|Wood Heart
+Gratis|GET|/api/photooxy1/woodenboard|text|Wooden Board
+# sumber: https://api.lolhuman.xyz/feature/ephoto360
+@ephoto360
+Gratis|GET|/api/ephoto1/anonymhacker|text|Anonym Hacker
+Gratis|GET|/api/ephoto1/aovwall|text|AOV Wallpaper
+Gratis|GET|/api/ephoto1/avatardota|text|Avatar Dota
+Gratis|GET|/api/ephoto1/avatarlolnew|text|Avatar LOL New
+Gratis|GET|/api/ephoto1/beautifulflower|text|Beautiful Flower
+Gratis|GET|/api/ephoto1/birthdaycake|text|Birthday Cake
+Gratis|GET|/api/ephoto1/birthdayday|text|Birthday Day
+Gratis|GET|/api/ephoto1/cartoongravity|text|Cartoon Gravity
+Gratis|GET|/api/ephoto2/codwarzone|text1,text2|COD Warzone
+Gratis|GET|/api/ephoto2/cutegravity|text1,text2|Cute Gravity
+Gratis|GET|/api/ephoto1/fpslogo|text|FPS Logo
+Gratis|GET|/api/ephoto1/freefire|text|Free Fire
+Gratis|GET|/api/ephoto1/galaxybat|text|Galaxy Bat
+Gratis|GET|/api/ephoto1/galaxystyle|text|Galaxy Style
+Gratis|GET|/api/ephoto1/galaxywallpaper|text|Galaxy Wallpaper
+Gratis|GET|/api/ephoto1/glittergold|text|Glitter Gold
+Gratis|GET|/api/ephoto1/glossychrome|text|Glossy Chrome
+Gratis|GET|/api/ephoto1/goldplaybutton|text|Gold Play Button
+Gratis|GET|/api/ephoto1/greenbush|text|Green Bush
+Gratis|GET|/api/ephoto1/greenneon|text|Green Neon
+Gratis|GET|/api/ephoto1/heartshaped|text|Heart Shaped
+Gratis|GET|/api/ephoto1/hologram3d|text|Hologram 3D
+Gratis|GET|/api/ephoto2/juventusshirt|text1,text2|Juventus Shirt
+Gratis|GET|/api/ephoto1/lighttext|text|Light Text
+Gratis|GET|/api/ephoto1/logogaming|text|Logo Gaming
+Gratis|GET|/api/ephoto1/lolbanner|text|LOL Banner
+Gratis|GET|/api/ephoto1/luxurygold|text|Luxury Gold
+Gratis|GET|/api/ephoto1/metallogo|text|Metal Logo
+Gratis|GET|/api/ephoto1/mlwall|text|ML Wallpaper
+Gratis|GET|/api/ephoto1/multicolor3d|text|Multicolor 3D
+Gratis|GET|/api/ephoto1/noeltext|text|Noel Text
+Gratis|GET|/api/ephoto1/pubgmaskot|text|PUBG Maskot
+Gratis|GET|/api/ephoto1/puppycute|text|Puppy Cute
+Gratis|GET|/api/ephoto2/realvintage|text1,text2|Real Vintage
+Gratis|GET|/api/ephoto1/royaltext|text|Royal Text
+Gratis|GET|/api/ephoto1/silverplaybutton|text|Silver Play Button
+Gratis|GET|/api/ephoto1/snow3d|text|Snow 3D
+Gratis|GET|/api/ephoto1/starsnight|text|Stars Night
+Gratis|GET|/api/ephoto1/textbyname|text|Text by Name
+Gratis|GET|/api/ephoto1/textcake|text|Text Cake
+Gratis|GET|/api/ephoto3/valorantbanner|text1,text2,text3|Valorant Banner
+Gratis|GET|/api/ephoto1/watercolor|text|Water Color
+Gratis|GET|/api/ephoto1/wetglass|text|Wet Glass
+Gratis|GET|/api/ephoto1/wooden3d|text|Wooden 3D
+Gratis|GET|/api/ephoto1/writegalacy|text|Write Galaxy
+# sumber: https://api.lolhuman.xyz/feature/photofunia
+@photofunia
+Gratis|GET|/api/photofunia/burningfire|img|Burning Fire
+# sumber: https://api.lolhuman.xyz/feature/movie-story
+@movie story
+Gratis|GET|/api/ceritahoror||Cerita Horor
+Gratis|GET|/api/cerpen||Cerpen
+Gratis|GET|/api/drakorongoing||Drakor Ongoing
+Gratis|GET|/api/drakor|query|Drakor Search
+Gratis|GET|/api/filmapik|query|Film Apik
+Gratis|GET|/api/lk21|query|LK21
+Gratis|GET|/api/mangatoon|url|Mangatoon
+Gratis|GET|/api/wattpad|url|Wattpad
+Gratis|GET|/api/wattpadsearch|query|Wattpad Search
+Gratis|GET|/api/webtoon|url|Webtoon
+# sumber: https://api.lolhuman.xyz/feature/game
+@game
+Gratis|GET|/api/bgmi/5921957732||BGMI Username
+Gratis|GET|/api/codm/6290150021186841472||Call Of Duty Mobile Username
+Gratis|GET|/api/coc/player/99VVQC898||COC Player
+Gratis|GET|/api/cr/player/2RU2JPG08||CR Player
+Gratis|GET|/api/freefire/570098876||Free Fire Username
+Gratis|GET|/api/genshin/jean||Genshin Impact
+Gratis|GET|/api/genshin/username/811235076||Genshin Impact Username
+Gratis|GET|/api/growiki|query|Grow Wiki
+Gratis|GET|/api/growstocks|query|Growstocks
+Gratis|GET|/api/growtopia||Growtopia
+Gratis|GET|/api/heroml/balmond||Hero Mobile Legend
+Gratis|GET|/api/higghdomino/291756557||Highh Domino Username
+Gratis|GET|/api/minecraft/org.mc-complex.com||Minecraft Status
+Gratis|GET|/api/mobilelegend/84830127/2169||Mobile Legend Username
+Gratis|GET|/api/osuname/xxhonorxx||Osu User
+Gratis|GET|/api/pubg/5119961143||PUBG Username
+Gratis|GET|/api/sausageman/40vimt||Sausage Man Username
+# sumber: https://api.lolhuman.xyz/feature/education
+@education
+Gratis|GET|/api/brainly|query|Get question from brainly
+Gratis|GET|/api/kbbi|query|Kamus besar bahasa Indonesia
+Gratis|GET|/api/roboguru|query,grade,subject|RoboGuru
+Gratis|GET|/api/wiki|query|Get information from wikipedia
+Gratis|GET|/api/wiki2|query,lang|Get information from wikipedia
+# sumber: https://api.lolhuman.xyz/feature/converter
+@converter
+Gratis|GET/POST|/api/base64tofile|base|Convert base64 to file
+Premium|GET/POST|/api/convert2pdf|filename,file|Convert file to pdf (Premium / VIP only)
+Gratis|GET|/api/emojimix/😭+🥳||Mix emoji
+Gratis|GET|/api/smoji/😭||Convert emoji to image
+Gratis|GET|/api/smoji2/😭||Convert emoji to image
+Gratis|GET|/api/smoji3/😭||Convert emoji to image
+Gratis|GET/POST|/api/filetobase64|file|Convert file to base64
+Gratis|GET|/api/filetourl|file|Convert file to url
+Gratis|GET|/api/convert/hextostr|hex|Convert hex to string
+Gratis|GET/POST|/api/convert/imgtopdf|img|Convert image to pdf
+Gratis|GET|/api/morse/decrypt|text|Convert text to morse
+Gratis|GET|/api/convert/strtohex|text|Convert string to hex
+Gratis|GET|/api/morse/encrypt|text|Convert text to morse
+Gratis|GET/POST|/api/convert/togif|img|Convert png, jpg, etc to gif
+Gratis|GET/POST|/api/convert/topng|img|Convert jpg, gif, etc to png
+Gratis|GET/POST|/api/convert/towebp|img|Convert png, jpg, gif, etc to webp
+Gratis|GET/POST|/api/convert/towebpwround|img|Convert png, jpg, gif, etc to webp round
+Premium|GET/POST|/api/convert/towebpauthor|img,package,author|Convert png, jpg, gif, etc to webp with package name and author (Premium / VIP only)
+Gratis|GET|/api/urltoimg|url|Convert url to image
+Gratis|GET/POST|/api/convert/webptogif|img|Convert webp to gif
+Gratis|GET/POST|/api/convert/webptomp4|img|Convert webp to mp4
+# sumber: https://api.lolhuman.xyz/feature/other
+@other
+Gratis|GET|/api/mirrorcreator|url|Bypass Mirror Creator
+Gratis|GET|/api/ouo|url|Bypass OuO
+Gratis|GET|/api/ouoshortlink|url|OuO Shortlink
+Gratis|GET|/api/proxysite|url|Proxy Site
+Gratis|GET|/api/resoomer|text|Resoomer
+Gratis|POST|/api/resoomer|text|Resoomer
+Gratis|GET|/api/shortlink|url|Shortlink 1
+Gratis|GET|/api/shortlink2|url|Shortlink 2
+Gratis|GET|/api/shortlink3|url|Shortlink 3
+Gratis|GET|/api/shortlink4|url|Shortlink 4
+Premium|GET|/api/spam/call1|nomor|Spam Call 1
+Premium|GET|/api/sms/spam1|nomor|Spam SMS 1
+Premium|GET|/api/sms/spam2|nomor|Spam SMS 2
+Premium|GET|/api/sms/spam3|nomor|Spam SMS 3
+Premium|GET|/api/sms/spam4|nomor|Spam SMS 4
+Premium|GET|/api/sms/spam5|nomor|Spam SMS 5
+Premium|GET|/api/sms/spam6|nomor|Spam SMS 6
+Premium|GET|/api/sms/spam7|nomor|Spam SMS 7
+Premium|GET|/api/sms/spam8|nomor|Spam SMS 8
+Gratis|GET|/api/ssweb|url|SS Web
+Gratis|GET|/api/sswebfull|url|SS Web 2
+Gratis|GET|/api/vccgenerator|bin|VCC Generator

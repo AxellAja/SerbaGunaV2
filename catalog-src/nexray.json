@@ -4105,9 +4105,9 @@
   },
   {
    "category": "maker",
-   "slug": "tulisan-tangan",
-   "title": "Tulisan tangan",
-   "desc": "Buat gambar atau teks dengan efek Tulisan tangan.",
+   "slug": "nulis",
+   "title": "Nulis",
+   "desc": "Buat gambar atau teks dengan efek Nulis.",
    "method": "GET",
    "path": "/maker/nulis",
    "params": [
@@ -4164,9 +4164,9 @@
   },
   {
    "category": "maker",
-   "slug": "ttp-teks-jadi-gambar",
-   "title": "TTP (teks jadi gambar)",
-   "desc": "Buat gambar atau teks dengan efek TTP (teks jadi gambar).",
+   "slug": "ttp",
+   "title": "TTP",
+   "desc": "Buat gambar atau teks dengan efek TTP.",
    "method": "GET",
    "path": "/maker/ttp",
    "params": [
@@ -5727,6 +5727,366 @@
      "role": "other",
      "required": true,
      "label": "Zodiak (mis. leo)"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "maker",
+   "slug": "gura",
+   "title": "Gura",
+   "desc": "Buat gambar atau teks dengan efek Gura.",
+   "method": "GET",
+   "path": "/canvas/gura",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "maker",
+   "slug": "twibbon-jkt48",
+   "title": "Twibbon JKT48",
+   "desc": "Buat gambar atau teks dengan efek Twibbon JKT48.",
+   "method": "GET",
+   "path": "/canvas/jmk",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "maker",
+   "slug": "twibbon-mpls",
+   "title": "Twibbon MPLS",
+   "desc": "Buat gambar atau teks dengan efek Twibbon MPLS.",
+   "method": "GET",
+   "path": "/canvas/mpls",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "maker",
+   "slug": "kartu-musik",
+   "title": "Kartu musik",
+   "desc": "Buat gambar atau teks dengan efek Kartu musik.",
+   "method": "GET",
+   "path": "/canvas/musiccard",
+   "params": [
+    {
+     "name": "judul",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Judul"
+    },
+    {
+     "name": "nama",
+     "in": "query",
+     "type": "text",
+     "role": "name",
+     "required": true,
+     "label": "Nama"
+    },
+    {
+     "name": "image_url",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "URL gambar",
+     "placeholder": "https://…/gambar.jpg"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "maker",
+   "slug": "kartu-peringkat",
+   "title": "Kartu peringkat",
+   "desc": "Buat gambar atau teks dengan efek Kartu peringkat.",
+   "method": "GET",
+   "path": "/canvas/rankcard",
+   "params": [
+    {
+     "name": "username",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Nama pengguna"
+    },
+    {
+     "name": "avatar",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "URL foto",
+     "placeholder": "https://…"
+    },
+    {
+     "name": "currentxp",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "XP saat ini"
+    },
+    {
+     "name": "requiredxp",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "XP dibutuhkan"
+    },
+    {
+     "name": "status",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Status"
+    },
+    {
+     "name": "level",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Level"
+    },
+    {
+     "name": "rank",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Peringkat"
+    },
+    {
+     "name": "progressbarcolor",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Warna bilah"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "maker",
+   "slug": "kartu-sambutan",
+   "title": "Kartu sambutan",
+   "desc": "Buat gambar atau teks dengan efek Kartu sambutan.",
+   "method": "GET",
+   "path": "/canvas/v2/welcomeleave",
+   "params": [
+    {
+     "name": "title",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Judul"
+    },
+    {
+     "name": "description",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Deskripsi"
+    },
+    {
+     "name": "avatar",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "URL foto",
+     "placeholder": "https://…"
+    },
+    {
+     "name": "background",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Latar (URL gambar)"
+    },
+    {
+     "name": "border",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Warna garis"
+    },
+    {
+     "name": "avatarborder",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Warna garis foto"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "maker",
+   "slug": "thumbnail-youtube",
+   "title": "Thumbnail YouTube",
+   "desc": "Buat gambar atau teks dengan efek Thumbnail YouTube.",
+   "method": "GET",
+   "path": "/canvas/youtube",
+   "params": [
+    {
+     "name": "title",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Judul"
+    },
+    {
+     "name": "artist",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Artis"
+    },
+    {
+     "name": "coverurl",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "URL gambar",
+     "placeholder": "https://…/gambar.jpg"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "fun",
+   "slug": "4l4y",
+   "title": "4l4y",
+   "desc": "Hiburan: 4l4y.",
+   "method": "GET",
+   "path": "/fun/alay",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "fun",
+   "slug": "fakta-umurmu",
+   "title": "Fakta umurmu",
+   "desc": "Hiburan: Fakta umurmu.",
+   "method": "GET",
+   "path": "/fun/livefunfact",
+   "params": [
+    {
+     "name": "birthdate",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Birthdate"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "image-ai",
+   "slug": "wanted",
+   "title": "Wanted",
+   "desc": "Gambar dan video AI: Wanted.",
+   "method": "GET",
+   "path": "/editor/wanted",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": true
+  },
+  {
+   "category": "image-ai",
+   "slug": "wasted",
+   "title": "Wasted",
+   "desc": "Gambar dan video AI: Wasted.",
+   "method": "GET",
+   "path": "/editor/wasted",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
     }
    ],
    "tier": "unknown",

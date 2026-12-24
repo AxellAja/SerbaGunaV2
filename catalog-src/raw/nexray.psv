@@ -366,3 +366,25 @@ GET|/random/cecan/thailand||Cecan Thailand
 GET|/random/cecan/vietnam||Cecan Vietnam
 GET|/random/loli||Loli
 GET|/random/pap||Pap
+# sumber: https://api.nexray.eu.cc/category/canvas
+@canvas
+GET|/canvas/gura|url*|Gura
+GET|/canvas/jmk|url*|Tribun JMK48 Twibbon
+GET|/canvas/mpls|url*|MPLS Twibbon
+GET|/canvas/musiccard|judul*,nama*,image_url*|Music Card
+GET|/canvas/quotly|text*,name*,avatar*,color*|Quotly
+GET|/canvas/rankcard|username*,avatar*,currentxp*,requiredxp*,status*,level*,rank*,progressbarcolor*|Rank Card
+GET|/canvas/v1/welcomeleave|title*,description*,avatar*,background*,color*,cardstroke*|Welcome-Leave v1
+GET|/canvas/v2/welcomeleave|title*,description*,avatar*,background*,border*,avatarborder*|Welcome-Leave v2
+GET|/canvas/youtube|title*,artist*,coverurl*|YouTube-Thumbnail
+# sumber: https://api.nexray.eu.cc/category/fun
+@fun
+GET|/fun/alay|text*|Alay
+GET|/fun/livefunfact|birthdate*|Live Fun Facts
+# sumber: https://api.nexray.eu.cc/category/editor
+@editor
+GET|/editor/wanted|url*|Wanted Poster
+GET|/editor/wasted|url*|Wasted
+# sumber: https://api.nexray.eu.cc/category/uploader
+@uploader
+POST|/upload|file*(file),ttl|Nexray CDN

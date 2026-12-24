@@ -100,24 +100,45 @@ for (const e of out) {
   if (!groups.has(id)) groups.set(id, []);
   groups.get(id).push(e);
 }
+// Server cadangan yang butuh isian di luar isian server utama dijadikan fitur sendiri,
+// supaya mode "Otomatis" tidak gagal karena isian kosong. Urutan server sama dengan di proxy.
+const needs = (e) => e.params.filter((p) => p.required && p.default === undefined).map((p) => p.key);
+for (const [id, list] of [...groups]) {
+  list.sort((a, b) => rank(a) - rank(b));
+  const known = new Set(list[0].params.map((p) => p.key));
+  const rest = list.filter((e, i) => i > 0 && !needs(e).every((k) => known.has(k)));
+  groups.set(id, list.filter((e) => !rest.includes(e)));
+  for (const e of rest) {
+    const altId = `${id}-${e.provider}`;
+    const alt = { ...e, slug: `${e.slug}-${e.provider}`, title: `${e.title} (${providers[e.provider].name})` };
+    if (!groups.has(altId)) groups.set(altId, []);
+    groups.get(altId).push(alt);
+    out[out.indexOf(e)] = alt;
+  }
+}
+
 const features = [];
 for (const [id, list] of groups) {
-  list.sort((a, b) => rank(a) - rank(b));
   const primary = list[0];
   const fields = [];
-  const seen = new Set();
+  const byKey = new Map();
   list.forEach((e, idx) => {
     for (const p of e.params) {
-      if (seen.has(p.key)) continue;
-      seen.add(p.key);
-      const fld = { key: p.key, label: p.label, type: p.type, required: idx === 0 && p.required === true };
-      if (p.placeholder) fld.placeholder = p.placeholder;
-      if (p.options) fld.options = p.options;
-      if (p.default !== undefined) fld.default = p.default;
-      if (idx > 0) fld.extra = true;
-      fields.push(fld);
+      let fld = byKey.get(p.key);
+      if (!fld) {
+        fld = { key: p.key, label: p.label, type: p.type, required: idx === 0 && p.required === true };
+        if (p.placeholder) fld.placeholder = p.placeholder;
+        if (p.options) fld.options = p.options;
+        if (idx > 0) fld.extra = true;
+        byKey.set(p.key, fld);
+        fields.push(fld);
+      }
+      if (p.default !== undefined && fld.default === undefined) fld.default = p.default;
+      if (p.required && p.default === undefined) fld.required = true;
     }
   });
+  // yang wajib diisi pengguna tampil lebih dulu, yang sudah punya nilai bawaan menyusul
+  fields.sort((a, b) => (a.default !== undefined) - (b.default !== undefined));
   const feat = {
     id,
     category: primary.category,
@@ -131,6 +152,14 @@ for (const [id, list] of groups) {
   if (primary.note) feat.note = primary.note;
   features.push(feat);
 }
+// Judul kembar antar kelompok efek diberi nama kelompoknya.
+const FAMILY_LABEL = { textpro: 'TextPro', photooxy: 'PhotoOxy', ephoto: 'Ephoto' };
+const titleKey = (f) => `${f.category}|${f.title.toLowerCase()}`;
+const titleCount = {};
+for (const f of features) titleCount[titleKey(f)] = (titleCount[titleKey(f)] || 0) + 1;
+const dup = features.filter((f) => titleCount[titleKey(f)] > 1 && f.family);
+for (const f of dup) f.title = `${f.title} (${FAMILY_LABEL[f.family]})`;
+
 features.sort((a, b) => catOrder[a.category] - catOrder[b.category] || a.title.localeCompare(b.title, 'id'));
 
 const generatedAt = new Date().toISOString();
