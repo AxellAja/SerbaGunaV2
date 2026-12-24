@@ -29,7 +29,7 @@ Browser (public/)  →  /api/*  (fungsi serverless Vercel)  →  API penyedia
 | `LOLHUMAN_APIKEY` | per penyedia | Key LolHuman |
 | `GENCIPTA_APIKEY` | per penyedia | Key Gencipta |
 | `NEOXR_APIKEY` | per penyedia | Disiapkan untuk Neoxr (katalognya belum ada) |
-| `VELYN_APIKEY` | per penyedia | Disiapkan untuk Velyn (katalognya belum ada) |
+| `VELYN_APIKEY` | per penyedia | Key Velyn |
 | `FGSI_APIKEY` | per penyedia | Disiapkan untuk Fgsi (katalognya belum ada) |
 | `SELFTEST_TOKEN` | tidak | Sementara, untuk menguji lewat `/api/selftest?token=…`; hapus setelah dipakai |
 
@@ -49,7 +49,7 @@ npm test
 
 Ada dua cara:
 
-- **Daftar mentah** (LolHuman, Nexray, Gencipta): tambahkan baris di `catalog-src/raw/<penyedia>.psv`, lalu `npm run gen && npm run build && npm test`.
+- **Daftar mentah** (LolHuman, Nexray, Gencipta, Velyn): tambahkan baris di `catalog-src/raw/<penyedia>.psv`, lalu `npm run gen && npm run build && npm test`.
 - **JSON langsung** untuk penyedia lain: buat `catalog-src/<penyedia>.json` sesuai [docs/CATALOG_SCHEMA.md](docs/CATALOG_SCHEMA.md), lalu `npm run validate && npm run build && npm test`.
 
 ## Status penyedia
@@ -59,7 +59,8 @@ Ada dua cara:
 | Nexray | sebagian besar | Downloader, AI, alat, pencarian, info, berita, maker, editor foto, textpro, primbon, hiburan. Tidak butuh key |
 | LolHuman | sebagian besar | Downloader, pencarian, info, islami, primbon, anime, acak, hiburan, maker, filter dan efek foto, textpro, berita. Butuh key |
 | Gencipta | sebagian | Baru satu endpoint (TikTok). Butuh key |
-| Fgsi, Neoxr, Velyn, Anabot, Xrina, api-cloud, api-faa | belum | Dokumentasi belum bisa dibaca; butuh daftar endpoint |
+| Velyn | sebagian | Downloader, AI chat, pencarian, alat, berita, info, acak. Butuh key; banyak isian disimpulkan dari label form, jadi dicoba setelah penyedia lain |
+| Fgsi, Neoxr, Anabot, Xrina, api-cloud, api-faa | belum | Daftar endpoint belum berhasil dibaca |
 
 Endpoint disalin dari halaman dokumentasi dan bisa berubah sewaktu-waktu. Buka jendela **Status Server** di aplikasi untuk menguji yang aktif.
 

@@ -99,7 +99,7 @@ Satu provider boleh punya beberapa file (mis. `gencipta-a.json`, `gencipta-b.jso
 | `name` | nama parameter persis seperti di docs. |
 | `in` | `query` · `path` · `json` (body JSON, POST) · `form` (body form-urlencoded/multipart, POST) · `file` (unggah file, POST). GET hanya boleh `query`/`path`. |
 | `type` | `text` `textarea` `url` `number` `select` `file` `boolean`. `select` wajib punya `options` (array string, atau `{value,label}`). `file` ⇔ `in:"file"`. |
-| `role` | makna semantik agar nilai bisa dibawa saat pindah server: `url` (tautan yang diproses) · `imageurl` (URL gambar) · `query` (kata kunci cari) · `text` (teks bebas yang dirender) · `prompt` (pesan/prompt AI) · `number` · `lang` (kode bahasa) · `id` · `name` · `other`. |
+| `role` | makna semantik agar nilai bisa dibawa saat pindah server: `url` (tautan yang diproses) · `imageurl` (URL gambar) · `query` (kata kunci cari) · `text` (teks bebas yang dirender) · `prompt` (pesan/prompt AI) · `number` · `lang` (kode bahasa) · `id` · `name` · `city` (nama kota) · `other`. |
 | `required` | boolean. |
 | `label` | label form (Bahasa Indonesia). |
 | `placeholder`, `default` | opsional. `default` hanya string/number/boolean. |

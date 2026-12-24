@@ -282,7 +282,7 @@ function providerStatus() {
 }
 
 // Uji otomatis memakai `example` di katalog. Hanya mengembalikan ringkasan (tanpa isi respons).
-async function selftest({ provider, offset = 0, limit = 6, timeoutMs = 12000 }) {
+async function selftest({ provider, offset = 0, limit = 6, timeoutMs = 12000, only }) {
   const redact = makeRedactor();
   const p = catalog.providers[provider];
   if (!p) return { status: 404, body: { ok: false, error: 'Provider tidak dikenal' } };
@@ -291,7 +291,7 @@ async function selftest({ provider, offset = 0, limit = 6, timeoutMs = 12000 }) 
   const used = {};
   const all = catalog.endpoints
     .filter((e) => e.provider === provider && e.example && e.tier !== 'premium' && e.tier !== 'vip')
-    .filter((e) => (used[e.category] = (used[e.category] || 0) + 1) <= perCat);
+    .filter((e) => (only ? only.includes(`${e.category}/${e.slug}`) : (used[e.category] = (used[e.category] || 0) + 1) <= perCat));
   const slice = all.slice(offset, offset + limit);
   const out = [];
   for (const ep of slice) {

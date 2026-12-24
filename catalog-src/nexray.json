@@ -3625,7 +3625,7 @@
      "name": "kota",
      "in": "query",
      "type": "text",
-     "role": "other",
+     "role": "city",
      "required": true,
      "label": "Kota"
     }
@@ -3732,7 +3732,7 @@
      "name": "kota",
      "in": "query",
      "type": "text",
-     "role": "other",
+     "role": "city",
      "required": true,
      "label": "Kota"
     }

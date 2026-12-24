@@ -635,7 +635,7 @@
      "name": "kota",
      "in": "path",
      "type": "text",
-     "role": "other",
+     "role": "city",
      "required": true,
      "label": "Kota"
     }
@@ -2054,7 +2054,7 @@
      "name": "kota",
      "in": "path",
      "type": "text",
-     "role": "other",
+     "role": "city",
      "required": true,
      "label": "Kota"
     }

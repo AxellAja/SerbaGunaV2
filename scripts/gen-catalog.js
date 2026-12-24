@@ -51,6 +51,24 @@ const PROVIDERS = {
       docs: 'https://api.gencipta.com/id/docs', notes: 'Key wajib (header Authorization: Bearer). Baru satu endpoint yang terbaca dari dokumentasi.'
     },
     catmap: { downloader: 'downloader' }
+  },
+  velyn: {
+    format: 'nex',
+    provider: {
+      id: 'velyn', name: 'Velyn', base: 'https://www.velyn.mom', auth: { type: 'query', name: 'apikey' }, keyRequired: true,
+      docs: 'https://velyn.hto.lol/docs', notes: 'Key wajib (parameter apikey). Sebagian endpoint khusus paket Enterprise.'
+    },
+    catmap: { downloader: 'downloader', ai: 'ai', search: 'search', tools: 'tools', primbon: 'primbon', news: 'news', info: 'info', random: 'random' },
+    // nama isian banyak yang disimpulkan dari label form, jadi ditandai belum terverifikasi (dicoba setelah server lain)
+    verified: false,
+    rewrite: {
+      '/api/tools/ssweb': { example: { url: 'https://example.com' } },
+      '/api/tools/toqr': { roles: { url: 'text' }, example: { url: 'https://example.com' } },
+      '/api/tools/jpgtopdf': { roles: { url: 'imageurl' } },
+      '/api/tools/jpgtoword': { roles: { url: 'imageurl' } },
+      '/api/primbon/ramalan': { example: { nama: 'Budi', tema: 'cinta', tanggal: '17-08-2000' } },
+      '/api/ai/customai': { example: { system: 'Kamu guru yang ramah.', prompt: 'Halo' } }
+    }
   }
 };
 
@@ -206,7 +224,7 @@ function canonSlug(title, family) {
 const LABELS = {
   package: 'Nama paket', quality: 'Kualitas', resolusi: 'Resolusi', type: 'Tipe', format: 'Format', emoji: 'Emoji', emoji1: 'Emoji 1', emoji2: 'Emoji 2',
   noresi: 'Nomor resi', ekspedisi: 'Ekspedisi (mis. jne)', amount: 'Jumlah', source: 'Mata uang asal (mis. USD)', target: 'Mata uang tujuan (mis. IDR)',
-  kota: 'Kota', kota1: 'Kota asal', kota2: 'Kota tujuan', from: 'Asal', to: 'Tujuan', channel: 'Channel TV', latitude: 'Latitude', longitude: 'Longitude',
+  count: 'Jumlah', max: 'Jumlah hasil maksimum', system: 'Peran / instruksi AI', kota1: 'Kota asal', kota2: 'Kota tujuan', from: 'Asal', to: 'Tujuan', channel: 'Channel TV', latitude: 'Latitude', longitude: 'Longitude',
   total_match: 'Total pertandingan', wr_now: 'Win rate sekarang (%)', wr_target: 'Win rate target (%)', logic: 'Instruksi / peran AI',
   session_id: 'ID sesi', model: 'Model', mode: 'Mode', template: 'Template', speed: 'Kecepatan', volume: 'Volume', music: 'Musik latar',
   ratio: 'Rasio', length: 'Panjang', creative: 'Kreativitas', page: 'Halaman', theme: 'Tema', kode: 'Kode negara', tanggal: 'Tanggal', bulan: 'Bulan',
@@ -231,6 +249,7 @@ function paramMeta(name, category) {
   if (['query', 'q', 'search', 'keyword'].includes(n)) return { type: 'text', role: 'query', label: 'Kata kunci' };
   if (['prompt', 'message', 'msg', 'content', 'pesan', 'question'].includes(n)) return { type: 'textarea', role: 'prompt', label: 'Pesan / prompt' };
   if (['nama', 'name'].includes(n)) return { type: 'text', role: 'name', label: 'Nama' };
+  if (['kota', 'city'].includes(n)) return { type: 'text', role: 'city', label: 'Kota' };
   if (['lang', 'language', 'bahasa'].includes(n)) return { type: 'text', role: 'lang', label: 'Kode bahasa', placeholder: 'id' };
   if (['surah', 'ayat', 'id'].includes(n)) return { type: 'number', role: 'id', label: n === 'surah' ? 'Nomor surah' : n === 'ayat' ? 'Nomor ayat' : 'Nomor' };
   return { type: 'text', role: 'other', label: LABELS[n] || n.charAt(0).toUpperCase() + n.slice(1) };
@@ -301,7 +320,7 @@ function parseRaw(text, fmt) {
       rows.push({ tier: /premium/i.test(tier) ? 'premium' : 'free', method, path: p, params: splitParams(params), title, cat: c || cat });
     } else {
       const [method, p, params, title] = f;
-      rows.push({ tier: 'unknown', method, path: p, params: splitParams(params), title, cat });
+      rows.push({ tier: f[4] === 'premium' ? 'premium' : 'unknown', method, path: p, params: splitParams(params), title, cat });
     }
   }
   return rows;
@@ -331,7 +350,7 @@ for (const [pid, cfg] of Object.entries(PROVIDERS)) {
     });
   }
   for (const r of rows.filter((x) => !isFilter(x))) {
-    const rw = REWRITE[r.path];
+    const rw = cfg.rewrite ? cfg.rewrite[r.path] : REWRITE[r.path]; // penyedia dengan aturan sendiri tidak memakai yang umum
     if (rw === null) { skipped++; continue; }
     const epPath = (rw && rw.path) || r.path;
     const catKey = String(r.cat || '').toLowerCase();
@@ -378,7 +397,7 @@ for (const [pid, cfg] of Object.entries(PROVIDERS)) {
       // peran yang sama = satu isian bersama antar-server, sehingga server cadangan ikut terisi
       if (rw && rw.roles && rw.roles[prm.name]) prm.role = rw.roles[prm.name];
     }
-    const ep = { category, slug, title, desc: DESC[category](title).slice(0, 120), method: 'GET', path: epPath, params, tier: r.tier, verified: true };
+    const ep = { category, slug, title, desc: DESC[category](title).slice(0, 120), method: 'GET', path: epPath, params, tier: r.tier, verified: cfg.verified !== false };
     if (family) ep.family = family;
     const ex = exampleFor(ep, rw && rw.example);
     if (ex) ep.example = ex;

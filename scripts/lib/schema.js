@@ -6,7 +6,7 @@
  */
 
 const CATEGORIES = ['downloader', 'ai', 'image-ai', 'maker', 'tools', 'info', 'news', 'search', 'islami', 'primbon', 'anime', 'random', 'fun', 'music'];
-const ROLES = ['url', 'imageurl', 'query', 'text', 'prompt', 'number', 'lang', 'id', 'name', 'other'];
+const ROLES = ['url', 'imageurl', 'query', 'text', 'prompt', 'number', 'lang', 'id', 'name', 'city', 'other'];
 const PARAM_IN = ['query', 'path', 'json', 'form', 'file'];
 const PARAM_TYPES = ['text', 'textarea', 'url', 'number', 'select', 'file', 'boolean'];
 const TIERS = ['free', 'premium', 'vip', 'unknown'];

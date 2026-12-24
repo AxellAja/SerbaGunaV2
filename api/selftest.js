@@ -2,6 +2,7 @@
 /*
  * Uji endpoint memakai contoh di katalog.
  *   GET /api/selftest?provider=<id>&offset=0&limit=6
+ *   &only=kategori/slug,... menguji fitur tertentu saja (maks. 10)
  * Akses: sesi login, atau ?token=<SELFTEST_TOKEN> bila env SELFTEST_TOKEN diatur (untuk uji sementara).
  * Hanya mengembalikan ringkasan; isi respons dan apiKey tidak pernah ikut.
  */
@@ -22,7 +23,8 @@ module.exports = async function selftest(req, res) {
     const provider = q.get('provider') || '';
     const offset = Math.max(0, parseInt(q.get('offset') || '0', 10) || 0);
     const limit = Math.min(10, Math.max(1, parseInt(q.get('limit') || '6', 10) || 6));
-    const out = await core.selftest({ provider, offset, limit });
+    const list = (q.get('only') || '').split(',').filter(Boolean).slice(0, 10);
+    const out = await core.selftest({ provider, offset, limit, only: list.length ? list : undefined });
     return send(res, out.status, out.body);
   } catch (e) {
     console.error('selftest error:', e.message);

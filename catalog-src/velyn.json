@@ -1,0 +1,1349 @@
+{
+ "provider": {
+  "id": "velyn",
+  "name": "Velyn",
+  "base": "https://www.velyn.mom",
+  "auth": {
+   "type": "query",
+   "name": "apikey"
+  },
+  "keyRequired": true,
+  "docs": "https://velyn.hto.lol/docs",
+  "notes": "Key wajib (parameter apikey). Sebagian endpoint khusus paket Enterprise."
+ },
+ "endpoints": [
+  {
+   "category": "downloader",
+   "slug": "apple-music",
+   "title": "Apple Music",
+   "desc": "Unduh dari Apple Music lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/applemusic",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "capcut",
+   "title": "CapCut",
+   "desc": "Unduh dari CapCut lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/capcut",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "douyin",
+   "title": "Douyin",
+   "desc": "Unduh dari Douyin lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/douyin",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "facebook",
+   "title": "Facebook",
+   "desc": "Unduh dari Facebook lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/fbdl",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "instagram",
+   "title": "Instagram",
+   "desc": "Unduh dari Instagram lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/instagram",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "premium",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "likee",
+   "title": "Likee",
+   "desc": "Unduh dari Likee lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/likee",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "mediafire",
+   "title": "MediaFire",
+   "desc": "Unduh dari MediaFire lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/mediafire",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "pinterest",
+   "title": "Pinterest",
+   "desc": "Unduh dari Pinterest lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/pinterest",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "snackvideo",
+   "title": "SnackVideo",
+   "desc": "Unduh dari SnackVideo lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/snackvideo",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "soundcloud",
+   "title": "SoundCloud",
+   "desc": "Unduh dari SoundCloud lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/soundcloud",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "spotify",
+   "title": "Spotify",
+   "desc": "Unduh dari Spotify lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/spotify",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "stickerly",
+   "title": "Stickerly",
+   "desc": "Unduh dari Stickerly lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/stickerly",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "terabox",
+   "title": "Terabox",
+   "desc": "Unduh dari Terabox lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/terabox",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "threads",
+   "title": "Threads",
+   "desc": "Unduh dari Threads lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/threads",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "tiktok",
+   "title": "TikTok",
+   "desc": "Unduh dari TikTok lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/tiktok",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "url": "https://vt.tiktok.com/ZS5Qg6VKa/"
+   }
+  },
+  {
+   "category": "downloader",
+   "slug": "tiktok-v2",
+   "title": "TikTok v2",
+   "desc": "Unduh dari TikTok v2 lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/tiktokv2",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "premium",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "twitter",
+   "title": "Twitter",
+   "desc": "Unduh dari Twitter lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/twitter",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "downloader",
+   "slug": "youtube",
+   "title": "YouTube",
+   "desc": "Unduh dari YouTube lewat tautan.",
+   "method": "GET",
+   "path": "/api/downloader/youtube",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "velyn-ai",
+   "title": "Velyn AI",
+   "desc": "Ngobrol dengan Velyn AI.",
+   "method": "GET",
+   "path": "/api/ai/velyn-1.0-1b",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "ai-karakter",
+   "title": "AI Karakter",
+   "desc": "Ngobrol dengan AI Karakter.",
+   "method": "GET",
+   "path": "/api/ai/customai",
+   "params": [
+    {
+     "name": "system",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Instruksi / peran AI"
+    },
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "system": "Kamu guru yang ramah.",
+    "prompt": "Halo"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "chat-claude",
+   "title": "Claude",
+   "desc": "Ngobrol dengan Claude.",
+   "method": "GET",
+   "path": "/api/ai/claude-haiku-5.5",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "chat-deepseek",
+   "title": "DeepSeek",
+   "desc": "Ngobrol dengan DeepSeek.",
+   "method": "GET",
+   "path": "/api/ai/deepseek-r1",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "chat-gemini",
+   "title": "Gemini",
+   "desc": "Ngobrol dengan Gemini.",
+   "method": "GET",
+   "path": "/api/ai/geminiflash",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "chat-copilot",
+   "title": "Copilot",
+   "desc": "Ngobrol dengan Copilot.",
+   "method": "GET",
+   "path": "/api/ai/copilot",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "openai",
+   "title": "OpenAI",
+   "desc": "Ngobrol dengan OpenAI.",
+   "method": "GET",
+   "path": "/api/ai/openai",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "gpt-6-luna",
+   "title": "GPT-6 Luna",
+   "desc": "Ngobrol dengan GPT-6 Luna.",
+   "method": "GET",
+   "path": "/api/ai/gpt-6-luna",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "qwen",
+   "title": "Qwen",
+   "desc": "Ngobrol dengan Qwen.",
+   "method": "GET",
+   "path": "/api/ai/qwen",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "gemma",
+   "title": "Gemma",
+   "desc": "Ngobrol dengan Gemma.",
+   "method": "GET",
+   "path": "/api/ai/gemma",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "mistral",
+   "title": "Mistral",
+   "desc": "Ngobrol dengan Mistral.",
+   "method": "GET",
+   "path": "/api/ai/mistral",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "llama-3-1",
+   "title": "Llama 3.1",
+   "desc": "Ngobrol dengan Llama 3.1.",
+   "method": "GET",
+   "path": "/api/ai/llama-3.1-8b",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "ai",
+   "slug": "groq",
+   "title": "Groq",
+   "desc": "Ngobrol dengan Groq.",
+   "method": "GET",
+   "path": "/api/ai/groq",
+   "params": [
+    {
+     "name": "prompt",
+     "in": "query",
+     "type": "textarea",
+     "role": "prompt",
+     "required": true,
+     "label": "Pesan / prompt"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "prompt": "Halo, apa kabar?"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "youtube",
+   "title": "YouTube",
+   "desc": "Cari di YouTube.",
+   "method": "GET",
+   "path": "/api/search/youtube",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    },
+    {
+     "name": "max",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Jumlah hasil maksimum"
+    },
+    {
+     "name": "type",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Tipe"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "lirik",
+   "title": "Lirik",
+   "desc": "Cari di Lirik.",
+   "method": "GET",
+   "path": "/api/search/lirik",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "apple-music",
+   "title": "Apple Music",
+   "desc": "Cari di Apple Music.",
+   "method": "GET",
+   "path": "/api/search/applemusic",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "buku",
+   "title": "Buku",
+   "desc": "Cari di Buku.",
+   "method": "GET",
+   "path": "/api/search/books",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "bstation",
+   "title": "Bstation",
+   "desc": "Cari di Bstation.",
+   "method": "GET",
+   "path": "/api/search/bstation",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "chord-lagu",
+   "title": "Chord lagu",
+   "desc": "Cari di Chord lagu.",
+   "method": "GET",
+   "path": "/api/search/chord",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "font",
+   "title": "Font",
+   "desc": "Cari di Font.",
+   "method": "GET",
+   "path": "/api/search/font",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "pinterest",
+   "title": "Pinterest",
+   "desc": "Cari di Pinterest.",
+   "method": "GET",
+   "path": "/api/search/pinterest",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "playstore",
+   "title": "PlayStore",
+   "desc": "Cari di PlayStore.",
+   "method": "GET",
+   "path": "/api/search/playstore",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "soundcloud",
+   "title": "SoundCloud",
+   "desc": "Cari di SoundCloud.",
+   "method": "GET",
+   "path": "/api/search/soundcloud",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "spotify",
+   "title": "Spotify",
+   "desc": "Cari di Spotify.",
+   "method": "GET",
+   "path": "/api/search/spotify",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "stickerly",
+   "title": "Stickerly",
+   "desc": "Cari di Stickerly.",
+   "method": "GET",
+   "path": "/api/search/stickerly",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "search",
+   "slug": "wallpaper-uhd",
+   "title": "Wallpaper UHD",
+   "desc": "Cari di Wallpaper UHD.",
+   "method": "GET",
+   "path": "/api/search/uhdpaper",
+   "params": [
+    {
+     "name": "query",
+     "in": "query",
+     "type": "text",
+     "role": "query",
+     "required": true,
+     "label": "Kata kunci"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "query": "naruto"
+   }
+  },
+  {
+   "category": "tools",
+   "slug": "website-screenshot",
+   "title": "Website Screenshot",
+   "desc": "Alat bantu: Website Screenshot.",
+   "method": "GET",
+   "path": "/api/tools/ssweb",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "url",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "url": "https://example.com"
+   }
+  },
+  {
+   "category": "tools",
+   "slug": "qr-code",
+   "title": "QR Code",
+   "desc": "Alat bantu: QR Code.",
+   "method": "GET",
+   "path": "/api/tools/toqr",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "text",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "url": "https://example.com"
+   }
+  },
+  {
+   "category": "tools",
+   "slug": "gambar-ke-pdf",
+   "title": "Gambar ke PDF",
+   "desc": "Alat bantu: Gambar ke PDF.",
+   "method": "GET",
+   "path": "/api/tools/jpgtopdf",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png"
+   }
+  },
+  {
+   "category": "tools",
+   "slug": "gambar-ke-word",
+   "title": "Gambar ke Word",
+   "desc": "Alat bantu: Gambar ke Word.",
+   "method": "GET",
+   "path": "/api/tools/jpgtoword",
+   "params": [
+    {
+     "name": "url",
+     "in": "query",
+     "type": "url",
+     "role": "imageurl",
+     "required": true,
+     "label": "Link",
+     "placeholder": "https://…"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/PNG_transparency_demonstration_1.png"
+   }
+  },
+  {
+   "category": "tools",
+   "slug": "hash-teks",
+   "title": "Hash teks",
+   "desc": "Alat bantu: Hash teks.",
+   "method": "GET",
+   "path": "/api/tools/hash",
+   "params": [
+    {
+     "name": "text",
+     "in": "query",
+     "type": "textarea",
+     "role": "text",
+     "required": true,
+     "label": "Teks"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "text": "OezyLabs"
+   }
+  },
+  {
+   "category": "tools",
+   "slug": "buat-uuid",
+   "title": "Buat UUID",
+   "desc": "Alat bantu: Buat UUID.",
+   "method": "GET",
+   "path": "/api/tools/uuid",
+   "params": [
+    {
+     "name": "count",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Jumlah"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {}
+  },
+  {
+   "category": "primbon",
+   "slug": "kartu-ramalan-harian",
+   "title": "Kartu ramalan harian",
+   "desc": "Primbon: Kartu ramalan harian.",
+   "method": "GET",
+   "path": "/api/primbon/ramalan",
+   "params": [
+    {
+     "name": "nama",
+     "in": "query",
+     "type": "text",
+     "role": "name",
+     "required": true,
+     "label": "Nama"
+    },
+    {
+     "name": "tema",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tema"
+    },
+    {
+     "name": "tanggal",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": true,
+     "label": "Tanggal"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "nama": "Budi",
+    "tema": "cinta",
+    "tanggal": "17-08-2000"
+   }
+  },
+  {
+   "category": "primbon",
+   "slug": "arti-nama",
+   "title": "Arti Nama",
+   "desc": "Primbon: Arti Nama.",
+   "method": "GET",
+   "path": "/api/random/artinama",
+   "params": [
+    {
+     "name": "name",
+     "in": "query",
+     "type": "text",
+     "role": "name",
+     "required": false,
+     "label": "Nama"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "antara",
+   "title": "Antara",
+   "desc": "Berita terbaru dari Antara.",
+   "method": "GET",
+   "path": "/api/news/antara",
+   "params": [],
+   "tier": "unknown",
+   "verified": false,
+   "example": {}
+  },
+  {
+   "category": "news",
+   "slug": "kumparan",
+   "title": "Kumparan",
+   "desc": "Berita terbaru dari Kumparan.",
+   "method": "GET",
+   "path": "/api/news/kumparan",
+   "params": [],
+   "tier": "unknown",
+   "verified": false,
+   "example": {}
+  },
+  {
+   "category": "info",
+   "slug": "gempa",
+   "title": "Info Gempa",
+   "desc": "Info: Info Gempa.",
+   "method": "GET",
+   "path": "/api/news/gempa",
+   "params": [],
+   "tier": "unknown",
+   "verified": false,
+   "example": {}
+  },
+  {
+   "category": "info",
+   "slug": "cuaca",
+   "title": "Cuaca",
+   "desc": "Info: Cuaca.",
+   "method": "GET",
+   "path": "/api/news/weather",
+   "params": [
+    {
+     "name": "city",
+     "in": "query",
+     "type": "text",
+     "role": "city",
+     "required": true,
+     "label": "Kota"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false
+  },
+  {
+   "category": "random",
+   "slug": "cek-khodam",
+   "title": "Cek khodam",
+   "desc": "Hasil acak: Cek khodam.",
+   "method": "GET",
+   "path": "/api/random/khodam",
+   "params": [
+    {
+     "name": "name",
+     "in": "query",
+     "type": "text",
+     "role": "name",
+     "required": true,
+     "label": "Nama"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {
+    "name": "Budi"
+   }
+  },
+  {
+   "category": "random",
+   "slug": "puisi",
+   "title": "Puisi",
+   "desc": "Hasil acak: Puisi.",
+   "method": "GET",
+   "path": "/api/random/puisi",
+   "params": [],
+   "tier": "unknown",
+   "verified": false,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "sinonim-acak",
+   "title": "Sinonim acak",
+   "desc": "Hasil acak: Sinonim acak.",
+   "method": "GET",
+   "path": "/api/random/sinonim",
+   "params": [],
+   "tier": "unknown",
+   "verified": false,
+   "example": {}
+  },
+  {
+   "category": "random",
+   "slug": "quotes",
+   "title": "Quotes",
+   "desc": "Hasil acak: Quotes.",
+   "method": "GET",
+   "path": "/api/random/quoted",
+   "params": [
+    {
+     "name": "count",
+     "in": "query",
+     "type": "text",
+     "role": "other",
+     "required": false,
+     "label": "Jumlah"
+    }
+   ],
+   "tier": "unknown",
+   "verified": false,
+   "example": {}
+  }
+ ]
+}

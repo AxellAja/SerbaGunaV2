@@ -1,0 +1,72 @@
+# Velyn — dari https://velyn.hto.lol/docs dan /dashboard/apis/<kategori>. Format: METHOD|path|isian|Judul|premium(opsional)
+# Base https://www.velyn.mom (menurut docs), key dikirim sebagai ?apikey=. Banyak nama isian disimpulkan dari label form.
+# Tidak disertakan: hentai, konachan, hapus pakaian & edit foto, pembuat chat/unggahan palsu, pornhub, admin/key,
+# whois/myip, WhatsApp, stalker, videy, apk bajakan, situs anime/komik/film bajakan.
+@downloader
+GET|/api/downloader/applemusic|url*|Apple Music
+GET|/api/downloader/capcut|url*|CapCut
+GET|/api/downloader/douyin|url*|Douyin
+GET|/api/downloader/fbdl|url*|Facebook
+GET|/api/downloader/instagram|url*|Instagram|premium
+GET|/api/downloader/likee|url*|Likee
+GET|/api/downloader/mediafire|url*|MediaFire
+GET|/api/downloader/pinterest|url*|Pinterest
+GET|/api/downloader/snackvideo|url*|SnackVideo
+GET|/api/downloader/soundcloud|url*|SoundCloud
+GET|/api/downloader/spotify|url*|Spotify
+GET|/api/downloader/stickerly|url*|Stickerly
+GET|/api/downloader/terabox|url*|Terabox
+GET|/api/downloader/threads|url*|Threads
+GET|/api/downloader/tiktok|url*|TikTok
+GET|/api/downloader/tiktokv2|url*|TikTok v2|premium
+GET|/api/downloader/twitter|url*|Twitter
+GET|/api/downloader/youtube|url*|YouTube
+@ai
+GET|/api/ai/velyn-1.0-1b|prompt*|Velyn AI
+GET|/api/ai/customai|system*,prompt*|AI Karakter
+GET|/api/ai/claude-haiku-5.5|prompt*|Claude
+GET|/api/ai/deepseek-r1|prompt*|DeepSeek
+GET|/api/ai/geminiflash|prompt*|Gemini
+GET|/api/ai/copilot|prompt*|Copilot
+GET|/api/ai/openai|prompt*|OpenAI
+GET|/api/ai/gpt-6-luna|prompt*|GPT-6 Luna
+GET|/api/ai/qwen|prompt*|Qwen
+GET|/api/ai/gemma|prompt*|Gemma
+GET|/api/ai/mistral|prompt*|Mistral
+GET|/api/ai/llama-3.1-8b|prompt*|Llama 3.1
+GET|/api/ai/groq|prompt*|Groq
+@search
+GET|/api/search/youtube|query*,max,type|YouTube
+GET|/api/search/lirik|query*|Lirik
+GET|/api/search/applemusic|query*|Apple Music
+GET|/api/search/books|query*|Buku
+GET|/api/search/bstation|query*|Bstation
+GET|/api/search/chord|query*|Chord lagu
+GET|/api/search/font|query*|Font
+GET|/api/search/pinterest|query*|Pinterest
+GET|/api/search/playstore|query*|PlayStore
+GET|/api/search/soundcloud|query*|SoundCloud
+GET|/api/search/spotify|query*|Spotify
+GET|/api/search/stickerly|query*|Stickerly
+GET|/api/search/uhdpaper|query*|Wallpaper UHD
+@tools
+GET|/api/tools/ssweb|url*|Website Screenshot
+GET|/api/tools/toqr|url*|QR Code
+GET|/api/tools/jpgtopdf|url*|Gambar ke PDF
+GET|/api/tools/jpgtoword|url*|Gambar ke Word
+GET|/api/tools/hash|text*|Hash teks
+GET|/api/tools/uuid|count|Buat UUID
+@primbon
+GET|/api/primbon/ramalan|nama*,tema*,tanggal*|Kartu ramalan harian
+GET|/api/random/artinama|name|Arti Nama
+@news
+GET|/api/news/antara||Antara
+GET|/api/news/kumparan||Kumparan
+@info
+GET|/api/news/gempa||Info Gempa
+GET|/api/news/weather|city*|Cuaca
+@random
+GET|/api/random/khodam|name*|Cek khodam
+GET|/api/random/puisi||Puisi
+GET|/api/random/sinonim||Sinonim acak
+GET|/api/random/quoted|count|Quotes
