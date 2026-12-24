@@ -59,7 +59,7 @@ Ada dua cara:
 | Nexray | sebagian besar | Downloader, AI, alat, pencarian, info, berita, maker, editor foto, textpro, primbon, hiburan. Tidak butuh key |
 | LolHuman | sebagian besar | Downloader, pencarian, info, islami, primbon, anime, acak, hiburan, maker, filter dan efek foto, textpro, berita. Butuh key |
 | Gencipta | sebagian | Baru satu endpoint (TikTok). Butuh key |
-| Velyn | sebagian | Downloader, AI chat, pencarian, alat, berita, info, acak. Butuh key; banyak isian disimpulkan dari label form, jadi dicoba setelah penyedia lain |
+| Velyn | sebagian | Downloader, AI chat, pencarian, alat, berita, info, acak. Butuh key; banyak isian disimpulkan dari label form dan belum terbukti jalan. Saat diuji, key yang terpasang ditolak ("Invalid or expired API key") |
 | Fgsi, Neoxr, Anabot, Xrina, api-cloud, api-faa | belum | Daftar endpoint belum berhasil dibaca |
 
 Endpoint disalin dari halaman dokumentasi dan bisa berubah sewaktu-waktu. Buka jendela **Status Server** di aplikasi untuk menguji yang aktif.

@@ -145,7 +145,7 @@ function buildRequest(ep, provider, values = {}, files = {}) {
 
 function messageOf(j) {
   if (!j || typeof j !== 'object') return '';
-  const m = j.message ?? j.msg ?? j.error ?? j.err ?? j.detail;
+  const m = j.message ?? j.msg ?? j.error ?? j.err ?? j.detail ?? (typeof j.data === 'string' ? j.data : undefined);
   if (typeof m === 'string') return m.slice(0, 200);
   return m ? JSON.stringify(m).slice(0, 200) : '';
 }
