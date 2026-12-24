@@ -281,7 +281,7 @@ function providerStatus() {
   }));
 }
 
-// Uji otomatis memakai `example` di katalog. Hanya mengembalikan ringkasan (tanpa isi respons).
+// Uji otomatis memakai `example` di katalog. Hanya mengembalikan ringkasan; saat gagal, potongan pesan penyedia (key disamarkan).
 async function selftest({ provider, offset = 0, limit = 6, timeoutMs = 12000, only }) {
   const redact = makeRedactor();
   const p = catalog.providers[provider];
@@ -298,7 +298,7 @@ async function selftest({ provider, offset = 0, limit = 6, timeoutMs = 12000, on
     const values = {};
     for (const prm of ep.params) if (ep.example && prm.name in ep.example) values[prm.key] = ep.example[prm.name];
     const r = await callEndpoint(ep, p, values, {}, { timeoutMs });
-    out.push({ id: ep.id, feature: `${ep.category}/${ep.slug}`, ok: Boolean(r.ok), status: r.status, kind: r.kind, code: r.code, ms: r.ms, message: r.ok ? undefined : String(r.message || '').slice(0, 120) });
+    out.push({ id: ep.id, feature: `${ep.category}/${ep.slug}`, ok: Boolean(r.ok), status: r.status, kind: r.kind, code: r.code, ms: r.ms, message: r.ok ? undefined : String(r.message || '').slice(0, 120), detail: r.ok || !(r.json || r.text) ? undefined : JSON.stringify(r.json || r.text).slice(0, 200) });
   }
   return { status: 200, body: redact({ ok: true, provider, total: all.length, offset, results: out }) };
 }

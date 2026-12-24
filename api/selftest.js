@@ -4,7 +4,7 @@
  *   GET /api/selftest?provider=<id>&offset=0&limit=6
  *   &only=kategori/slug,... menguji fitur tertentu saja (maks. 10)
  * Akses: sesi login, atau ?token=<SELFTEST_TOKEN> bila env SELFTEST_TOKEN diatur (untuk uji sementara).
- * Hanya mengembalikan ringkasan; isi respons dan apiKey tidak pernah ikut.
+ * Hanya mengembalikan ringkasan; saat gagal disertakan potongan pesan penyedia. apiKey selalu disamarkan.
  */
 const { send, queryOf } = require('./_lib/http');
 const auth = require('./_lib/auth');
