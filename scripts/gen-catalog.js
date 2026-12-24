@@ -55,7 +55,7 @@ const PROVIDERS = {
   velyn: {
     format: 'nex',
     provider: {
-      id: 'velyn', name: 'Velyn', base: 'https://www.velyn.mom', auth: { type: 'query', name: 'apikey' }, keyRequired: true,
+      id: 'velyn', name: 'Velyn', base: 'https://velyn.hto.lol', auth: { type: 'query', name: 'apikey' }, keyRequired: true,
       docs: 'https://velyn.hto.lol/docs', notes: 'Key wajib (parameter apikey). Sebagian endpoint khusus paket Enterprise.'
     },
     catmap: { downloader: 'downloader', ai: 'ai', search: 'search', tools: 'tools', primbon: 'primbon', news: 'news', info: 'info', random: 'random' },
@@ -287,7 +287,7 @@ function exampleFor(ep, preset) {
     else if (p.role === 'id') v = 1;
     else if (p.role === 'lang') v = 'id';
     else if (p.name === 'package') v = 'com.whatsapp';
-    else if (p.name === 'kota') v = 'Jakarta';
+    else if (p.role === 'city') v = 'Jakarta';
     if (v === undefined) return undefined;
     ex[p.name] = v;
   }

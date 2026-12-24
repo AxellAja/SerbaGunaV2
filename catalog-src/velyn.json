@@ -2,7 +2,7 @@
  "provider": {
   "id": "velyn",
   "name": "Velyn",
-  "base": "https://www.velyn.mom",
+  "base": "https://velyn.hto.lol",
   "auth": {
    "type": "query",
    "name": "apikey"
@@ -1275,7 +1275,10 @@
     }
    ],
    "tier": "unknown",
-   "verified": false
+   "verified": false,
+   "example": {
+    "city": "Jakarta"
+   }
   },
   {
    "category": "random",

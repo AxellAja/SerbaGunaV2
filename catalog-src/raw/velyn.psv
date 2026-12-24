@@ -1,5 +1,5 @@
 # Velyn — dari https://velyn.hto.lol/docs dan /dashboard/apis/<kategori>. Format: METHOD|path|isian|Judul|premium(opsional)
-# Base https://www.velyn.mom (menurut docs), key dikirim sebagai ?apikey=. Banyak nama isian disimpulkan dari label form.
+# Base https://velyn.hto.lol (alamat di docs, www.velyn.mom, tidak bisa dihubungi), key dikirim sebagai ?apikey=. Banyak nama isian disimpulkan dari label form.
 # Tidak disertakan: hentai, konachan, hapus pakaian & edit foto, pembuat chat/unggahan palsu, pornhub, admin/key,
 # whois/myip, WhatsApp, stalker, videy, apk bajakan, situs anime/komik/film bajakan.
 @downloader
