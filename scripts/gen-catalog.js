@@ -120,7 +120,7 @@ const REWRITE = {
   '/api/editor/wasted': { title: 'Wasted', roles: { img: 'url' } },
   '/primbon/tafsirmimpi': { title: 'Arti Mimpi', roles: { mimpi: 'query' } },
   '/api/simi': { title: 'Simi Simi', defaults: { badword: 'false' } },
-  '/api/openai': { title: 'OpenAI', defaults: { user: 'oezylabs' } },
+  '/api/openai': { title: 'OpenAI', defaults: { user: 'oezytools' } },
   '/api/openai-turbo': { title: 'GPT-3.5 Turbo', defaults: { system: 'Kamu asisten yang membantu.' } },
   '/api/searchplace': { example: { query: 'Monas' } },
   '/api/superhero': { example: { query: 'batman' } },
@@ -280,7 +280,7 @@ function exampleFor(ep, preset) {
     let v;
     if (p.role === 'url') v = ep.slug.startsWith('youtube') ? 'https://www.youtube.com/watch?v=dQw4w9WgXcQ' : ep.slug === 'tiktok' ? 'https://vt.tiktok.com/ZS5Qg6VKa/' : undefined;
     else if (p.role === 'imageurl') v = SAMPLE_IMG;
-    else if (p.role === 'text') v = 'OezyLabs';
+    else if (p.role === 'text') v = 'OezyTools';
     else if (p.role === 'prompt') v = 'Halo, apa kabar?';
     else if (p.role === 'query') v = ep.category === 'downloader' ? 'lofi' : 'naruto';
     else if (p.role === 'name') v = 'Budi';

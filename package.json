@@ -1,8 +1,8 @@
 {
-  "name": "oezylabs-v2",
+  "name": "oezytools",
   "version": "1.0.0",
   "private": true,
-  "description": "OezyLabsV2: aplikasi serba guna bertema retro Windows 98 yang memakai banyak API publik lewat proxy serverless.",
+  "description": "OezyTools: aplikasi serba guna bertema retro Windows 98 yang memakai banyak API publik lewat proxy serverless.",
   "scripts": {
     "gen": "node scripts/gen-catalog.js",
     "validate": "node scripts/validate-catalog.js catalog-src/*.json",

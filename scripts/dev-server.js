@@ -59,4 +59,4 @@ const server = http.createServer((req, res) => {
     res.end(buf);
   });
 });
-server.listen(PORT, () => console.log(`OezyLabsV2 → http://localhost:${PORT}`));
+server.listen(PORT, () => console.log(`OezyTools → http://localhost:${PORT}`));

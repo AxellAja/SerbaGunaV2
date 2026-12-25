@@ -1,4 +1,4 @@
-/* OezyLabsV2: antarmuka desktop retro. Semua konten dibuat lewat DOM/textContent (tanpa innerHTML). */
+/* OezyTools: antarmuka desktop retro. Semua konten dibuat lewat DOM/textContent (tanpa innerHTML). */
 (() => {
   'use strict';
   const IC = window.SGIcons;
@@ -83,7 +83,7 @@
   const work = () => $('#work');
 
   // ---------- kotak pesan ----------
-  function msgBox({ title = 'OezyLabsV2', text, kind = 'info' }) {
+  function msgBox({ title = 'OezyTools', text, kind = 'info' }) {
     return new Promise((resolve) => {
       const prev = document.activeElement;
       let closed = false;
@@ -235,10 +235,10 @@
     ul.append(h('li', {}, h('hr')));
     add('folder', 'Semua Fitur…', openAll);
     add('status', 'Status Server', openStatus);
-    add('about', 'Tentang OezyLabsV2', openAbout);
+    add('about', 'Tentang OezyTools', openAbout);
     ul.append(h('li', {}, h('hr')));
     add('key', 'Log Off…', logoff);
-    $('#startmenu').replaceChildren(h('div', { class: 'band' }, h('b', {}, 'OezyLabs', h('i', { text: 'V2' }))), ul);
+    $('#startmenu').replaceChildren(h('div', { class: 'band' }, h('b', {}, 'Oezy', h('i', { text: 'Tools' }))), ul);
   }
 
   // ---------- desktop ----------
@@ -492,13 +492,13 @@
           const slug = f.slug.replace(/[^a-z0-9-]/gi, '');
           if (r.kind === 'image' && r.base64) {
             const u = blobURL(r.base64, r.contentType);
-            res.append(h('div', { class: 'big' }, h('img', { src: u, alt: f.title }), h('div', { class: 'row-actions' }, dlBtn(u, `oezylabs-${slug}.${extOf(r.contentType)}`))));
+            res.append(h('div', { class: 'big' }, h('img', { src: u, alt: f.title }), h('div', { class: 'row-actions' }, dlBtn(u, `oezytools-${slug}.${extOf(r.contentType)}`))));
           } else if ((r.kind === 'audio' || r.kind === 'video') && r.base64) {
             const u = blobURL(r.base64, r.contentType);
-            res.append(h('div', { class: 'big' }, h(r.kind, { src: u, controls: true, playsinline: true }), h('div', { class: 'row-actions' }, dlBtn(u, `oezylabs-${slug}.${extOf(r.contentType)}`))));
+            res.append(h('div', { class: 'big' }, h(r.kind, { src: u, controls: true, playsinline: true }), h('div', { class: 'row-actions' }, dlBtn(u, `oezytools-${slug}.${extOf(r.contentType)}`))));
           } else if (r.kind === 'binary' && r.base64) {
             const u = blobURL(r.base64, r.contentType);
-            res.append(h('div', { class: 'big' }, h('span', { text: `File ${r.contentType || 'biner'} (${fmtSize(Math.floor((r.base64.length * 3) / 4))})` }), dlBtn(u, `oezylabs-${slug}.${extOf(r.contentType)}`)));
+            res.append(h('div', { class: 'big' }, h('span', { text: `File ${r.contentType || 'biner'} (${fmtSize(Math.floor((r.base64.length * 3) / 4))})` }), dlBtn(u, `oezytools-${slug}.${extOf(r.contentType)}`)));
           } else if (r.kind === 'json') {
             const grid = mediaGrid(collectMedia(r.json));
             if (grid) res.append(grid);
@@ -639,12 +639,12 @@
 
   function openAbout() {
     openWindow('about', {
-      title: 'Tentang OezyLabsV2', icon: 'about', width: 440, height: 380,
+      title: 'Tentang OezyTools', icon: 'about', width: 440, height: 380,
       build(W) {
         const nF = S.cat.features.length;
         const nP = Object.keys(S.cat.providers).length;
         W.body.append(h('div', { class: 'about' },
-          h('div', { class: 'head' }, icon('start', 32), h('div', {}, h('b', { text: 'OezyLabsV2' }), h('div', { text: 'Aplikasi serba guna bertema retro' }))),
+          h('div', { class: 'head' }, icon('start', 32), h('div', {}, h('b', { text: 'OezyTools' }), h('div', { text: 'Aplikasi serba guna bertema retro' }))),
           h('p', {}),
           h('p', { text: `${nF} fitur dari ${nP} provider API. API key disimpan di server (variabel lingkungan) dan tidak pernah dikirim ke browser.` }),
           h('p', { text: 'Mode server "Otomatis" mencoba server lain untuk fitur yang sama bila satu server gagal.' }),
@@ -687,11 +687,11 @@
     },
     icon('key', 32),
     h('div', { class: 'grow' },
-      h('p', { class: 'brand', text: 'OezyLabsV2' }),
-      h('p', { text: fatal || 'Ketik password untuk masuk ke OezyLabsV2.' }),
+      h('p', { class: 'brand', text: 'OezyTools' }),
+      h('p', { text: fatal || 'Ketik password untuk masuk ke OezyTools.' }),
       h('div', { class: 'row' }, h('label', { for: 'pw', text: 'Password:' }), pw),
       h('div', { class: 'buttons' }, okBtn, cancel)));
-    root.replaceChildren(h('div', { class: 'window' }, h('div', { class: 'title-bar' }, h('div', { class: 'title-bar-text', text: 'Log On ke OezyLabsV2' })), h('div', { class: 'window-body' }, form)));
+    root.replaceChildren(h('div', { class: 'window' }, h('div', { class: 'title-bar' }, h('div', { class: 'title-bar-text', text: 'Log On ke OezyTools' })), h('div', { class: 'window-body' }, form)));
     if (!fatal) pw.focus();
   }
 

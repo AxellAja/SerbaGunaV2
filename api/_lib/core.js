@@ -1,6 +1,6 @@
 'use strict';
 /*
- * Inti proxy OezyLabsV2.
+ * Inti proxy OezyTools.
  * - Memilih endpoint dari katalog (data/catalog.json); browser TIDAK bisa meminta URL/host sembarang.
  * - Menambahkan apiKey di server dari environment variable <ID>_APIKEY; key tidak pernah dikirim ke browser.
  * - Mode "auto": kalau satu server gagal, coba server lain untuk fitur yang sama.
@@ -84,7 +84,7 @@ function buildRequest(ep, provider, values = {}, files = {}) {
   });
   const url = new URL(provider.base + path);
   const headers = {
-    'user-agent': 'OezyLabsV2/1.0',
+    'user-agent': 'OezyTools/1.0',
     accept: 'application/json, image/*, audio/*, video/*, */*;q=0.8'
   };
 
